@@ -26,13 +26,14 @@
     'kiwi-v41.webp': {bytes:73700,sha256:'350653fbce78ded0ee2bafc1477f60085a57b5384d32800c06202aadeddb7e11'}
   });
   const copy = {
-    en:{guide:'KiwiFix page guide',explore:'Explore',restore:'Show the KiwiFix guide',minimize:'Minimize the KiwiFix guide',close:'Close service navigation',navigation:'Find your next step',services:'Explore our services',property:'Your property',residential:'Residential',commercial:'Commercial',next:'A useful next step',inside:'Inside',outside:'Outside',outdoors:'Outdoor spaces',systems:'Property systems',all:'All services',areas:'Service areas',contact:'Project brief',cue:'Find the right service',bird:'KiwiFix kiwi guide holding a spanner. Drag to move and rotate; Shift-drag rotates in place; use arrow keys to rotate.',poster:'KiwiFix kiwi holding a spanner',open:'Open service navigation',plan:'Plan this repair',brief:'Prepare your project brief',scope:'Explore the service scope',home:'Explore home maintenance',workplace:'Explore commercial maintenance',kitchen:'Explore kitchen work',faq:'Read service questions'},
-    zh:{guide:'KiwiFix 页面向导',explore:'服务导航',restore:'展开 KiwiFix 向导',minimize:'收起 KiwiFix 向导',close:'关闭服务导航',navigation:'找到下一步',services:'浏览我们的服务',property:'您的物业',residential:'住宅维护',commercial:'商业维护',next:'接下来可以了解',inside:'室内空间',outside:'建筑外部',outdoors:'室外空间',systems:'物业设施',all:'全部服务',areas:'服务地区',contact:'项目需求',cue:'找到所需维修服务',bird:'KiwiFix 双手握扳手的奇异鸟向导，拖动可移动并旋转，Shift 拖动原地旋转，方向键也可旋转',poster:'KiwiFix 双手握扳手的奇异鸟',open:'打开服务导航',plan:'整理这项维修的需求',brief:'整理您的项目需求',scope:'了解完整服务范围',home:'了解住宅维护',workplace:'了解商业维护',kitchen:'了解厨房维修翻新',faq:'查看服务常见问题'}
+    en:{guide:'KiwiFix page guide',explore:'Explore',restore:'Show the KiwiFix guide',minimize:'Minimize the KiwiFix guide',close:'Close service navigation',navigation:'Find your next step',services:'Explore our services',property:'Your property',residential:'Residential',commercial:'Commercial',next:'A useful next step',inside:'Inside',outside:'Outside',outdoors:'Outdoor spaces',systems:'Property systems',all:'All services',areas:'Service areas',contact:'Project brief',cue:'Find the right service',bird:'KiwiFix kiwi guide holding a spanner. Drag to move and rotate; Shift-drag rotates in place; use arrow keys to rotate.',poster:'KiwiFix kiwi holding a spanner',open:'Open service navigation',plan:'Ask about this repair',brief:'Talk to us about repairs',scope:'Explore the service scope',home:'Explore home maintenance',workplace:'Explore commercial maintenance',kitchen:'Explore kitchen work',faq:'Read service questions'},
+    zh:{guide:'KiwiFix 页面向导',explore:'服务导航',restore:'展开 KiwiFix 向导',minimize:'收起 KiwiFix 向导',close:'关闭服务导航',navigation:'找到下一步',services:'浏览我们的服务',property:'您的物业',residential:'住宅维护',commercial:'商业维护',next:'接下来可以了解',inside:'室内空间',outside:'建筑外部',outdoors:'室外空间',systems:'物业设施',all:'全部服务',areas:'服务地区',contact:'项目需求',cue:'找到所需维修服务',bird:'KiwiFix 双手握扳手的奇异鸟向导，拖动可移动并旋转，Shift 拖动原地旋转，方向键也可旋转',poster:'KiwiFix 双手握扳手的奇异鸟',open:'打开服务导航',plan:'咨询这项维修',brief:'联系我们谈维修',scope:'了解完整服务范围',home:'了解住宅维护',workplace:'了解商业维护',kitchen:'了解厨房维修翻新',faq:'查看服务常见问题'}
   };
   let language = document.documentElement.lang.startsWith('zh') ? 'zh' : 'en';
   let minimized = false;
   try { minimized = sessionStorage.getItem(SESSION_KEY) === '1'; } catch (_) {}
   let isOpen = false, currentDock = null, activeSection = null, nextContext = null;
+  let minimizeAfterClose = false;
   let componentState = 'poster', frame = 0, renderCount = 0, lastPosition = null;
   let layoutDirty = true, lastTick = 0, motionClock = 0, lastDispatch = 0, pointerHeld = false;
   let sharedPaused = document.documentElement.dataset.kiwiMotion === 'paused' || document.documentElement.classList.contains('fx-motion-paused');
@@ -78,7 +79,7 @@
   const clamp = (value,min,max) => Math.max(min,Math.min(max,value));
   const mix = (a,b,t) => a+(b-a)*t;
   const motionPaused = () => sharedPaused || reduced.matches;
-  const held = () => isOpen || pointerHeld;
+  const held = () => !panel.hidden || pointerHeld;
   let drag=null,dragReleases=0,dragMoves=0,orbitMoves=0,orbitReleases=0;
   const isHome = pagePath === 'index.html' || pagePath === '';
   const homeQuote = isHome ? document.getElementById('quote-start') : null;
@@ -149,41 +150,90 @@
   minus.setAttribute('aria-hidden', 'true');
 
   const panel = element('nav', 'kiwi-guide-panel', document.body);
-  panel.id = 'kiwi-guide-panel'; panel.hidden = true;
+  panel.id = 'kiwi-guide-panel'; panel.hidden = true; panel.inert = true;
   panel.setAttribute('aria-labelledby', 'kiwi-guide-panel-title');
   const panelHead = element('div', 'kiwi-guide-panel__head', panel);
-  const panelTitle = element('h2', '', panelHead); panelTitle.id = 'kiwi-guide-panel-title';
-  const closeButton = button('kiwi-guide-panel__close', panelHead);
+  const panelTitle = element('h2', 'kiwi-guide-panel__title', panelHead); panelTitle.id = 'kiwi-guide-panel-title';
+  const panelActions = element('div', 'kiwi-guide-panel__actions', panelHead);
+  const closeButton = button('kiwi-guide-panel__close', panelActions);
   const closeMark = element('span', '', closeButton, '×'); closeMark.setAttribute('aria-hidden','true');
   // The supplied model stays unframed. Minimise belongs to the navigation
   // panel, not a toolbar hanging underneath the character.
-  panelHead.insertBefore(minimize,closeButton);
-  const next = element('div', 'kiwi-guide-panel__next', panel);
-  const nextLabel = element('p', '', next);
-  const nextLink = element('a', '', next);
-  const properties = element('div', 'kiwi-guide-panel__properties', panel);
+  panelActions.insertBefore(minimize,closeButton);
+  const panelBody = element('div', 'kiwi-guide-panel__body', panel);
+  const nextLink = element('a', 'kiwi-guide-panel__next', panelBody);
+  const nextCopy = element('span', 'kiwi-guide-panel__next-copy', nextLink);
+  const nextLabel = element('span', 'kiwi-guide-panel__next-label', nextCopy);
+  const nextText = element('strong', '', nextCopy);
+  const nextArrow = element('span', 'kiwi-guide-panel__next-arrow', nextLink, '↗');
+  nextArrow.setAttribute('aria-hidden', 'true');
+  const properties = element('div', 'kiwi-guide-panel__properties', panelBody);
   const residential = link('', properties, 'residential/index.html');
   const commercial = link('', properties, 'commercial/index.html');
-  const groups = element('div', 'kiwi-guide-panel__groups', panel);
+  const categories = element('div', 'kiwi-guide-panel__tabs', panelBody);
+  categories.setAttribute('role', 'tablist');
+  const groups = element('div', 'kiwi-guide-panel__groups', panelBody);
   const footer = element('div', 'kiwi-guide-panel__footer', panel);
   const allServices = link('', footer, 'services/index.html');
   const areasLink = link('', footer, 'service-areas/index.html');
-  const contactLink = link('', footer, 'contact/index.html');
+  const contactLink = link('kiwi-guide-panel__quote', footer, 'contact/index.html');
   const serviceLinks = [];
-  const groupLabels = [];
-  const categoryNames = {interiors:'inside',exterior:'outside',outdoors:'outdoors',systems:'systems'};
+  const groupTabs = [];
+  const categoryNames = {
+    interiors:{en:'Interiors',zh:'室内'},
+    exterior:{en:'Exterior',zh:'屋面外墙'},
+    outdoors:{en:'Outdoors',zh:'户外'},
+    systems:{en:'Systems',zh:'物业设施'},
+  };
+  const menuCopy = {
+    en:{title:'Service navigator',next:'Suggested next step',categories:'Service categories',quote:'Request a quote'},
+    zh:{title:'服务导航',next:'当前推荐',categories:'服务分类',quote:'申请维修报价'},
+  };
   const catalog = window.KiwiFixCatalog?.services || [];
-  for (const [category, key] of Object.entries(categoryNames)) {
+  for (const [category, label] of Object.entries(categoryNames)) {
     const entries = catalog.filter(service => service.group === category);
     if (!entries.length) continue;
+    const tab = button('kiwi-guide-panel__tab', categories);
+    tab.id = 'kiwi-guide-tab-' + category;
+    tab.setAttribute('role', 'tab');
     const group = element('section', 'kiwi-guide-panel__group', groups);
-    const title = element('h3', '', group);
-    groupLabels.push({node:title,key});
+    group.id = 'kiwi-guide-group-' + category;
+    group.setAttribute('role', 'tabpanel');
+    group.setAttribute('aria-labelledby', tab.id);
+    tab.setAttribute('aria-controls', group.id);
+    const item = {tab, group, label, category};
+    groupTabs.push(item);
+    tab.addEventListener('click', () => selectCategory(item));
     for (const service of entries) {
       const anchor = link('', group, service.path);
-      if (service.path.split('#')[0] === pagePath) anchor.setAttribute('aria-current','page');
+      if (service.path === pagePath || service.path === pagePath + location.hash) anchor.setAttribute('aria-current','page');
       serviceLinks.push({node:anchor,service});
     }
+  }
+  function selectCategory(selected, focus = false) {
+    for (const {tab, group} of groupTabs) {
+      const active = tab === selected.tab;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      group.hidden = !active;
+    }
+    if (focus) selected.tab.focus({preventScroll:true});
+  }
+  if (groupTabs.length) {
+    const current = catalog.find(service => service.path === pagePath + location.hash || service.path === pagePath);
+    selectCategory(groupTabs.find(item => item.category === current?.group) || groupTabs[0]);
+    categories.addEventListener('keydown', event => {
+      const index = groupTabs.findIndex(({tab}) => tab === event.target);
+      if (index < 0) return;
+      const count = groupTabs.length;
+      const target = {ArrowRight:(index+1)%count,ArrowLeft:(index+count-1)%count,Home:0,End:count-1}[event.key];
+      if (!Number.isInteger(target)) return;
+      event.preventDefault();
+      selectCategory(groupTabs[target], true);
+    });
+  } else {
+    categories.hidden = true;
+    groups.hidden = true;
   }
 
   function pageContext() {
@@ -211,7 +261,7 @@
     nextContext = {...context,signature,language};
     const text = context.key ? copy[language][context.key] : context[language];
     cueText.textContent = text; cue.href = context.href;
-    nextLink.textContent = text + ' ↗'; nextLink.href = context.href;
+    nextText.textContent = text; nextLink.href = context.href;
     toggle.title = copy[language].open + ' · ' + text;
   }
   function applyLanguage() {
@@ -224,18 +274,24 @@
     toggle.title = minimized ? words.restore : words.open;
     minimize.setAttribute('aria-label', words.minimize); minimize.title = words.minimize;
     closeButton.setAttribute('aria-label', words.close);
-    panelTitle.textContent = words.navigation; nextLabel.textContent = words.next;
+    const labels = menuCopy[language];
+    panelTitle.textContent = labels.title; nextLabel.textContent = labels.next;
+    categories.setAttribute('aria-label', labels.categories);
     residential.textContent = words.residential; commercial.textContent = words.commercial;
-    allServices.textContent = words.all; areasLink.textContent = words.areas; contactLink.textContent = words.contact;
-    for (const item of groupLabels) item.node.textContent = words[item.key];
+    allServices.textContent = words.all; areasLink.textContent = words.areas; contactLink.textContent = labels.quote;
+    for (const item of groupTabs) item.tab.textContent = item.label[language];
     for (const item of serviceLinks) item.node.textContent = item.service.title[language];
     updateContext(activeSection); schedule();
   }
 
   function setMinimized(value) {
+    if (value && !panel.hidden) {
+      minimizeAfterClose = true;
+      close();
+      return;
+    }
     minimized = Boolean(value);
     guide.classList.toggle('is-minimized', minimized);
-    if (minimized) close(false);
     try { sessionStorage.setItem(SESSION_KEY, minimized ? '1' : '0'); } catch (_) {}
     applyLanguage();
   }
@@ -247,34 +303,94 @@
   function headerBottom() {
     return Math.max(0, document.querySelector('.site-header')?.getBoundingClientRect().bottom || 0);
   }
+  let panelAnchor;
   function placePanel() {
     if (!isOpen) return;
-    const view = viewport(), margin = 14;
-    const width = Math.min(380, view.width - margin * 2);
+    const view = viewport();
+    const compact = narrow.matches;
+    const margin = compact ? 10 : 16;
+    const width = Math.min(compact ? view.width : 456, view.width - margin * 2);
+    const toRight = panelAnchor.left < (view.width - panelAnchor.right);
+    const x = toRight ? panelAnchor.right + 12 : panelAnchor.left - width - 12;
+    const safeX = compact ? margin : clamp(x, margin, view.width - width - margin);
+    const viewportBottom = Math.max(margin, innerHeight - view.height - view.top + margin);
     panel.style.width = width + 'px';
-    panel.style.maxHeight = Math.max(180, view.height - headerBottom() - margin * 3) + 'px';
-    const x = Math.max(margin, Math.min(lastPosition?.x || margin, view.width-width-margin));
-    panel.style.left = x + 'px';
-    panel.style.bottom = Math.max(margin, innerHeight - view.height - view.top + margin) + 'px';
+    panel.style.maxHeight = Math.max(0, view.top + view.height - Math.max(view.top, headerBottom()) - margin * 2) + 'px';
+    panel.style.left = safeX + 'px';
+    panel.style.bottom = viewportBottom + 'px';
+  }
+  function setPanelRevealOrigin() {
+    const bounds = panel.getBoundingClientRect();
+    const anchorX = (panelAnchor.left + panelAnchor.right) / 2 - bounds.left;
+    const anchorY = (panelAnchor.top + panelAnchor.bottom) / 2 - bounds.top;
+    const originX = clamp(anchorX, 0, bounds.width);
+    const originY = clamp(anchorY, 0, bounds.height);
+    panel.style.transformOrigin = `${originX}px ${originY}px`;
+    panel.style.setProperty('--panel-from-x', `${anchorX - originX}px`);
+    panel.style.setProperty('--panel-from-y', `${anchorY - originY}px`);
+  }
+  function panelReveal() {
+    return panel.getAnimations?.().find(animation => animation.animationName === 'kiwi-panel-enter');
+  }
+  function reversePanel(reveal) {
+    for (const animation of panel.getAnimations({subtree:true})) {
+      if (animation === reveal || animation.animationName === 'kiwi-panel-content') animation.reverse();
+    }
   }
   function open() {
-    if (contentGated || suppression || previewHidden) return;
+    if (isOpen || contentGated || suppression || previewHidden) return;
+    const reveal = !panel.hidden && !motionPaused() ? panelReveal() : null;
+    minimizeAfterClose = false;
     if (minimized) setMinimized(false);
-    isOpen = true; panel.hidden = false;
+    isOpen = true; panel.hidden = false; panel.inert = false;
     guide.classList.add('is-open'); toggle.setAttribute('aria-expanded','true');
-    placePanel();
+    if (reveal) {
+      reversePanel(reveal);
+    } else {
+      panel.classList.remove('has-unfold');
+      panelAnchor = toggle.getBoundingClientRect();
+      placePanel();
+      panelBody.scrollTop = 0;
+      if (!motionPaused()) {
+        setPanelRevealOrigin();
+        panel.classList.add('has-unfold','is-opening');
+      }
+    }
     nextLink.focus({preventScroll:true});
     schedule();
   }
-  function close(restoreFocus = true) {
-    const wasOpen = isOpen;
-    isOpen = false; panel.hidden = true;
+  function finishPanelClose() {
+    if (isOpen || panel.hidden) return;
+    panel.hidden = true;
+    panel.classList.remove('has-unfold');
+    const minimizeGuide = minimizeAfterClose;
+    minimizeAfterClose = false;
+    if (minimizeGuide) setMinimized(true);
+    schedule();
+  }
+  function close(restoreFocus = true, immediately = false) {
+    if (panel.hidden || (!isOpen && !immediately)) return;
+    isOpen = false;
+    panel.classList.remove('is-opening');
     guide.classList.remove('is-open'); toggle.setAttribute('aria-expanded','false');
-    if (wasOpen && restoreFocus) toggle.focus({preventScroll:true});
+    if (restoreFocus) toggle.focus({preventScroll:true});
+    panel.inert = true;
+    const reveal = !immediately && !motionPaused() ? panelReveal() : null;
+    if (!reveal) {
+      finishPanelClose();
+      return;
+    }
+    // Play the same curve backwards, starting at its current progress on a quick close.
+    if (reveal.playState === 'finished') {
+      panelAnchor = toggle.getBoundingClientRect();
+      setPanelRevealOrigin();
+    }
+    reversePanel(reveal);
+    reveal.finished.then(finishPanelClose, finishPanelClose);
     schedule();
   }
   toggle.addEventListener('click', () => isOpen ? close() : open());
-  minimize.addEventListener('click', () => { setMinimized(true); toggle.focus({preventScroll:true}); });
+  minimize.addEventListener('click', () => setMinimized(true));
   closeButton.addEventListener('click', () => close());
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && isOpen) { event.preventDefault(); close(); }
@@ -283,7 +399,10 @@
     if (isOpen && !panel.contains(event.target) && !guide.contains(event.target)) close(false);
   });
   panel.addEventListener('click', event => {
-    if (event.target.closest('a[href]')) close(false);
+    if (event.target.closest('a[href]')) close(false, true);
+  });
+  panel.addEventListener('animationend', event => {
+    if (event.animationName === 'kiwi-panel-silver') panel.classList.remove('is-opening');
   });
   bird.addEventListener('kiwi-ready', () => { componentState = guide.dataset.state = 'ready'; lastViewTime = 0; schedule(); });
   bird.addEventListener('kiwi-error', () => { componentState = guide.dataset.state = 'poster'; });
@@ -494,7 +613,7 @@
     guide.setAttribute('aria-hidden',String(value));
     guide.dataset.gate=value?'before-h2':'content';
     if(value) {
-      if(isOpen)close(false);
+      close(false, true);
       guide.classList.remove('is-positioned');
       guide.dataset.motion='before-h2';
       state.initialized=false;state.vx=state.vy=state.vw=state.speed=0;
@@ -604,7 +723,7 @@
     setContentGated(!contentMayAppear(view));
     suppression=previewHidden||document.body.classList.contains('menu-open')||focusedField();
     guide.classList.toggle('is-suppressed',Boolean(suppression));
-    if(contentGated||suppression){if(isOpen)close(false);return;}
+    if(contentGated||suppression){close(false, true);return;}
     let best=null,bestScore=Infinity,active=null,activeScore=Infinity;
     for(const section of sections) {
       const r=section.getBoundingClientRect();
@@ -740,7 +859,6 @@
     motionStats.lastDt=dt;
     if(layoutDirty||!plan)makePlan();
     if(contentGated||suppression||!plan){lastTick=lastViewTime=0;return;}
-    if(isOpen)placePanel();
     if(!state.initialized) {
       // The first entrance starts near its destination; subsequent changes
       // always start at the currently painted position, never at a new dock.
@@ -825,12 +943,17 @@
     if(!frame&&!document.hidden&&!previewHidden)frame=requestAnimationFrame(update);
   }
   function setMotionPaused(value) {
-    sharedPaused=Boolean(value);lastTick=0;schedule();
+    sharedPaused=Boolean(value);
+    if (motionPaused()) panel.classList.remove('is-opening');
+    lastTick=0;schedule();
   }
   window.addEventListener('scroll',schedule,{passive:true});
   window.addEventListener('resize',schedule,{passive:true});
   window.visualViewport?.addEventListener('resize',schedule,{passive:true});
   window.visualViewport?.addEventListener('scroll',schedule,{passive:true});
+  window.addEventListener('resize',placePanel,{passive:true});
+  window.visualViewport?.addEventListener('resize',placePanel,{passive:true});
+  window.visualViewport?.addEventListener('scroll',placePanel,{passive:true});
   document.addEventListener('focusin',schedule);
   document.addEventListener('focusout',schedule);
   // Footer animation geometry is now final, including on a fast scroll.
@@ -848,7 +971,7 @@
   document.addEventListener('kiwifix:preview-visibility',event=>{
     previewHidden=Boolean(event.detail?.hidden);
     lastTick=lastViewTime=0;
-    if(previewHidden){cancelAnimationFrame(frame);frame=0;guide.classList.add('is-suppressed');}
+    if(previewHidden){close(false, true);cancelAnimationFrame(frame);frame=0;guide.classList.add('is-suppressed');}
     else schedule();
   });
   document.addEventListener('kiwifix:spatial-progress',event=>{
@@ -879,7 +1002,7 @@
   }
   bird.addEventListener('pointerdown',event=>{
     if(event.button!==0||contentGated||suppression||minimized||!state.initialized)return;
-    if(isOpen)close(false);
+    close(false, true);
     initializeViewOrigin();
     drag={id:event.pointerId,x:event.clientX,y:event.clientY,lastX:event.clientX,lastY:event.clientY,offsetX:state.cx-event.clientX,offsetY:state.cy-event.clientY,active:false,orbitOnly:event.shiftKey,rotated:false};
     pointerHeld=true;event.preventDefault();event.stopImmediatePropagation();
@@ -917,7 +1040,7 @@
   bird.addEventListener('lostpointercapture',releaseDrag,true);
   window.addEventListener('blur',()=>releaseDrag());
   document.addEventListener('visibilitychange',()=>{if(document.hidden)releaseDrag();});
-  reduced.addEventListener?.('change',schedule);
+  reduced.addEventListener?.('change',()=>setMotionPaused(sharedPaused));
   narrow.addEventListener?.('change',schedule);
   const languageObserver=new MutationObserver(applyLanguage);
   languageObserver.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});

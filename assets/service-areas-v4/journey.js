@@ -172,7 +172,9 @@ function renderRegion(){
  });
  $$('.kj-region').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.region===r.key));});
  var loc=state.town||r.en;$('#kj-region-quote').href=quoteBase+'?location='+encodeURIComponent(loc);
- $('#kj-quote-label').textContent=tr('Request a quote in '+loc,'在 '+(loc===r.en?r.zh:loc)+' 申请维修报价');
+ var town=cities.find(function(city){return city.en===loc;});
+ var quotePlace=town?town.zh:(loc===r.en?r.zh:loc);
+ $('#kj-quote-label').textContent=tr('Request a quote in '+loc,'申请维修报价（'+quotePlace+'）');
 }
 $$('[data-city]').forEach(function(b){b.addEventListener('click',function(){selectCity(+b.dataset.city,true);});});
 $$('[data-region]').forEach(function(b){b.addEventListener('click',function(){
