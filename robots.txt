@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://kiwifixmaintenance.co.nz/sitemap.xml
+Sitemap: https://www.kiwifixmaintenance.co.nz/sitemap.xml
