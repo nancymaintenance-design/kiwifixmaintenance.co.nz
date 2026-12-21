@@ -5,9 +5,9 @@ const confirmation = {
   en: {
     subject: 'We’ve received your enquiry | KiwiFix New Zealand',
     text: [
-      'Thanks for getting in touch with KiwiFix. We’ve received your enquiry.',
-      'Our team will review the details and contact you to discuss the work and next steps.',
-      'You can reply to this email if you have anything to add. If the matter is urgent, call Tim on 0226 833 620.',
+      'Thanks for getting in touch with KiwiFix. We’ve received your maintenance enquiry.',
+      'Our team may be on site and unable to check emails straight away. We’ll review your enquiry and get in touch to discuss the work. We’ll confirm any visit with you directly.',
+      'If you need urgent help, call Tim directly on 0226 833 620.',
       'KiwiFix New Zealand',
     ].join('\n\n'),
   },
@@ -15,8 +15,8 @@ const confirmation = {
     subject: '我们已收到您的维修咨询 | KiwiFix New Zealand',
     text: [
       '感谢您联系 KiwiFix。我们已收到您的维修咨询。',
-      '我们会查看您提供的信息，再与您联系，沟通维修需求和下一步安排。',
-      '如果有需要补充的情况，可以直接回复这封邮件。如需尽快联系我们，请致电 Tim：0226 833 620。',
+      '我们的师傅在现场作业时，可能无法马上回复邮件。我们会查看您提交的信息，再与您联系沟通维修安排。上门时间会另行与您确认。',
+      '如急需协助，请直接致电 Tim（0226 833 620）。',
       'KiwiFix 新西兰团队',
     ].join('\n\n'),
   },
