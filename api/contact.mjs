@@ -1,6 +1,26 @@
 import { createHmac } from 'node:crypto';
 
 const recipient = 'kiwifixmaintenance1@gmail.com';
+const confirmation = {
+  en: {
+    subject: 'We’ve received your enquiry | KiwiFix New Zealand',
+    text: [
+      'Thanks for getting in touch with KiwiFix. We’ve received your enquiry.',
+      'Our team will review the details and contact you to discuss the work and next steps.',
+      'You can reply to this email if you have anything to add. If the matter is urgent, call Tim on 0226 833 620.',
+      'KiwiFix New Zealand',
+    ].join('\n\n'),
+  },
+  zh: {
+    subject: '我们已收到您的维修咨询 | KiwiFix New Zealand',
+    text: [
+      '感谢您联系 KiwiFix。我们已收到您的维修咨询。',
+      '我们会查看您提供的信息，再与您联系，沟通维修需求和下一步安排。',
+      '如果有需要补充的情况，可以直接回复这封邮件。如需尽快联系我们，请致电 Tim：0226 833 620。',
+      'KiwiFix 新西兰团队',
+    ].join('\n\n'),
+  },
+};
 const bodyLimit = 24 * 1024;
 const fieldLimits = {
   name: 120,
@@ -45,9 +65,28 @@ async function readEnquiry(request) {
     if (!emailPattern.test(enquiry.email) || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(enquiry.service)) {
       return result(400);
     }
-    return enquiry;
+    return { enquiry, language: payload.language === 'zh' ? 'zh' : 'en' };
   } catch {
     return result(400);
+  }
+}
+
+async function sendMail(apiKey, key, message, timeout) {
+  const response = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    redirect: 'error',
+    signal: AbortSignal.timeout(timeout),
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      'Content-Type': 'application/json',
+      'Idempotency-Key': key,
+    },
+    body: JSON.stringify(message),
+  });
+  if (!response.ok) throw new Error(`Resend HTTP ${response.status}`);
+  const receipt = await response.json();
+  if (typeof receipt?.id !== 'string' || !receipt.id) {
+    throw new Error('Resend returned no email ID');
   }
 }
 
@@ -59,8 +98,9 @@ export default {
       return result(415);
     }
 
-    const enquiry = await readEnquiry(request);
-    if (enquiry instanceof Response) return enquiry;
+    const submission = await readEnquiry(request);
+    if (submission instanceof Response) return submission;
+    const { enquiry, language } = submission;
 
     const apiKey = process.env.RESEND_API_KEY?.trim();
     const from = process.env.RESEND_FROM_EMAIL?.trim();
@@ -80,32 +120,30 @@ export default {
     // Resend can acknowledge a retry of the same enquiry without delivering a second email.
     const digest = createHmac('sha256', apiKey).update(JSON.stringify({ from, enquiry })).digest('hex');
     try {
-      const response = await fetch('https://api.resend.com/emails', {
-        method: 'POST',
-        redirect: 'error',
-        signal: AbortSignal.timeout(8000),
-        headers: {
-          Authorization: `Bearer ${apiKey}`,
-          'Content-Type': 'application/json',
-          'Idempotency-Key': `kiwifix-enquiry/${digest}`,
-        },
-        body: JSON.stringify({
-          from,
-          to: [recipient],
-          reply_to: enquiry.email,
-          subject: 'New KiwiFix website enquiry',
-          text,
-        }),
-      });
-      if (!response.ok) {
-        console.warn('KiwiFix enquiry provider returned', response.status);
-        return result(502);
-      }
-      const receipt = await response.json();
-      if (typeof receipt?.id === 'string' && receipt.id) return result(200);
+      await sendMail(apiKey, `kiwifix-enquiry/${digest}`, {
+        from,
+        to: [recipient],
+        reply_to: enquiry.email,
+        subject: 'New KiwiFix website enquiry',
+        text,
+      }, 8000);
     } catch {
-      console.warn('KiwiFix enquiry provider request failed');
+      console.warn('KiwiFix enquiry could not be sent to the team');
+      return result(502);
     }
-    return result(502);
+
+    try {
+      await sendMail(apiKey, `kiwifix-confirmation/${digest}`, {
+        from,
+        to: [enquiry.email],
+        reply_to: recipient,
+        ...confirmation[language],
+        headers: { 'Auto-Submitted': 'auto-replied' },
+      }, 2500);
+    } catch {
+      // The team already received the enquiry from the form's perspective.
+      console.warn('KiwiFix customer confirmation could not be sent');
+    }
+    return result(200);
   },
 };

@@ -20,6 +20,7 @@
    for(const key of fields){const input=form.elements[key];if(input.value.trim()===''&&input.tagName!=='SELECT')input.value='';}
    if(!form.reportValidity()){outcome('error','invalid');return;}
    const payload=Object.fromEntries(fields.map(key=>[key,form.elements[key].value.trim()]));
+   payload.language=lang();
    const topic=form.querySelector('[data-enquiry-topic]:not([hidden])')?.dataset.enquiryTopic;
    if(topic)payload.description=`${topic} — ${payload.description}`.slice(0,form.elements.description.maxLength);
    busy=true;outcome('sending','');
