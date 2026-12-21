@@ -1,0 +1,45 @@
+.kf-gallery{--kf-accent:#d1eb8a;--kf-ink:#f2f3ea;--kf-quiet:#b5c0b0;--kf-line:#a8c59f42;position:relative;isolation:isolate;min-width:0;color:var(--kf-ink);font-family:inherit}
+.kf-gallery *{box-sizing:border-box}
+.kf-gallery [hidden]{display:none!important}
+.kf-stage{height:var(--kf-stage-height,100vh);width:100%;position:relative}
+@supports (height:100dvh){.kf-stage{height:var(--kf-stage-height,100dvh)}}
+.kf-stage:focus-visible{outline:2px solid var(--kf-accent);outline-offset:-4px}
+.kf-gallery button:focus-visible{outline:2px solid var(--kf-accent);outline-offset:3px}
+.kf-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y;user-select:none}
+.kf-canvas[data-target=photo]{cursor:zoom-in}
+.kf-canvas[data-dragging=true]{cursor:grabbing}
+.kf-a11y-status{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.kf-fallback{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;text-align:center}
+.kf-stage-note{margin:0;color:var(--kf-quiet);font-size:.85rem}
+.kf-browse{appearance:none;font:inherit;border-radius:100px;border:1px solid var(--kf-line);color:var(--kf-ink);background:#18221a;padding:10px 16px;cursor:pointer}
+.kf-stage[data-fallback=true] .kf-canvas{visibility:hidden}
+.kf-controls{display:flex;align-items:center;gap:3px;padding:3px;border-radius:100px;border:1px solid var(--kf-line);background:#111a14df}
+.kf-icon{appearance:none;display:grid;place-items:center;background:#1d291f;color:var(--kf-ink);font:inherit;border:1px solid var(--kf-line);border-radius:100%;height:43px;width:43px;padding:0;cursor:pointer;flex:none}
+.kf-icon:hover{background:#35482f;color:var(--kf-accent)}
+.kf-icon:disabled{cursor:default;opacity:.55}
+.kf-icon svg{width:19px;height:19px}
+.kf-controls .kf-icon{height:31px;width:32px;background:transparent;border-color:transparent}
+.kf-controls .kf-icon:hover{background:#31452c}
+.kf-dialog{--kf-accent:#d1eb8a;--kf-ink:#f2f3ea;--kf-quiet:#b5c0b0;--kf-line:#a8c59f42;background:#18221a;color:var(--kf-ink);border:1px solid var(--kf-line);border-radius:19px;padding:0;margin:auto;width:min(910px,calc(100% - 32px));max-width:none;max-height:calc(100dvh - 32px);box-shadow:0 30px 70px #0008;color-scheme:dark}
+.kf-dialog:modal{overscroll-behavior:contain}
+.kf-dialog::backdrop{background:#080e0ad9;overflow:hidden;overscroll-behavior:contain}
+.kf-dialog-head{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:17px 21px}
+.kf-dialog-head h3{font-size:clamp(1.2rem,3vw,1.75rem);font-family:inherit;font-weight:640;line-height:1.1;letter-spacing:-.025em;margin:0;color:var(--kf-ink)}
+.kf-meta{color:var(--kf-accent);font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;margin:0 0 7px}
+.kf-catalog{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px;padding:0 21px 21px}
+.kf-tile{appearance:none;display:grid;grid-template-rows:112px 1fr;min-width:0;text-align:left;overflow:hidden;background:#111a14;color:var(--kf-ink);border:1px solid var(--kf-line);border-radius:10px;padding:0;font:inherit;font-size:.8rem;cursor:pointer}
+.kf-tile img{display:block;object-fit:contain;width:100%;height:100%;background:#202d22}
+.kf-tile span{padding:10px}
+.kf-tile:hover{border-color:var(--kf-accent)}
+.kf-photo-wrap{display:grid;place-items:center;min-height:110px;overflow:hidden;background:#0e1510;margin-inline:12px;border-radius:10px}
+.kf-full{display:block;max-width:100%;max-height:min(70dvh,calc(100dvh - 190px));width:auto;height:auto;object-fit:contain}
+.kf-image-error{color:var(--kf-quiet);font-size:.85rem;text-align:center;padding:15px}
+.kf-dialog-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 18px}
+.kf-position{color:var(--kf-quiet);font-size:.78rem;font-variant-numeric:tabular-nums}
+@media (max-width:680px){
+  .kf-controls .kf-icon{height:36px;width:34px}
+  .kf-icon{height:42px;width:42px}
+  .kf-catalog{padding:0 12px 12px;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kf-tile{grid-template-rows:95px 1fr}
+  .kf-dialog-head{padding:12px}
+}

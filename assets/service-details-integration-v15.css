@@ -1,0 +1,45 @@
+/* Website shell, existing enquiry form and deep links around the supplied V15 composition. */
+.kfv15-detail-page .kfd-main {
+  --detail-lime: #c6ff00;
+  overflow: clip;
+}
+
+.kfv15-detail-page .kfd-main [id] {
+  scroll-margin-block-start: 18px;
+}
+
+.kfv15-detail-page .kfd-main .kfv15-legacy-anchor {
+  display: block;
+  height: 0;
+}
+
+.kfv15-detail-page .kfd-main .kf-topic-enquiry {
+  width: min(100% - 2 * var(--gutter), 1580px);
+  margin: clamp(40px, 7vw, 96px) auto;
+  scroll-margin-block-start: 18px;
+}
+
+.kfv15-detail-page .kfd-main [data-v15-preserve] {
+  width: min(100%, var(--kfd-max, 1580px));
+  margin-inline: auto;
+}
+
+.kfv15-detail-page .kfd-main > [data-v15-preserve] {
+  width: min(100% - 2 * var(--gutter), 1580px);
+  margin-block: clamp(36px, 6vw, 84px);
+}
+
+.kfv15-detail-page .kfd-main .kfv15-case-link {
+  margin-block: 16px;
+}
+
+.kfv15-detail-page .kfd-main .kr-projects-end .kfd-btn:focus-visible,
+.kfv15-detail-page .kfd-main .kr-model-button:focus-visible {
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .kfv15-detail-page .kfd-main .kf-topic-enquiry {
+    width: calc(100% - 32px);
+  }
+}

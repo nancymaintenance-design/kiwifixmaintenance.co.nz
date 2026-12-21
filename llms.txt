@@ -1,0 +1,39 @@
+# KiwiFix Maintenance Limited
+
+> KiwiFix maintains, repairs and renovates residential and commercial property in New Zealand.
+
+NZBN 9429053466259. Contact Tim on 0226 833 620 or kiwifixmaintenance1@gmail.com.
+
+## Core information
+
+- [KiwiFix homepage](https://kiwifixmaintenance.co.nz/)
+- [Company registration and about KiwiFix](https://kiwifixmaintenance.co.nz/about-us/)
+- [Contact our team and request a repair quote](https://kiwifixmaintenance.co.nz/contact/)
+- [New Zealand service areas](https://kiwifixmaintenance.co.nz/service-areas/)
+- [Property maintenance FAQs](https://kiwifixmaintenance.co.nz/faq/)
+
+## Services
+
+- [Our property maintenance services](https://kiwifixmaintenance.co.nz/services/)
+- [Commercial property maintenance](https://kiwifixmaintenance.co.nz/commercial/)
+- [Home repairs & property maintenance](https://kiwifixmaintenance.co.nz/residential/)
+- [Roof leak repairs](https://kiwifixmaintenance.co.nz/services/roof-leak-repairs/)
+- [Bathroom renovations](https://kiwifixmaintenance.co.nz/services/bathroom-renovations/)
+- [Deck, fence & garden maintenance](https://kiwifixmaintenance.co.nz/services/outdoor-maintenance/)
+
+## Technical guides and feeds
+
+- [KiwiFix Insights](https://kiwifixmaintenance.co.nz/insights/)
+- [Between-tenancy repairs: what gets a rental property ready?](https://kiwifixmaintenance.co.nz/insights/between-tenancy-repair-planning/)
+- [Commercial property maintenance: which repairs should come first?](https://kiwifixmaintenance.co.nz/insights/commercial-maintenance-priorities/)
+- [Deck repairs: when do decking boards or joists need replacing?](https://kiwifixmaintenance.co.nz/insights/deck-board-and-joist-repairs/)
+- [Kitchen cabinet repairs: what can we keep in a kitchen renovation?](https://kiwifixmaintenance.co.nz/insights/kitchen-repair-or-renovation/)
+- [Leaking shower: does it need regrouting or waterproofing?](https://kiwifixmaintenance.co.nz/insights/leaking-shower-waterproofing/)
+- [Fence and gate repairs: why is the fence leaning or the gate dragging?](https://kiwifixmaintenance.co.nz/insights/leaning-fence-and-gate-repairs/)
+- [Property repairs: how do we quote and sequence several jobs?](https://kiwifixmaintenance.co.nz/insights/planning-several-repairs/)
+- [Roof leak repairs: where is the water getting in?](https://kiwifixmaintenance.co.nz/insights/roof-leak-diagnosis/)
+- [Window condensation or a leak? How we trace damp walls](https://kiwifixmaintenance.co.nz/insights/window-condensation-or-leak/)
+- [English RSS](https://kiwifixmaintenance.co.nz/feed.xml)
+- [English JSON Feed](https://kiwifixmaintenance.co.nz/feed.json)
+- [Simplified Chinese RSS](https://kiwifixmaintenance.co.nz/feed.zh.xml)
+- [Simplified Chinese JSON Feed](https://kiwifixmaintenance.co.nz/feed.zh.json)

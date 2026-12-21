@@ -1,0 +1,80 @@
+/* V8: trust and practical FAQs inside the existing residential quotation composition. */
+.kfs-page .kfo-residential .kfr-trust-cta {
+  align-items:center;gap:clamp(26px,4.2vw,76px);
+  padding-top:clamp(35px,3.8vw,70px);
+  padding-bottom:clamp(38px,3.8vw,70px);
+}
+.kfs-page .kfo-residential .kfr-trust-copy h2 {
+  font-size:clamp(32px,3.15vw,58px);
+  line-height:1.10;letter-spacing:-.048em;
+  margin:0 0 clamp(17px,1.5vw,27px);
+}
+html[lang^=zh] .kfs-page .kfo-residential .kfr-trust-copy h2 {
+  font-size:clamp(30px,3.0vw,56px);line-height:1.18;margin-bottom:clamp(17px,1.5vw,27px);
+}
+.kfr-quote-questions {width:100%;max-width:720px;border-top:1px solid #e6efea2e;border-bottom:1px solid #e6efea2e}
+.kfr-quote-faq {
+  border:0;border-bottom:1px solid #e6efea22;background:transparent;
+  border-radius:0;margin:0;padding:0;overflow:visible;
+}
+.kfr-quote-faq:last-child {border-bottom:0}
+.kfr-quote-faq summary {
+  list-style:none;display:flex;align-items:center;justify-content:space-between;
+  gap:14px;cursor:pointer;min-height:50px;padding:12px 0;
+  font-size:clamp(14px,1.05vw,19px);line-height:1.35;font-weight:680;
+  color:#f3f6f3;transition:color .2s;
+}
+.kfr-quote-faq summary::-webkit-details-marker {display:none}
+.kfr-quote-faq summary::marker {content:""}
+.kfr-quote-faq summary::before,.kfr-quote-faq summary::after {content:none}
+.kfr-quote-faq summary:focus-visible {outline:2px solid #c7ff00;outline-offset:3px;border-radius:11px}
+.kfr-quote-faq summary:hover,.kfr-quote-faq[open] summary {color:var(--cta-lime)}
+.kfr-quote-faq-icon {
+  flex:0 0 auto;display:block;width:29px;height:29px;border:1px solid #d0dcd044;
+  border-radius:50%;position:relative;margin-left:10px;color:#e7eeea;
+  transition:background .22s,border-color .22s,color .22s;
+}
+.kfr-quote-faq-icon::before,.kfr-quote-faq-icon::after {
+  content:"";position:absolute;left:50%;top:50%;width:10px;height:1.5px;background:currentColor;
+  border-radius:2px;transform:translate(-50%,-50%);
+}
+.kfr-quote-faq-icon::after{transform:translate(-50%,-50%) rotate(90deg)}
+.kfr-quote-faq[open] .kfr-quote-faq-icon{background:var(--cta-lime);border-color:var(--cta-lime);color:#10170b}
+.kfr-quote-faq[open] .kfr-quote-faq-icon::after{transform:translate(-50%,-50%)}
+.kfs-page .kfo-residential .kfr-trust-copy .kfr-quote-answer {
+  font-size:clamp(13px,.93vw,16px);line-height:1.65;max-width:98%;margin:0 0 14px;
+  padding:0 30px 0 0;color:#c9d2ce;font-weight:400;
+}
+.kfr-trust-record {
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  color:#d7dfdb;margin-top:clamp(16px,1.35vw,24px);padding:12px 14px;
+  width:100%;max-width:720px;box-sizing:border-box;
+  background:linear-gradient(115deg,#eaeeed0e,#c3cec517);border:1px solid #e1e8e522;
+  border-radius:15px;transition:background .25s,border-color .25s;
+}
+.kfr-trust-record:hover,.kfr-trust-record:focus-visible{background:#bbc7bf24;border-color:#d8f28b70}
+.kfr-trust-record:focus-visible{outline:2px solid #c7ff00;outline-offset:3px}
+.kfr-trust-company {display:flex;flex-direction:column;min-width:0;line-height:1.35}
+.kfr-trust-company strong {font-size:clamp(12px,.93vw,16px);font-weight:710;letter-spacing:.005em;color:#f0f4f0}
+.kfr-trust-company>span {font-size:clamp(11px,.76vw,14px);letter-spacing:.025em;color:#b9c3be;margin-top:4px;font-variant-numeric:tabular-nums}
+.kfr-trust-link {display:flex;align-items:center;gap:7px;flex-shrink:0;color:#c7ff00;font-size:clamp(11px,.76vw,14px);font-weight:640}
+.kfr-trust-arrow{display:inline-block;position:relative;width:16px;height:16px;color:#c7ff00;flex-shrink:0;margin-left:4px}
+.kfr-trust-arrow::before,.kfr-trust-arrow::after{content:"";position:absolute;border-radius:1px}
+.kfr-trust-arrow::before{width:11px;height:1.5px;background:currentColor;left:2px;top:8px;transform:rotate(-45deg)}
+.kfr-trust-arrow::after{width:5px;height:5px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;right:2px;top:2px}
+@media(min-width:1001px){.kfr-quote-faq summary{min-height:54px}}
+@media(max-width:1000px){
+ .kfs-page .kfo-residential .kfr-trust-cta {gap:24px}
+ .kfr-trust-record{padding:11px}
+ .kfr-trust-link{max-width:110px;line-height:1.28}
+ .kfr-quote-faq summary{font-size:14px}
+}
+@media(max-width:720px){
+ .kfs-page .kfo-residential .kfr-trust-cta{gap:29px;padding:29px 22px 36px}
+ html[lang^=zh] .kfs-page .kfo-residential .kfr-trust-copy h2,.kfs-page .kfo-residential .kfr-trust-copy h2{font-size:clamp(29px,7.8vw,46px)}
+ .kfr-quote-faq summary{min-height:48px;padding:11px 0}
+ .kfs-page .kfo-residential .kfr-trust-copy .kfr-quote-answer{padding-right:7px;font-size:13px}
+ .kfr-trust-record{margin-top:17px}
+}
+@media(max-width:370px){.kfr-trust-record{flex-wrap:wrap;gap:10px}.kfr-trust-link{max-width:none}}
+@media(prefers-reduced-motion:reduce){.kfr-quote-faq summary,.kfr-quote-faq-icon,.kfr-trust-record{transition:none}}

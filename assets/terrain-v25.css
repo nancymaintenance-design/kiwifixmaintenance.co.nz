@@ -1,0 +1,136 @@
+/* V24 — full-color, satellite-textured terrain scene. Compact single editorial composition. */
+.v19-journey.v22-journey #areas{
+ isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto;align-items:start;gap:0;
+ min-height:0;padding-top:clamp(24px,2.0vw,39px);padding-bottom:clamp(32px,2.2vw,42px);
+ background:transparent;overflow:hidden
+}
+#areas::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:radial-gradient(ellipse at 72% 52%,#0f354329 0%,#123d3214 46%,transparent 73%);mask-image:linear-gradient(transparent,#000 14%,#000 84%,transparent)}
+#areas .v18-area-copy{position:relative;z-index:2;grid-area:1/1;align-self:start;justify-self:start;width:min(38%,590px);max-width:590px;margin-top:clamp(10px,1.8vw,35px);padding-right:14px}
+#areas .v18-area-copy h2{font-size:clamp(42px,4.55vw,89px)}
+#areas .v18-area-copy .v18-lead{max-width:540px}
+.kf-nz-terrain-stage{position:relative;z-index:1;grid-area:1/1;min-width:0;width:86.5%;max-width:1480px;margin:0;align-self:start;justify-self:end;color:#edf4ec}
+.kf-nz-relief-plot{position:relative;isolation:isolate;container-type:inline-size;width:100%;aspect-ratio:1720/920}
+.kf-nz-relief{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;user-select:none;pointer-events:none}
+.kf-nz-city{position:absolute;left:var(--x);top:var(--y);width:0;height:0;z-index:2;text-decoration:none;color:#edf4ec;outline:none}
+.kf-nz-city:hover,.kf-nz-city:focus-visible{z-index:9}
+.kf-nz-wire{position:absolute;top:0;left:0;height:1px;width:var(--line);transform:rotate(var(--ang));transform-origin:left center;background:linear-gradient(90deg,#c6ff00,#c6ff0075);opacity:.75;pointer-events:none}
+.kf-nz-pin{position:absolute;top:0;left:0;width:11px;height:11px;border-radius:100%;transform:translate(-50%,-50%);background:#c6ff00;border:2px solid #101c12;box-shadow:0 0 0 2px #c6ff0066,0 0 14px 3px #b9f13567;display:grid;place-items:center}
+.kf-nz-pin>span{display:none}
+.kf-nz-label{position:absolute;top:var(--dy);left:var(--dx);transform:translateY(-50%);white-space:nowrap;display:flex;flex-direction:column;gap:3px;border-radius:100px;background:#0b130fea;border:1px solid #c3d2c94a;padding:7px 12px;font-size:clamp(11px,1.06vw,16px);font-weight:670;line-height:1.12;letter-spacing:0;box-shadow:0 4px 18px #0005;transition:background-color .2s,color .2s,border-color .2s}
+.kf-nz-city[data-align="left"] .kf-nz-label{transform:translate(-100%,-50%)}
+.kf-nz-label small{font-size:10px;font-weight:600;color:inherit;letter-spacing:0}
+.kf-nz-office{z-index:5}
+.kf-nz-office .kf-nz-pin{width:17px;height:17px;box-shadow:0 0 0 3px #c6ff0055,0 0 24px 7px #c6ff0060}
+.kf-nz-office .kf-nz-label{background:#c6ff00;color:#11200a;border-color:#c6ff00;border-radius:14px;box-shadow:0 5px 25px #c6ff0020;padding:9px 14px}
+.kf-nz-city:hover .kf-nz-label,.kf-nz-city:focus-visible .kf-nz-label{background:#c6ff00;color:#0c160b;border-color:#c6ff00;outline:1px solid #e8ffc1;outline-offset:2px}
+.kf-nz-caption{position:static;display:block;margin:-.9% 3% 0 8%;color:#aab8ac;font-size:11px;line-height:1.55}
+.kf-nz-legend,.kf-nz-legend>span{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.kf-nz-legend{display:grid;gap:9px;font-size:12px;color:#dbe9ea}
+.kf-nz-map-key{position:absolute;top:12%;left:46%;max-width:31%;padding:10px 0;color:#e4f1f3;border-top:1px solid #a1c0c849}
+.kf-nz-map-title{font-size:clamp(13px,1.2vw,22px);line-height:1.25;font-weight:750;letter-spacing:.05em;display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.kf-nz-north{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-size:11px;color:#b8d1d7;font-weight:700;letter-spacing:0}.kf-nz-north b{display:inline-block;transform:rotate(46deg);font-size:20px;color:#c6ff00}
+.kf-nz-credit{text-align:right}
+.kf-nz-legend i{display:inline-block;width:8px;height:8px;background:#c6ff00;border-radius:50%;box-shadow:0 0 0 2px #c6ff0033}
+.kf-nz-legend i.kf-nz-legend-office{width:12px;height:12px;border:2px solid #101c12;box-shadow:0 0 0 2px #c6ff00}
+.kf-nz-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.kf-nz-mobile-cities{display:none}
+#areas>.v18-dock{position:absolute;right:var(--gutter);left:auto;bottom:21px;width:clamp(90px,8vw,130px);height:clamp(60px,5vw,90px);pointer-events:none}
+[data-v22-fx="terrain"][data-v22-motion="entering"]{animation-name:kf22-terrain;transform-origin:50% 66%}
+@keyframes kf22-terrain{0%{opacity:.025;translate:0 58px;scale:.94}75%{opacity:1}100%{opacity:1;translate:0 0;scale:1}}
+.kf-nz-terrain-stage[data-v22-motion="entering"] .kf-nz-city{animation:kf23-pin-light 550ms calc(210ms + var(--i)*45ms) cubic-bezier(.22,.8,.25,1) both}
+@keyframes kf23-pin-light{0%{opacity:0;translate:0 8px}100%{opacity:1;translate:0 0}}
+@media(max-width:1120px){
+ .kf-nz-terrain-stage{width:86.5%;margin:0}
+ .kf-nz-label{padding:6px 8px;font-size:11px}.kf-nz-office .kf-nz-label{padding:7px 10px}.kf-nz-label small{font-size:9px}
+}
+@media(max-width:1100px){
+ .v19-journey.v22-journey #areas{display:flex;flex-direction:column;align-items:stretch;gap:12px;min-height:0;padding-top:55px;padding-bottom:56px}
+ #areas .v18-area-copy{max-width:680px;width:100%;margin:0;padding:0}#areas .v18-area-copy h2{font-size:clamp(39px,7.2vw,66px)}
+ .kf-nz-terrain-stage{width:100%;margin:0}
+ .kf-nz-relief-plot{margin-inline:auto;width:100%}
+ .kf-nz-map-key{top:12%;left:42%;max-width:32%}
+ #areas>.v18-dock{left:auto;right:var(--gutter);bottom:4px;width:68px;height:68px}
+}
+@media(max-width:760px){
+ .v19-journey.v22-journey #areas{gap:12px;padding-top:48px;padding-bottom:60px}
+ .kf-nz-terrain-stage{width:100%;margin:0}
+ .kf-nz-relief-plot{width:100%;aspect-ratio:1720/920}
+ .kf-nz-pin,.kf-nz-office .kf-nz-pin{width:17px;height:17px;font-size:9px;color:#102009;font-weight:850;border:1px solid #18250e;box-shadow:0 0 0 1px #d8ff5e88}
+ .kf-nz-office .kf-nz-pin{box-shadow:0 0 0 2px #e3ffbb,0 0 10px 3px #c6ff0055}
+ .kf-nz-pin>span{display:block}
+ .kf-nz-wire,.kf-nz-label{display:none}
+ .kf-nz-city{pointer-events:none}
+ .kf-nz-mobile-cities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:4px 0 17px}
+ .kf-nz-mobile-cities a{border:1px solid #e8f7e32d;background:#172019;color:#e3eae2;border-radius:8px;font-size:11px;min-height:38px;display:flex;align-items:center;gap:5px;padding:5px 6px;text-decoration:none;white-space:nowrap;letter-spacing:-.015em}
+ .kf-nz-mobile-cities a>span:first-child{font-size:10px;color:#c6ff00;font-weight:800}
+ .kf-nz-mobile-cities a.kf-nz-mobile-office{border-color:#c6ff00;color:#c6ff00}
+ .kf-nz-mobile-cities a:hover,.kf-nz-mobile-cities a:focus-visible{background:#c6ff00;color:#0a130c}
+ .kf-nz-mobile-cities a:hover>span,.kf-nz-mobile-cities a:focus-visible>span{color:#0a130c}
+ .kf-nz-city{visibility:hidden}.kf-nz-pin{visibility:visible}
+ .kf-nz-caption{margin:0;font-size:10px}.kf-nz-map-key{position:static;max-width:none;padding:8px 0 12px;border:0}.kf-nz-map-title{font-size:13px;margin-bottom:8px}.kf-nz-legend{display:flex;font-size:11px;gap:12px}.kf-nz-credit{text-align:left}
+}
+@media(prefers-reduced-motion:reduce),print{.kf-nz-terrain-stage,.kf-nz-terrain-stage .kf-nz-city{animation:none!important;opacity:1!important;translate:none!important;scale:none!important}}
+.fx-motion-paused .kf-nz-city,.fx-reduced-motion .kf-nz-city,.kf-nz-terrain-stage:focus-within .kf-nz-city{animation:none!important;opacity:1!important;translate:none!important}
+@media(max-width:400px){
+ .kf-nz-mobile-cities{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .kf-nz-pin,.kf-nz-office .kf-nz-pin{width:clamp(12px,3.8vw,15px);height:clamp(12px,3.8vw,15px);font-size:8px}
+}
+@media (max-width:450px){
+ .kf-nz-pin,.kf-nz-office .kf-nz-pin{width:clamp(12px,3.35vw,15px);height:clamp(12px,3.35vw,15px);font-size:8px}
+}
+
+/* V25 — compact photographic speech bubbles, anchored at each actual geographic pin.
+   No additional JS, WebGL, remote image or map requests. */
+.kf-nz-label,.kf-nz-office .kf-nz-label{
+ width:clamp(94px,10.6cqw,149px);padding:4px;gap:0;box-sizing:border-box;
+ white-space:normal;border-radius:12px;background:#101b17f5;color:#f6faf5;
+ border:1px solid #c2d1c861;box-shadow:0 6px 20px #0007;line-height:1.12;overflow:visible
+}
+.kf-nz-label::before{content:"";position:absolute;top:50%;left:-5px;width:8px;height:8px;transform:translateY(-50%) rotate(45deg);background:#101b17;border-left:1px solid #c2d1c861;border-bottom:1px solid #c2d1c861}
+.kf-nz-city[data-align="left"] .kf-nz-label::before{left:auto;right:-5px;border:0;border-right:1px solid #c2d1c861;border-top:1px solid #c2d1c861}
+.kf-nz-landmark-photo{display:block;width:100%;height:clamp(44px,4.65cqw,69px);object-fit:cover;object-position:50% 44%;border-radius:7px;background:#24392f;pointer-events:none}
+.kf-nz-card-text{display:flex;flex-direction:column;gap:3px;min-width:0;padding:5px 4px 3px}
+.kf-nz-city-name{font-size:clamp(11px,1.04cqw,15px);font-weight:750;line-height:1.1;letter-spacing:-.025em;overflow-wrap:normal}
+.kf-nz-label .kf-nz-landmark-name,.kf-nz-landmark-name{color:#c2d0c9;line-height:1.18;font-size:clamp(9px,.81cqw,11.5px);font-weight:550;letter-spacing:0}
+.kf-nz-office .kf-nz-label{border:1px solid #c6ff00;box-shadow:0 6px 24px #9bda0026}
+.kf-nz-office .kf-nz-label::before{border-color:#c6ff00}
+.kf-nz-office .kf-nz-city-name,.kf-nz-mobile-office .kf-nz-city-name{color:#c6ff00}
+.kf-nz-label .kf-nz-office-note,.kf-nz-office-note{color:#c6ff00;font-size:clamp(8px,.73cqw,10.5px);font-weight:600;line-height:1.05}
+.kf-nz-city:hover .kf-nz-label,.kf-nz-city:focus-visible .kf-nz-label{background:#1a2b1e;color:#f6faf5;border-color:#c6ff00;outline:none;box-shadow:0 0 0 2px #c6ff0060,0 8px 24px #0008}
+.kf-nz-city:hover .kf-nz-label::before,.kf-nz-city:focus-visible .kf-nz-label::before{background:#1a2b1e;border-color:#c6ff00}
+.kf-nz-city[href$="Auckland"] img,.kf-nz-mobile-cities a[href$="Auckland"] img{object-position:50% 32%}
+.kf-nz-city[href$="Nelson"] img,.kf-nz-mobile-cities a[href$="Nelson"] img{object-position:50% 62%}
+.kf-nz-city[href$="Queenstown"] img,.kf-nz-mobile-cities a[href$="Queenstown"] img{object-position:50% 27%}
+.kf-nz-photo-credits{margin-top:4px;text-align:right;color:#aab8ac}
+.kf-nz-photo-credits summary{cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.kf-nz-photo-credits[open]{text-align:left;border:1px solid #a1c0c829;background:#101b17;border-radius:12px;padding:10px 13px;margin-top:10px;max-width:100%}
+.kf-nz-photo-credits p{margin:8px 0}
+.kf-nz-photo-credits ul{padding-left:17px;margin:6px 0;display:grid;gap:4px}
+.kf-nz-photo-credits a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+@media(min-width:961px){
+ .kf-nz-caption{margin:1% 3% 0 8%}
+}
+@media(max-width:960px){
+ .v19-journey.v22-journey #areas{gap:14px}
+ .kf-nz-city{visibility:hidden;pointer-events:none}
+ .kf-nz-wire,.kf-nz-label{display:none}
+ .kf-nz-pin,.kf-nz-office .kf-nz-pin{visibility:visible;width:clamp(13px,2.6vw,21px);height:clamp(13px,2.6vw,21px);font-size:clamp(8px,1.4vw,11px);color:#102009;font-weight:850;border:1px solid #18250e;box-shadow:0 0 0 1px #d8ff5e88}
+ .kf-nz-office .kf-nz-pin{box-shadow:0 0 0 2px #e3ffbb,0 0 10px 3px #c6ff0055}
+ .kf-nz-pin>span{display:block}
+ .kf-nz-map-key{position:static;max-width:none;padding:6px 0 9px;border:0}.kf-nz-map-title{font-size:13px;margin-bottom:8px}.kf-nz-legend{display:flex;font-size:11px;gap:12px}
+ .kf-nz-caption{margin:0;font-size:10px}
+ .kf-nz-credit,.kf-nz-photo-credits{text-align:left}
+ .kf-nz-mobile-cities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:4px 0 12px}
+ .kf-nz-mobile-cities a{position:relative;min-width:0;min-height:66px;display:grid;grid-template-columns:clamp(48px,8vw,78px) minmax(0,1fr);align-items:center;gap:0;padding:4px;border:1px solid #c2d1c83e;border-radius:11px;background:#101b17;color:#f6faf5;text-decoration:none;white-space:normal}
+ .kf-nz-mobile-cities .kf-nz-landmark-photo{width:100%;height:100%;min-height:57px;max-height:80px;border-radius:7px;aspect-ratio:1/1}
+ .kf-nz-mobile-cities .kf-nz-card-text{padding:4px 5px 4px 7px;gap:4px}
+ .kf-nz-mobile-cities .kf-nz-city-name{font-size:clamp(11px,1.55vw,14px);line-height:1.08}
+ .kf-nz-mobile-cities .kf-nz-landmark-name{font-size:clamp(9px,1.23vw,11px)}
+ .kf-nz-mobile-cities .kf-nz-office-note{font-size:9px}
+ .kf-nz-mobile-cities a>span.kf-nz-mobile-num{position:absolute;top:6px;left:6px;z-index:2;width:17px;height:17px;display:grid;place-items:center;border-radius:50%;background:#c6ff00;border:1px solid #162513;color:#102009;font-size:10px;line-height:1;font-weight:850}
+ .kf-nz-mobile-cities a.kf-nz-mobile-office{border-color:#c6ff00}
+ .kf-nz-mobile-cities a:hover,.kf-nz-mobile-cities a:focus-visible{background:#1a2b1e;color:#f6faf5;border-color:#c6ff00;outline:none}
+ .kf-nz-mobile-cities a:hover>span.kf-nz-mobile-num,.kf-nz-mobile-cities a:focus-visible>span.kf-nz-mobile-num{color:#102009}
+}
+@media(max-width:620px){.kf-nz-mobile-cities{grid-template-columns:repeat(2,minmax(0,1fr))}}

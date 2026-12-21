@@ -1,0 +1,97 @@
+/* V41: homepage terrain arrival only. Existing geo anchors, imagery and layout
+   are unchanged. Finite compositor animations; no canvas, new network or loop. */
+#areas .kf-nz-terrain-stage[data-kf-impact]{
+  --kf-drop-lead:480ms;
+  --kf-drop-interval:270ms;
+  --kf-fall-time:380ms;
+  --kf-fall-distance:clamp(80px,9vw,156px);
+}
+#areas [data-kf-impact] .kf-nz-city{
+  --kf-fall-delay:calc(var(--kf-drop-lead) + var(--i,0)*var(--kf-drop-interval));
+  --kf-hit-delay:calc(var(--kf-fall-delay) + var(--kf-fall-time));
+}
+#areas [data-kf-impact="waiting"] .kf-nz-relief{opacity:.48;translate:0 14px}
+#areas [data-kf-impact="waiting"] :is(.kf-nz-pin,.kf-nz-wire,.kf-nz-label){opacity:0;pointer-events:none}
+#areas [data-kf-impact="playing"] .kf-nz-relief{
+  animation:kf41-terrain-arrive 560ms cubic-bezier(.2,.72,.21,1) both;
+  transform-origin:50% 72%;
+}
+#areas [data-kf-impact="playing"] .kf-nz-pin{
+  animation:
+    kf41-pin-drop var(--kf-fall-time) var(--kf-fall-delay) cubic-bezier(.54,.01,.87,.4) both,
+    kf41-pin-compress 200ms var(--kf-hit-delay) ease-out none;
+}
+#areas [data-kf-impact="playing"] .kf-nz-city::before{
+  content:"";position:absolute;top:0;left:0;width:3px;height:clamp(28px,4vw,68px);
+  border-radius:4px;pointer-events:none;visibility:visible;z-index:1;
+  background:linear-gradient(0deg,#eaffab 0%,#c6ff00 28%,#c6ff0045 70%,transparent 100%);
+  box-shadow:0 0 9px #c6ff0070;
+  animation:kf41-fall-trail var(--kf-fall-time) var(--kf-fall-delay) cubic-bezier(.54,.01,.87,.4) both;
+}
+#areas [data-kf-impact="playing"] .kf-nz-city::after{
+  content:"";position:absolute;top:0;left:0;width:20px;height:11px;
+  box-sizing:border-box;border:2px solid #e4ff90;border-radius:50%;
+  box-shadow:0 0 8px #c6ff00,0 0 0 4px #c6ff0040;
+  visibility:visible;pointer-events:none;z-index:1;
+  animation:kf41-impact-ring 550ms var(--kf-hit-delay) cubic-bezier(.12,.62,.18,1) both;
+}
+#areas [data-kf-impact="playing"] .kf-nz-wire{
+  animation:kf41-wire-grow 220ms calc(var(--kf-hit-delay) + 35ms) cubic-bezier(.18,.7,.2,1) both;
+}
+#areas [data-kf-impact="playing"] .kf-nz-label{
+  animation:kf41-card-arrive 390ms calc(var(--kf-hit-delay) + 125ms) cubic-bezier(.18,.78,.22,1) both;
+}
+/* The original transforms are respected (including left-facing speech bubbles).
+   Only individual translate/scale are changed on the card and wire. */
+@keyframes kf41-terrain-arrive{
+  0%{opacity:.48;translate:0 14px;scale:.985}
+  100%{opacity:1;translate:0 0;scale:1}
+}
+@keyframes kf41-pin-drop{
+  0%{opacity:0;transform:translate(-50%,-50%) translateY(calc(-1 * var(--kf-fall-distance))) scale(1.65,.9)}
+  12%{opacity:1}
+  76%{opacity:1;transform:translate(-50%,-50%) translateY(calc(-.34 * var(--kf-fall-distance))) scale(.83,1.75)}
+  100%{opacity:1;transform:translate(-50%,-50%) translateY(0) scale(1)}
+}
+@keyframes kf41-pin-compress{
+  0%{scale:1.45 .56;translate:0 1px}
+  37%{scale:.94 1.18;translate:0 -4px}
+  69%{scale:1.08 .93;translate:0 1px}
+  100%{scale:1;translate:0 0}
+}
+@keyframes kf41-fall-trail{
+  0%{opacity:0;transform:translate(-50%,calc(-100% - var(--kf-fall-distance))) scaleY(.3)}
+  15%{opacity:.9}
+  76%{opacity:.9;transform:translate(-50%,calc(-100% - .34 * var(--kf-fall-distance))) scaleY(1)}
+  100%{opacity:0;transform:translate(-50%,-100%) scaleY(.28)}
+}
+@keyframes kf41-impact-ring{
+  0%{opacity:1;transform:translate(-50%,-50%) scale(.65)}
+  24%{opacity:.78}
+  100%{opacity:0;transform:translate(-50%,-50%) scale(5.3)}
+}
+@keyframes kf41-wire-grow{
+  0%{opacity:0;transform:rotate(var(--ang)) scaleX(0)}
+  100%{opacity:.75;transform:rotate(var(--ang)) scaleX(1)}
+}
+@keyframes kf41-card-arrive{
+  0%{opacity:0;translate:0 -21px;scale:.94;pointer-events:none}
+  55%{opacity:1;translate:0 3px;scale:1.015;pointer-events:auto}
+  100%{opacity:1;translate:0 0;scale:1;pointer-events:auto}
+}
+/* Mobile keeps the original numerical map pins and separate photo list. */
+@media(max-width:960px){
+  #areas .kf-nz-terrain-stage[data-kf-impact]{--kf-fall-distance:clamp(48px,11vw,100px)}
+  #areas [data-kf-impact="playing"] .kf-nz-city::after{width:14px;height:8px}
+  #areas [data-kf-impact="playing"] .kf-nz-city::before{height:34px;width:2px}
+}
+/* A keyboard focus, reduced motion or print must show the real map immediately. */
+@media(prefers-reduced-motion:reduce),print{
+  #areas .kf-nz-terrain-stage[data-kf-impact] :is(.kf-nz-relief,.kf-nz-pin,.kf-nz-wire,.kf-nz-label){
+    animation:none!important;opacity:1!important;translate:none!important;scale:none!important
+  }
+  #areas .kf-nz-terrain-stage[data-kf-impact] .kf-nz-label{pointer-events:auto}
+  #areas .kf-nz-terrain-stage[data-kf-impact] .kf-nz-city::before,
+  #areas .kf-nz-terrain-stage[data-kf-impact] .kf-nz-city::after{content:none!important;animation:none!important}
+  #areas .kf-nz-terrain-stage[data-kf-impact] .kf-nz-relief-plot{transform:none!important}
+}

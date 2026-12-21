@@ -1,0 +1,20 @@
+/* Links sit next to the existing city and region selectors. */
+.kj-main .kj-region-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44px;
+  align-items: center;
+  border-bottom: 1px solid #8b9a9385;
+}
+.kj-main .kj-region-entry .kj-region { border-bottom: 0; }
+.kj-main .kj-region-direct {
+  display: grid;
+  min-height: 44px;
+  place-items: center;
+  border-radius: 12px;
+  color: #283a2e;
+  text-decoration: none;
+  font-weight: 800;
+}
+.kj-main .kj-region-direct:hover { background: #a9c3aa75; }
+.kj-main .kj-case-direct:focus-visible { outline: 2px solid #587500; outline-offset: 1px; }
+.kj-main .kj-city-unit button { overflow-wrap: anywhere; }

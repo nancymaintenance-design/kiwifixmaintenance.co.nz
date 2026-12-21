@@ -1,0 +1,30 @@
+/* KiwiFix V21 – one-shot entry, inspired by the observed Easy Licence behaviour.
+   Only opacity and short translation are animated; layout remains fixed. */
+.v21-journey .v18-service-atlas{perspective:none}
+.v21-journey .tile-repair-explorer img.v20-selected-photo{object-position:50% 46%;filter:contrast(1.025) saturate(.94) brightness(1.035)}
+/* A quiet shared field, no animated gradient, clipping, 3D card fan or scrub. */
+.v21-journey .v18-services{background:radial-gradient(ellipse at 88% 5%,#3d572319,transparent 62%);isolation:isolate}
+[data-v21-entry="pending"]{opacity:.08;translate:0 var(--v21-lift,12px)}
+[data-v21-entry="entering"]{
+  animation:v21-arrive var(--v21-duration,520ms) var(--v21-delay,0ms) cubic-bezier(.22,.72,.22,1) both;
+}
+@keyframes v21-arrive{
+  from{opacity:.08;translate:0 var(--v21-lift,12px)}
+  to{opacity:1;translate:0 0}
+}
+/* On focus and reduced-motion the real content must never wait or move. */
+[data-v21-entry]:focus-within,[data-v21-entry]:target,
+.fx-motion-paused [data-v21-entry],.fx-reduced-motion [data-v21-entry]{
+  opacity:1!important;translate:none!important;animation:none!important;
+}
+/* Existing hero/logo animation is unaffected. This only hides unused decorative
+   full-viewport post-hero canvas layers; the 3D bird and gallery use own canvases. */
+html[data-v21-spatial="event-only"] .fx-spatial-canvas,
+html[data-v21-spatial="event-only"] .fx-water-canvas{display:none}
+@media(max-width:767px){
+  [data-v21-entry="pending"]{translate:none}
+  [data-v21-entry="entering"]{--v21-lift:0px;--v21-duration:380ms;--v21-delay:0ms}
+}
+@media(prefers-reduced-motion:reduce),print{
+  [data-v21-entry]{opacity:1!important;translate:none!important;animation:none!important}
+}

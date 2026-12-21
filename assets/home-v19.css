@@ -1,0 +1,69 @@
+/* V19: continuous motion, strictly below the approved H1. Real case photography. */
+.v19-journey {
+  --journey-base:#0a100d;
+  background:radial-gradient(ellipse at 95% 12%,#29402b3d,transparent 42%),radial-gradient(ellipse at 6% 62%,#28382d45,transparent 36%),linear-gradient(180deg,#080d0a,#0b120e 47%,#0a100d 78%,#080b09);
+}
+.v19-journey .v18-services,.v19-journey .v18-about,.v19-journey .v18-projects,.v19-journey .kf-location,.v19-journey .v18-contact{background:transparent;border-top:0}
+.v19-journey .v18-intro{transform:none;opacity:1}
+.v19-journey .v18-services{padding-bottom:clamp(60px,7.7vw,140px)}
+.v19-journey .v18-service-atlas{perspective:1500px}
+.v19-journey .v18-service-tile{box-shadow:0 22px 65px #0003;border-color:#dce8db26}
+.v19-journey .v18-tile-image img{filter:contrast(1.07) saturate(.91) brightness(1.035)}
+.v19-journey .tile-inside img{object-position:center 51%;filter:contrast(1.08) saturate(.93) brightness(1.045)}
+.v19-journey .tile-outside img{object-position:center 42%;filter:contrast(1.03) saturate(.85) brightness(1.04)}
+.v19-journey .tile-wet-areas img{object-position:center 57%;filter:contrast(1.035) saturate(.84) brightness(1.07)}
+.v19-journey .tile-repair-explorer img{object-position:center 58%;filter:contrast(1.03) saturate(.90) brightness(1.055)}
+.v19-journey .tile-commercial-care img{object-position:center 46%;filter:contrast(1.065) saturate(.78) brightness(1.055)}
+.v19-journey .v18-tile-image::after{inset:0;background:linear-gradient(180deg,transparent 38%,#080c0b38 60%,#080c0bde 100%)}
+.v19-journey .v18-tile-title h3{text-shadow:0 2px 14px #000a}
+.v19-journey .v18-service-tile:hover,.v19-journey .v18-service-tile:focus-within{box-shadow:0 16px 55px #0008,0 0 0 1px #c6ff0070}
+.v19-journey .v18-process-chapter{position:relative;background:transparent;padding:clamp(66px,7.5vw,136px) var(--gutter);margin:0}
+.v19-journey .v18-process-chapter::before{height:auto;inset:0 clamp(10px,2.15vw,44px);bottom:0;z-index:-1;border-radius:clamp(26px,4vw,65px);background:radial-gradient(ellipse at 92% 6%,#fff9,transparent 47%),linear-gradient(133deg,#b8c5ba,#f4f7f3 33%,#e5ebe5 67%,#b6c7b5);box-shadow:0 30px 100px #0005,0 0 65px #a3bfa51a,inset 0 1px 1px #fff9;overflow:hidden}
+.v19-journey .v18-process::before{transform-origin:left;transform:scaleX(var(--v19-line,1));transition:transform .24s linear}
+.v19-journey .v18-process::after{content:"";position:absolute;left:0;right:0;top:35px;height:2px;background:#c6ff00;box-shadow:0 0 12px #84b500;opacity:.65;transform-origin:left;transform:scaleX(var(--v19-line,1));pointer-events:none;z-index:-1}
+.v19-journey .v18-step-no{box-shadow:0 0 0 8px #e7ece7}
+.v19-journey .v18-areas{min-height:clamp(530px,44vw,820px);padding-top:clamp(105px,10vw,180px);padding-bottom:clamp(105px,10vw,180px);background:transparent;overflow:hidden}
+.v19-journey .v18-area-image{inset:0;mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 78%,transparent 100%);-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 78%,transparent 100%)}
+.v19-journey .v18-area-image img{object-position:62% 45%;transform:scale(1.075) translateY(var(--v19-photo-y,0px));filter:saturate(.8) contrast(1.05);transition:none}
+.v19-journey .v18-area-image::after{background:linear-gradient(90deg,#0a100d 0%,#0a100df4 21%,#0a100db0 42%,#0a100d40 67%,#0a100d0f 100%),linear-gradient(0deg,#0a100d 0%,transparent 30%,transparent 80%,#0a100d70 100%)}
+.v19-journey .v18-about{padding-top:clamp(16px,3vw,60px);padding-bottom:clamp(55px,7vw,125px)}
+.v19-journey .v18-about-panel{box-shadow:7px 9px 0 #c6ff00,0 30px 80px #0005}
+.v19-journey .v18-projects{padding-top:clamp(45px,6vw,110px);background:radial-gradient(ellipse at 50% 55%,#40553e38,transparent 65%)}
+.v19-journey .kf-location{background:radial-gradient(ellipse at 65% 50%,#304b3238,transparent 68%);padding-top:clamp(65px,7vw,130px)}
+.v19-journey .v18-contact{background:radial-gradient(ellipse at 85% 20%,#2e422c2e,transparent 65%)}
+.kiwifix-home .space-footer{background:linear-gradient(#080b09,#030604);border-top:0}
+/* Only enabled after intersection observer has initialized; normal HTML is always available without JS. */
+[data-v19-motion="pending"]{opacity:.16;translate:0 18px}
+[data-v19-motion="entering"]{animation-duration:var(--v19-time,820ms);animation-delay:var(--v19-delay,0ms);animation-timing-function:cubic-bezier(.18,.75,.18,1);animation-fill-mode:both}
+[data-v19-fx="title"][data-v19-motion="entering"]{animation-name:v19-title}
+[data-v19-fx="card"][data-v19-motion="entering"]{animation-name:v19-card;--v19-time:960ms}
+[data-v19-fx="card"][data-v19-motion="entering"] img{animation:v19-photo-mask 1050ms var(--v19-delay,0ms) cubic-bezier(.18,.78,.25,1) both}
+[data-v19-fx="step"][data-v19-motion="entering"]{animation-name:v19-step}
+[data-v19-fx="step"][data-v19-motion="entering"] .v18-step-no{animation:v19-node 970ms var(--v19-delay,0ms) cubic-bezier(.2,.7,.2,1) both}
+[data-v19-fx="process"][data-v19-motion="entering"]{animation-name:v19-process;--v19-time:980ms}
+[data-v19-fx="area"][data-v19-motion="entering"]{animation-name:v19-area;--v19-time:1100ms}
+[data-v19-fx="credential"][data-v19-motion="entering"]{animation-name:v19-credential;--v19-time:860ms}
+[data-v19-fx="gallery"][data-v19-motion="entering"]{animation-name:v19-gallery;--v19-time:880ms}
+[data-v19-fx="map"][data-v19-motion="entering"]{animation-name:v19-map;--v19-time:880ms}
+[data-v19-fx="contact"][data-v19-motion="entering"]{animation-name:v19-contact;--v19-time:880ms}
+[data-v19-fx="footer"][data-v19-motion="entering"]{animation-name:v19-footer;--v19-time:900ms}
+@keyframes v19-title{from{opacity:.18;translate:0 38px;clip-path:inset(0 0 28% 0)}to{opacity:1;translate:0 0;clip-path:inset(0)}}
+@keyframes v19-card{from{opacity:.18;translate:0 57px;scale:.95;rotate:y var(--v19-angle,-5deg)}65%{opacity:1}to{opacity:1;translate:0 0;scale:1;rotate:y 0deg}}
+@keyframes v19-photo-mask{from{clip-path:inset(0 0 28% 0);transform:scale(1.07)}to{clip-path:inset(0);transform:scale(1)}}
+@keyframes v19-process{from{opacity:.18;translate:0 26px;clip-path:inset(0 12% 30% 0 round 24px)}to{opacity:1;translate:0 0;clip-path:inset(0)}}
+@keyframes v19-step{from{opacity:.18;translate:-14px 25px}to{opacity:1;translate:0 0}}
+@keyframes v19-node{0%{scale:.55;box-shadow:0 0 0 0 #c6ff0060}60%{scale:1.08;box-shadow:0 0 0 15px #c6ff0030}100%{scale:1;box-shadow:0 0 0 8px #e7ece7}}
+@keyframes v19-area{from{opacity:.18;translate:-35px 0;clip-path:inset(0 25% 0 0)}to{opacity:1;translate:0 0;clip-path:inset(0)}}
+@keyframes v19-credential{from{opacity:.18;translate:0 38px;scale:.965;rotate:x 5deg}to{opacity:1;translate:0 0;scale:1;rotate:x 0deg}}
+@keyframes v19-gallery{from{opacity:.18;clip-path:inset(8% 0 8% 0 round 26px)}to{opacity:1;clip-path:inset(0)}}
+@keyframes v19-map{from{opacity:.18;translate:var(--v19-direction,24px) 10px;scale:.97}to{opacity:1;translate:0 0;scale:1}}
+@keyframes v19-contact{from{opacity:.18;translate:0 40px;rotate:x -4deg;scale:.98}to{opacity:1;translate:0 0;rotate:x 0deg;scale:1}}
+@keyframes v19-footer{from{opacity:.18;translate:0 16px;clip-path:inset(0 0 32% 0)}to{opacity:1;translate:0 0;clip-path:inset(0)}}
+[data-v19-motion]:focus-within,[data-v19-motion]:target{animation:none!important;opacity:1!important;translate:none!important;rotate:none!important;scale:none!important;clip-path:none!important}
+@media(max-width:1000px){.v19-journey .v18-process::after{display:none}.v19-journey .v18-process-chapter::before{inset:0 12px}}
+@media(max-width:600px){.v19-journey .v18-process-chapter::before{inset:0 8px}.v19-journey .v18-area-image img{object-position:62% 50%}.v19-journey .v18-area-image::after{background:linear-gradient(90deg,#0a100df0 0%,#0a100db0 54%,#0a100d50 100%)}.v19-journey .v18-tile-image img{filter:contrast(1.035) saturate(.92) brightness(1.04)}}
+@media(prefers-reduced-motion:reduce){[data-v19-motion]{opacity:1!important;translate:none!important;scale:none!important;rotate:none!important;clip-path:none!important;animation:none!important}.v19-journey .v18-process::before,.v19-journey .v18-process::after{transform:none}.v19-journey .v18-area-image img{transform:scale(1.02)}}
+@media print{[data-v19-motion]{opacity:1!important;animation:none!important;translate:none!important;clip-path:none!important}}
+
+.v19-journey .v19-phrase{display:block}
+@media(max-width:600px){html[lang^=zh] .v19-journey .v18-about-story h2{font-size:31px}}

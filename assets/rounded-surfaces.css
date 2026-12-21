@@ -1,0 +1,255 @@
+/* KiwiFix V13 — a single radius system for the site's UI surfaces.
+   Load after the page styles. Architectural fields, model canvases and the
+   full-screen route viewer are intentionally not cards. */
+:root {
+  --kf-radius-card: clamp(24px, 2.1vw, 32px);
+  --kf-radius-inner: clamp(16px, 1.4vw, 20px);
+  --kf-radius-control: 14px;
+  --kf-radius-pill: 999px;
+  --kf-card-radius: var(--kf-radius-card);
+  --kf-card-radius-sm: var(--kf-radius-inner);
+}
+
+/* Main surfaces. Avoid overflow clipping: tabs, shadows and keyboard outlines
+   must remain visible outside their cards. Backgrounds follow the radius. */
+.spatial-home .work-paper,
+.page-body .p-location-form,
+.page-body .p-brief-form,
+.page-body .p-brief-preview,
+:is(.spatial-home, .page-body) .kiwi-guide-panel {
+  border-radius: var(--kf-radius-card);
+  background-clip: padding-box;
+}
+
+.spatial-home .work-project-form {
+  border-radius: inherit;
+}
+
+.spatial-home .paper-tab {
+  border-radius: var(--kf-radius-pill);
+}
+
+/* Inputs and choice chips share a softer, smaller corner. Native radio and
+   checkbox geometry is left intact. */
+.spatial-home .work-choice-row label,
+.spatial-home .work-project-result pre,
+.page-body .p-outline-symbol,
+:is(.spatial-home, .page-body) .kiwi-guide-panel__next {
+  border-radius: var(--kf-radius-inner);
+}
+
+.spatial-home .work-project-form > input,
+.spatial-home .work-project-form > textarea,
+.page-body .p-location-form input,
+.page-body .p-field input,
+.page-body .p-field select,
+.page-body .p-field textarea {
+  border-radius: var(--kf-radius-control);
+}
+
+/* The commercial choices are one segmented surface, on both the vertical
+   desktop arrangement and the horizontal mobile arrangement. */
+.spatial-home .business-modes {
+  gap: 4px;
+  padding: 5px;
+  border: 1px solid #506047;
+  border-radius: var(--kf-radius-card);
+  background: #0b100d;
+}
+
+.spatial-home .business-modes button {
+  border: 0;
+  border-radius: var(--kf-radius-inner);
+}
+
+/* Existing button shapes stay pill shaped across the home and inner pages. */
+.spatial-home .work-button,
+.page-body .p-button,
+.page-body .p-directory-nav > a,
+:is(.spatial-home, .page-body) .skip-link,
+:is(.spatial-home, .page-body) .kiwi-guide__toggle,
+:is(.spatial-home, .page-body) .kiwi-guide__minimize {
+  border-radius: var(--kf-radius-pill);
+}
+
+/* Related-service cards: retain the existing grid and bright green hover,
+   with a complete rounded outline instead of adjoining square strips. */
+.page-body .p-related-services > div {
+  gap: 16px;
+  border-top: 0;
+}
+
+.page-body .p-related-service {
+  padding: 24px;
+  border: 1px solid #aebfc8;
+  border-radius: var(--kf-radius-card);
+  background: #f9fbfc;
+  background-clip: padding-box;
+}
+
+.page-body .p-related-service:hover {
+  padding: 24px;
+  border-color: #8cac2c;
+  background: #c6ff00;
+}
+
+/* Directory and editorial entries are shallow silver surfaces. They keep
+   the existing reading order, typography and links rather than adding a new
+   container around the page or around its 3D model. */
+.page-body .p-directory-row,
+.page-body .p-directory-row:first-child {
+  margin-bottom: 14px;
+  padding: 24px;
+  border: 1px solid #b4c4cd;
+  border-radius: var(--kf-radius-card);
+  background: #ffffff91;
+  background-clip: padding-box;
+}
+
+.page-body .p-directory-row:hover {
+  padding-left: 24px;
+  background: linear-gradient(110deg, #e8f7b9, #f7fafb);
+}
+
+.page-body .p-insight-row {
+  margin-top: 18px;
+  padding: 32px;
+  border: 1px solid #acbec9;
+  border-radius: var(--kf-radius-card);
+  background: #ffffffa8;
+  background-clip: padding-box;
+}
+
+.spatial-home .notes-list > a,
+.spatial-home .notes-list > a:last-child {
+  margin-bottom: 14px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--kf-radius-card);
+  background: #ffffff59;
+  background-clip: padding-box;
+}
+
+.spatial-home .notes-list > a:hover {
+  padding-left: 28px;
+  background: #ffffffad;
+}
+
+.spatial-home .notes-list > a:last-child {
+  margin-bottom: 0;
+}
+
+/* FAQs have a rounded outer surface in both collapsed and expanded states.
+   No overflow:hidden is applied, so focus outlines and long answers remain
+   accessible. Summary hover backgrounds inherit the surface corners. */
+.spatial-home .faq-list {
+  border-top: 0;
+}
+
+.spatial-home .faq-list details {
+  margin-bottom: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--kf-radius-card);
+  background: #d1e2d108;
+  background-clip: padding-box;
+}
+
+.spatial-home .faq-list summary {
+  padding: 24px;
+  border-radius: inherit;
+}
+
+.spatial-home .faq-list details > div {
+  padding: 0 24px 26px;
+}
+
+.spatial-home .faq-list summary:hover {
+  background: #d1e2d109;
+}
+
+.page-body .p-faq-item,
+.page-body .p-faq-item:first-child {
+  margin-bottom: 16px;
+  border: 1px solid #b4c7d2;
+  border-radius: var(--kf-radius-card);
+  background: #ffffffb3;
+  background-clip: padding-box;
+}
+
+.page-body .p-faq-item summary {
+  padding: 28px 64px 28px 24px;
+  border-radius: inherit;
+}
+
+.page-body .p-faq-item summary::after {
+  right: 22px;
+  top: 28px;
+}
+
+.page-body .p-faq-item summary:hover {
+  background: #e8f4cd5c;
+}
+
+.page-body .p-faq-item > div {
+  padding: 0 24px 28px;
+}
+
+/* The navigator remains a transparent, unframed character. Only its real
+   menu, compact control strip and next-stop tile receive rounded surfaces. */
+:is(.spatial-home, .page-body) .kiwi-guide-panel__close {
+  border-radius: 50%;
+}
+
+:is(.spatial-home, .page-body) .kiwi-guide.is-compact .kiwi-guide__controls,
+:is(.spatial-home, .page-body) .kiwi-guide.is-tiny .kiwi-guide__controls {
+  border-radius: var(--kf-radius-inner);
+}
+
+:is(.spatial-home, .page-body) #kf-offline-notice {
+  border-radius: var(--kf-radius-inner);
+}
+
+@media (max-width: 600px) {
+  .page-body .p-related-services > div {
+    gap: 12px;
+  }
+
+  .page-body .p-related-service,
+  .page-body .p-related-service:hover,
+  .page-body .p-directory-row,
+  .page-body .p-directory-row:first-child,
+  .page-body .p-directory-row:hover {
+    padding: 21px 20px;
+  }
+
+  .page-body .p-insight-row {
+    padding: 25px 22px;
+  }
+
+  .spatial-home .notes-list > a,
+  .spatial-home .notes-list > a:last-child,
+  .spatial-home .notes-list > a:hover {
+    padding: 24px 20px;
+  }
+
+  .spatial-home .faq-list summary {
+    padding: 23px 20px;
+  }
+
+  .spatial-home .faq-list details > div {
+    padding: 0 20px 24px;
+  }
+
+  .page-body .p-faq-item summary {
+    padding: 24px 58px 24px 20px;
+  }
+
+  .page-body .p-faq-item summary::after {
+    right: 18px;
+    top: 24px;
+  }
+
+  .page-body .p-faq-item > div {
+    padding: 0 20px 25px;
+  }
+}

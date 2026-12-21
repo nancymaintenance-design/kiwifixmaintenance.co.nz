@@ -1,0 +1,167 @@
+/* KiwiFix V26 — architectural continuity, one shared environment after H1.
+   All photographs already belong to the V25 case archive. No new renderer,
+   requests, scroll listeners, continuous effects, or transformation of maps. */
+.kiwifix-home .v26-contact-continuum {
+  position:relative;isolation:isolate;overflow:clip;
+  /* V37: the pure-black project stage meets this existing environment without
+     a cut line. Fade only the background, not the project images or map. */
+  --kf-project-location-fade:clamp(180px,13vw,260px);
+  background:linear-gradient(180deg,#000 0%,#000000ef 10%,#000000af 32%,#00000055 58%,#00000013 82%,transparent 100%)
+      top center / 100% var(--kf-project-location-fade) no-repeat,
+    radial-gradient(ellipse at 92% 24%,#344a32 0%,#15271e 28%,transparent 61%),
+    radial-gradient(ellipse at 2% 63%,#1f493c 0%,#142e26 31%,transparent 66%),
+    linear-gradient(160deg,#10221d 0%,#111c15 28%,#182b23 56%,#0a1813 82%,#0a100d 100%);
+}
+/* One common architectural material field behind the map and the enquiry paper.
+   Secondary large-scale planes connect the pale map surround to the silver form. */
+.v26-contact-continuum::before {
+  content:"";position:absolute;z-index:-2;inset:0;pointer-events:none;
+  background:linear-gradient(122deg,transparent 27%,#b7cbb40e 27.15%,#c8dacc12 43%,transparent 43.15%),
+    linear-gradient(158deg,transparent 38%,#a5c3ae18 38.08%,#dce5dc09 63%,transparent 63.1%),
+    radial-gradient(ellipse at 75% 54%,#d5e9a71e,transparent 51%);
+  /* Delay the translucent architecture planes until the black entry opens. */
+  mask-image:linear-gradient(180deg,transparent 0px,transparent 12px,#000 var(--kf-project-location-fade));
+}
+.v26-continuum-photo{
+  position:absolute;z-index:-1;pointer-events:none;left:0;right:0;top:22%;bottom:0;
+  background-image:linear-gradient(90deg,#11251de8 0%,#142b20a3 31%,#11251d70 53%,#11251dd9 82%),
+    linear-gradient(0deg,#0c1815 0%,transparent 48%,#14271e 100%),url("gallery/large/kf-0949.webp");
+  background-size:cover;background-position:center,center,center 58%;
+  mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000d 53%,transparent 100%);
+  opacity:.82;
+}
+.v26-contact-continuum .kf-location {background:transparent!important;padding-top:clamp(42px,5vw,84px);padding-bottom:clamp(35px,4vw,78px);overflow:visible}
+.v26-contact-continuum .kf-location-grid {opacity:.55;mask-image:linear-gradient(180deg,transparent 3%,#000 43%,#0004 81%,transparent)}
+.v26-contact-continuum .kf-location-word{color:#c4ead00d;top:0;mask-image:linear-gradient(180deg,transparent 0%,#000 48%)}
+.v26-contact-continuum .kf-location-layout{z-index:2}
+.v26-contact-continuum .kf-location-eyebrow{transform:none;background:none;border:0;padding:0;margin:0 0 20px;color:var(--acid)}
+.v26-contact-continuum .kf-location h2{color:var(--ink)}
+.v26-contact-continuum .kf-location h2>span:last-child{color:#c6ff00}
+.v26-contact-continuum .kf-location-lead{color:#d7e4d9}
+.v26-contact-continuum .kf-location-map-shell{box-shadow:7px 8px 0 #8b9584,14px 16px 0 #2f4736,0 28px 90px #07110dad}
+.v26-contact-continuum .kf-location-map-wrap{z-index:1}
+.v26-flow-fold{position:relative;height:clamp(112px,12vw,228px);margin-top:clamp(-59px,-3vw,-22px);margin-bottom:clamp(-49px,-2.7vw,-20px);pointer-events:none;z-index:1;overflow:visible}
+.v26-flow-fold::before {
+ content:"";position:absolute;inset:-35% 0 -20%;background:linear-gradient(120deg,#b3c4be08 0%,#d0dfd63b 47%,#849e8a30 60%,#bde6bb26 100%);
+ clip-path:polygon(100% 3%,100% 33%,60% 93%,22% 100%,0 84%,0 67%,26% 84%,59% 68%);
+ mask-image:linear-gradient(90deg,transparent,#000 19%,#000 98%);
+}
+.v26-flow-fold>i{position:absolute;inset:0;display:block;pointer-events:none;background:#c6ff00;clip-path:polygon(100% 2%,100% 3.5%,59% 74%,24% 92%,0 80%,0 78%,24% 90.5%,59% 72.5%);opacity:.9}
+.v26-flow-fold>i:nth-child(2){inset:-13% 0 -15%;background:#c8ded5;clip-path:polygon(100% 22%,100% 22.7%,59% 81%,24% 97%,0 85%,0 84.2%,24% 96.2%,59% 80.2%);opacity:.38}
+.v26-flow-fold>i:nth-child(3){inset:0;background:linear-gradient(90deg,transparent,#c8ff00 74%,#e9ffb4);clip-path:polygon(100% 2%,100% 5%,92% 19%,92% 15%);opacity:1;filter:drop-shadow(0 1px 8px #c6ff00)}
+.v26-contact-continuum .v18-contact {
+  position:relative;background:transparent!important;isolation:isolate;z-index:2;
+  padding-top:clamp(26px,3vw,56px);padding-bottom:clamp(64px,7.5vw,138px);
+}
+.v26-contact-continuum .v18-contact::before{
+  content:"";position:absolute;z-index:-2;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse at 12% 17%,#08150cc7,transparent 68%),linear-gradient(180deg,transparent 12%,#0a181337 47%,#0a110d 98%);
+}
+.v26-contact-continuum .v18-contact::after{
+  content:"";position:absolute;z-index:-1;right:0;top:-2%;bottom:3%;width:60%;pointer-events:none;
+  background:linear-gradient(132deg,#dce5dc16,#d3efad27 41%,#c6ff000a 75%,transparent);
+  clip-path:polygon(17% 0,100% 8%,100% 100%,0 91%,0 17%);
+  mask-image:linear-gradient(180deg,#000 4%,#000c 60%,transparent 100%);
+}
+.v26-contact-continuum .v18-contact-copy{align-self:start;padding-top:clamp(18px,3vw,54px)}
+.v26-contact-continuum .v18-contact-copy h2{font-size:clamp(40px,4.6vw,84px);line-height:1.04;max-width:none;text-wrap:pretty}
+.v26-contact-continuum .v18-contact-copy h2>.v19-phrase:last-child{color:#c6ff00}
+.v26-contact-continuum .v18-contact-copy .v18-lead{max-width:560px;color:#e0e9df}
+.v26-contact-continuum .v18-contact .care-brief-paper{border:1px solid #f2f9e1;border-top:4px solid #c6ff00;background:linear-gradient(150deg,#f9fcf3,#e0e8de);box-shadow:10px 12px 0 #7f9987,19px 23px 0 #284236,0 34px 90px #040c09a8}
+.v26-contact-continuum .v18-contact .paper-tab{background:#c6ff00;color:#101711}
+.v26-contact-continuum .v18-contact-faq{border-radius:18px;border:1px solid #b6d6b323;background:#0c1c14ad;padding:20px 23px;max-width:600px}
+.kiwifix-home .space-footer{position:relative;background:linear-gradient(180deg,#0a100d 0%,#081610 55%,#050d09 100%);border-top:0}
+.kiwifix-home .space-footer::before{content:"";position:absolute;left:var(--gutter,5.2vw);right:var(--gutter,5.2vw);top:0;height:1px;background:linear-gradient(90deg,transparent,#c6ff006e 32%,#a7c4b66b 63%,transparent);pointer-events:none}
+/* Continuous chapter lighting. Different shapes per handover, not a repeated black separator. */
+.kiwifix-home .v19-journey{background:radial-gradient(ellipse at 90% 9%,#28412d44,transparent 30%),radial-gradient(ellipse at 16% 53%,#1d3a2c70,transparent 27%),radial-gradient(ellipse at 82% 70%,#244b3b58,transparent 30%),linear-gradient(180deg,#0a100b,#14231a 40%,#10241d 65%,#0a1813 92%,#0a100d)}
+.v26-contact-continuum .v18-contact-copy .v18-kicker,.v19-journey #areas .v18-kicker{color:#c6ff00}
+.v19-journey.v22-journey #areas{overflow:hidden;padding-top:clamp(36px,3.1vw,58px);padding-bottom:clamp(38px,3.1vw,58px)}
+.v19-journey.v22-journey #areas::before{background:radial-gradient(ellipse at 70% 46%,#0e526840 0%,#123e3524 42%,transparent 75%);mask-image:linear-gradient(transparent,#000 15%,#000 84%,transparent)}
+/* The original photographs, positions and city anchors do not move; only their name line changes. */
+#areas .v18-area-copy h2{font-size:clamp(39px,4.25vw,77px);line-height:1.08}
+.kf-nz-label .kf-nz-card-text{padding:7px 6px 5px;gap:0}
+.kf-nz-label .kf-nz-city-name{font-size:clamp(12px,1.15cqw,17px)}
+.kf-nz-mobile-cities .kf-nz-card-text{padding-left:8px}
+.kf-nz-mobile-cities .kf-nz-city-name{font-size:clamp(12px,1.65vw,15px)}
+.v19-journey .v18-about{padding-top:clamp(22px,3vw,56px);padding-bottom:clamp(28px,3vw,56px);overflow:visible}
+.v19-journey .v18-about::before{
+  content:"";position:absolute;inset:-7% 0 -17%;z-index:-2;pointer-events:none;
+  background:linear-gradient(132deg,transparent 6%,#d5e4d120 26%,#7394831e 59%,transparent 90%);
+  clip-path:polygon(0 40%,100% 2%,100% 82%,0 100%);mask-image:linear-gradient(180deg,transparent,#000 19%,#000 73%,transparent);
+}
+.v19-journey .v18-about-panel{box-shadow:5px 7px 0 #9caf9d,10px 13px 0 #c6ff00,0 28px 80px #0005}
+.v19-journey .v18-projects{padding-top:clamp(64px,7vw,120px);padding-bottom:clamp(34px,3vw,60px);background:transparent!important;overflow:visible}
+.v19-journey .v18-projects::before{
+  content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 55%,#81b08227,transparent 58%),
+   radial-gradient(ellipse at 1% 65%,#265e5236,transparent 50%),radial-gradient(ellipse at 92% 85%,#43673528,transparent 50%);
+  mask-image:linear-gradient(180deg,transparent,#000 19%,#000 78%,transparent);
+}
+.v19-journey .v18-project-head > div:first-child{border-left:3px solid #c6ff00;padding-left:clamp(13px,1.5vw,26px)}
+.v19-journey .v18-project-head h2{font-size:clamp(39px,4.9vw,92px)}
+.v19-journey .v18-services{background:transparent!important;padding-bottom:clamp(44px,5.2vw,94px)}
+.v19-journey .v18-process-chapter::before{box-shadow:0 24px 85px #0006,0 0 65px #b4d3b821,inset 0 1px 1px #fff9}
+@media(max-width:1100px){
+ .v19-journey.v22-journey #areas{padding:46px var(--gutter) 40px}
+ #areas .v18-area-copy h2{font-size:clamp(37px,6vw,64px)}
+ .v26-contact-continuum .v18-contact-copy h2{font-size:clamp(37px,5.7vw,70px)}
+ .v26-contact-continuum .v18-contact::after{width:73%}
+}
+@media(max-width:760px){
+ .v26-contact-continuum .kf-location{padding-top:52px;padding-bottom:37px}
+ .v26-contact-continuum .v18-contact{padding-top:19px}
+ .v26-contact-continuum .v18-contact-copy{padding-top:14px}
+ .v26-flow-fold{height:112px;margin-top:-26px;margin-bottom:-15px}
+ .v26-contact-continuum .v18-contact::after{width:100%;opacity:.65}
+ .v26-continuum-photo{top:32%;opacity:.7;background-position:center,center,43% center}
+ .v26-contact-continuum .v18-contact .care-brief-paper{box-shadow:6px 8px 0 #779380,12px 16px 0 #294639,0 24px 48px #010b09a6;margin-right:8px;width:calc(100% - 8px)}
+ .v19-journey .v18-project-head > div:first-child{padding-left:14px}
+ .v19-journey .v18-about{padding-top:27px;padding-bottom:27px}
+ .v19-journey .v18-projects{padding-top:47px;padding-bottom:36px}
+}
+@media(prefers-reduced-motion:reduce),print{
+ .v26-flow-fold,.v26-flow-fold i,.v26-contact-continuum *{animation:none!important;transition:none!important}
+}
+
+/* V28 user-approved rollback: V26 retains every layout; project gallery only
+   uses the V27 pure black background. No dimensions or interaction changes. */
+.kiwifix-home .v19-journey .v18-projects{background:#000!important}
+.kiwifix-home .v19-journey .v18-projects::before{content:none;background:none}
+.kiwifix-home #projects .v18-gallery-stage,
+.kiwifix-home #projects .kf-gallery,
+.kiwifix-home #projects .kf-stage,
+.kiwifix-home #projects .kf-canvas{background:#000!important}
+
+/* V29: keep V28 intact; only the exterior canvas of the About panel is black. */
+.kiwifix-home .v19-journey .v18-about{background:#000!important}
+.kiwifix-home .v19-journey .v18-about::before{content:none;background:none}
+
+/* V30 — Map to About: use a single continuous environmental shadow.
+   Only the lower map backdrop fades; terrain, city cards, legend and
+   all interactions stay above it. V29 About and project areas remain pure black. */
+.kiwifix-home .v19-journey.v22-journey #areas::after{
+  content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;
+  height:clamp(180px,16vw,300px);pointer-events:none;
+  background:linear-gradient(180deg,
+    transparent 0%,#0000000d 18%,#00000038 38%,#00000091 61%,#000000e3 84%,#000 98%,#000 100%);
+}
+/* Preserve the original data and photographic licences, without presenting
+   provider names as KiwiFix service copy. Native details stays accessible. */
+#areas .kf-map-credits{
+  margin:0;text-align:left;width:fit-content;max-width:100%;
+  color:#b5c2b9;
+}
+#areas .kf-map-credits summary{
+  display:list-item;width:fit-content;max-width:100%;padding:5px 0;
+  font-size:11px;line-height:1.45;text-decoration:none;cursor:pointer;
+}
+#areas .kf-map-credits summary:hover,#areas .kf-map-credits summary:focus-visible{
+  color:#edf5ec;text-decoration:underline;text-underline-offset:3px;
+}
+#areas .kf-map-credits summary:focus-visible{outline:1px solid #c6ff00;outline-offset:4px;border-radius:3px}
+#areas .kf-map-credits[open]{width:min(100%,820px);margin-top:6px;overflow-wrap:anywhere}
+#areas .kf-map-credits .kf-nz-credit{text-align:left;margin:7px 0 10px;line-height:1.6}
+@media(max-width:960px){
+  .kiwifix-home .v19-journey.v22-journey #areas::after{height:clamp(155px,24vw,220px)}
+  #areas .kf-map-credits summary{font-size:11px;min-height:32px;padding:7px 0}
+}

@@ -1,0 +1,59 @@
+/* Distinct chapter entrances: compositor-only opacity/translation/scale.
+   No continuous layout updates, scroll scrubbing, blur or WebGL effects added. */
+.v22-journey .v18-service-atlas{perspective:none}
+.v22-journey .tile-repair-explorer img.v20-selected-photo{object-position:50% 46%;filter:contrast(1.025) saturate(.94) brightness(1.035)}
+.v22-journey .v18-services{background:radial-gradient(ellipse at 88% 5%,#3d572319,transparent 62%);isolation:isolate}
+[data-v22-motion="waiting"]{opacity:.035}
+[data-v22-motion="entering"]{animation-duration:var(--v22-time,850ms);animation-delay:var(--v22-delay,0ms);animation-timing-function:cubic-bezier(.19,.72,.2,1);animation-fill-mode:both}
+[data-v22-fx="title"][data-v22-motion="entering"]{animation-name:kf22-title}
+[data-v22-fx="card"][data-v22-motion="entering"]{animation-name:kf22-card}
+[data-v22-fx="sweep"][data-v22-motion="entering"]{animation-name:kf22-sweep}
+[data-v22-fx="step"][data-v22-motion="entering"]{animation-name:kf22-step}
+[data-v22-fx="scene"][data-v22-motion="entering"]{animation-name:kf22-scene}
+[data-v22-fx="side"][data-v22-motion="entering"]{animation-name:kf22-side}
+[data-v22-fx="sheet"][data-v22-motion="entering"]{animation-name:kf22-sheet}
+[data-v22-fx="project"][data-v22-motion="entering"]{animation-name:kf22-project}
+[data-v22-fx="mapcopy"][data-v22-motion="entering"]{animation-name:kf22-mapcopy}
+[data-v22-fx="mapedge"][data-v22-motion="entering"]{animation-name:kf22-mapedge}
+[data-v22-fx="form"][data-v22-motion="entering"]{animation-name:kf22-form}
+[data-v22-fx="footer"][data-v22-motion="entering"]{animation-name:kf22-footer}
+@keyframes kf22-title{0%{opacity:.02;translate:0 56px}65%{opacity:1}100%{opacity:1;translate:0 0}}
+@keyframes kf22-card{0%{opacity:.03;translate:calc(28px * var(--v22-dir,1)) 72px;scale:.94}62%{opacity:1}100%{opacity:1;translate:0 0;scale:1}}
+@keyframes kf22-sweep{0%{opacity:.03;translate:-38px 0}100%{opacity:1;translate:0 0}}
+@keyframes kf22-step{0%{opacity:.03;translate:0 34px;scale:.95}70%{opacity:1;translate:0 -3px;scale:1.015}100%{opacity:1;translate:0 0;scale:1}}
+@keyframes kf22-scene{0%{opacity:.02;scale:1.045;translate:18px 0}100%{opacity:1;scale:1;translate:0 0}}
+@keyframes kf22-side{0%{opacity:.02;translate:-52px 10px}100%{opacity:1;translate:0 0}}
+@keyframes kf22-sheet{0%{opacity:.03;translate:38px 48px;scale:.975}74%{opacity:1;translate:-2px -2px;scale:1}100%{opacity:1;translate:0 0;scale:1}}
+@keyframes kf22-project{0%{opacity:.02;translate:0 28px;scale:.96}100%{opacity:1;translate:0 0;scale:1}}
+@keyframes kf22-mapcopy{0%{opacity:.02;translate:-45px 15px}100%{opacity:1;translate:0 0}}
+@keyframes kf22-mapedge{0%{opacity:.22;translate:0 8px}100%{opacity:1;translate:0 0}}
+@keyframes kf22-form{0%{opacity:.03;translate:38px 45px;scale:.975}100%{opacity:1;translate:0 0;scale:1}}
+@keyframes kf22-footer{0%{opacity:.03;translate:0 25px}100%{opacity:1;translate:0 0}}
+/* One short progress-line opening, and a node pulse as each process step appears. */
+.v22-journey .v18-step[data-v22-motion="entering"] .v18-step-no{animation:kf22-node 850ms var(--v22-delay,0ms) cubic-bezier(.2,.7,.2,1) both}
+@keyframes kf22-node{0%{scale:.65}65%{scale:1.12}100%{scale:1}}
+/* The real gallery WebGL canvas and live Google iframe never receive an entrance transform/opacity/blur. */
+.v22-journey .kf-location-map-wrap,.v22-journey .kf-location-map-shell,.v22-journey .kf-location-map-stage,.v22-journey .kf-location-map{filter:none!important;transform:none!important;backdrop-filter:none!important}
+[data-v22-motion]:focus-within,[data-v22-motion]:target,.fx-motion-paused [data-v22-motion],.fx-reduced-motion [data-v22-motion]{opacity:1!important;translate:none!important;scale:none!important;animation:none!important}
+html[data-v21-spatial="event-only"] .fx-spatial-canvas,html[data-v21-spatial="event-only"] .fx-water-canvas{display:none}
+@media(max-width:767px){[data-v22-motion="entering"]{animation-name:kf22-mobile!important;animation-duration:650ms;animation-delay:min(var(--v22-delay,0ms),130ms)}@keyframes kf22-mobile{from{opacity:.04;translate:0 27px}to{opacity:1;translate:0 0}}}
+@media(prefers-reduced-motion:reduce),print{[data-v22-motion]{opacity:1!important;translate:none!important;scale:none!important;animation:none!important}}
+.v22-journey .v18-process:has(.v18-step[data-v22-motion="entering"])::after{animation:kf22-progress 950ms cubic-bezier(.2,.7,.2,1) both}
+@keyframes kf22-progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+/* Brief accent movements give chapters distinctly different visual identities. */
+.v22-journey .v18-service-tile[data-v22-motion="entering"] .v18-tile-image::before{content:"";position:absolute;z-index:2;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 15%,#c6ff0038 45%,#fff2 52%,transparent 80%);animation:kf22-image-sheen 950ms var(--v22-delay,0ms) ease-out both}
+@keyframes kf22-image-sheen{0%{translate:-100% 0;opacity:.85}100%{translate:100% 0;opacity:0}}
+.v22-journey .v18-about-panel:has(.v18-credentials[data-v22-motion="entering"])::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 18%,#ffffff55 46%,transparent 66%);animation:kf22-metal 910ms ease-out both}
+@keyframes kf22-metal{0%{translate:-100% 0;opacity:0}28%{opacity:1}100%{translate:100% 0;opacity:0}}
+.v22-journey .v18-project-head[data-v22-motion="entering"]>div:first-child::after{content:"";display:block;height:2px;width:min(100%,190px);background:#c6ff00;transform-origin:left;animation:kf22-gallery-line 880ms ease-out both}
+@keyframes kf22-gallery-line{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:1}}
+.v22-journey .care-brief-paper[data-v22-motion="entering"] .kf-enquiry-field{animation:kf22-field 760ms cubic-bezier(.2,.7,.2,1) both}
+.v22-journey .care-brief-paper[data-v22-motion="entering"] .kf-enquiry-field:nth-child(2){animation-delay:65ms}
+.v22-journey .care-brief-paper[data-v22-motion="entering"] .kf-enquiry-field:nth-child(3){animation-delay:100ms}
+.v22-journey .care-brief-paper[data-v22-motion="entering"] .kf-enquiry-field:nth-child(4){animation-delay:135ms}
+.v22-journey .care-brief-paper[data-v22-motion="entering"] .kf-enquiry-field:nth-child(5){animation-delay:170ms}
+.v22-journey .care-brief-paper[data-v22-motion="entering"] .kf-enquiry-field:nth-child(6){animation-delay:190ms}
+@keyframes kf22-field{from{opacity:.15;translate:0 15px}to{opacity:1;translate:0 0}}
+@media(max-width:767px){.v22-journey .v18-service-tile[data-v22-motion="entering"] .v18-tile-image::before,.v22-journey .v18-about-panel:has(.v18-credentials[data-v22-motion="entering"])::after{display:none}.v22-journey .care-brief-paper[data-v22-motion="entering"] .kf-enquiry-field{animation:none}}
+@media(prefers-reduced-motion:reduce),print{.v22-journey :is(.v18-tile-image,.v18-about-panel,.v18-project-head>div:first-child)::before,.v22-journey :is(.v18-tile-image,.v18-about-panel,.v18-project-head>div:first-child)::after,.v22-journey .kf-enquiry-field{animation:none!important}}
+.v22-journey .v18-project-head[data-v22-motion="entering"]>div:first-child::after{position:absolute;left:0;bottom:-10px}

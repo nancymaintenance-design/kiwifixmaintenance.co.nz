@@ -1,0 +1,35 @@
+/* V32: contact information only, scoped to homepage service-area caption,
+   service-areas hero and shared footer insertions. No global overrides. */
+.kf-contact-links{display:flex;flex-wrap:wrap;align-items:center;gap:9px clamp(12px,1.65vw,26px);min-width:0;max-width:100%;font-size:clamp(13px,1vw,16px);line-height:1.55;color:#edf6ed}
+.kf-contact-label{font-size:.82em;font-weight:700;letter-spacing:.035em;color:#a9b9ad}
+.kf-contact-links a{display:inline-block;min-width:0;max-width:100%;color:inherit;text-decoration:none;text-underline-offset:3px;font-weight:620}
+.kf-contact-links .kf-contact-phone{color:#c6ff00;white-space:nowrap}
+.kf-contact-links .kf-contact-email{overflow-wrap:anywhere;word-break:normal}
+.kf-contact-links a:hover,.kf-contact-links a:focus-visible{color:#c6ff00;text-decoration:underline}
+.kf-contact-links a:focus-visible,.kf-area-credit-link:focus-visible,.kf-footer-credits summary:focus-visible{outline:1px solid #c6ff00;outline-offset:4px;border-radius:3px}
+#areas .kf-area-contactbar{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px 20px;margin:8px 0 0;padding:2px clamp(48px,6vw,112px) 0 0;max-width:100%}
+#areas .kf-area-contactbar .kf-contact-links{flex:1 1 430px}
+#areas .kf-area-credit-link{font-size:11px;line-height:1.6;color:#b3c0b6;text-decoration:underline;text-underline-offset:2px;padding:3px 0}
+#areas .kf-area-credit-link:hover{color:#e8f4e5}
+.kf-area-direct{margin:22px 0 0;max-width:100%}
+.kf-area-direct .kf-contact-links{align-items:flex-start;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:9px 15px}
+.kf-area-direct .kf-contact-label{grid-column:1/-1;font-size:12px}
+.kf-area-direct .kf-contact-email{justify-self:start}
+.kf-footer-contact{margin:0 0 24px;max-width:100%}
+.kf-footer-contact .kf-contact-links{align-items:center}
+.space-footer .kf-footer-credits{max-width:min(100%,900px);margin:0 0 16px;text-align:left;color:#abbdae;font-size:11px;line-height:1.6;overflow-wrap:anywhere;scroll-margin-top:92px}
+.space-footer .kf-footer-credits summary{width:fit-content;max-width:100%;cursor:pointer;text-decoration:none;padding:5px 0}
+.space-footer .kf-footer-credits summary:hover{text-decoration:underline}
+.space-footer .kf-footer-credits[open]{margin:0 0 16px;padding:12px 16px;text-align:left;border:1px solid #a1c0c829;border-radius:12px;background:#101b17}
+.space-footer .kf-footer-credits .kf-nz-credit{text-align:left;margin:8px 0}
+@media(max-width:1100px){
+ #areas .kf-area-contactbar{padding-right:36px}
+}
+@media(max-width:760px){
+ #areas .kf-area-contactbar{padding-right:0;gap:7px;margin-top:4px}
+ #areas .kf-area-contactbar .kf-contact-links{flex:0 1 100%;display:grid;grid-template-columns:1fr;gap:4px}
+ #areas .kf-area-credit-link{margin:2px 0 0}
+ .kf-area-direct .kf-contact-links{grid-template-columns:1fr;gap:6px}
+ .kf-footer-contact .kf-contact-links{gap:5px;display:grid;grid-template-columns:1fr}
+ .kf-footer-contact{margin-bottom:20px}
+}

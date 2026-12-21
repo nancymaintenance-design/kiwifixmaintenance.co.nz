@@ -1,0 +1,210 @@
+{
+  "overview": {
+    "angle": 0.6,
+    "height": 15.7,
+    "width": 20.25,
+    "target": [
+      0,
+      4.55,
+      0.16
+    ],
+    "parts": {}
+  },
+  "fabric": {
+    "angle": 0.66,
+    "height": 15.3,
+    "width": 22.9,
+    "target": [
+      0.2,
+      4.55,
+      -0.15
+    ],
+    "parts": {
+      "ZONE_FABRIC": {
+        "curtain_wall": [
+          -1.7,
+          0.1,
+          -1.8
+        ],
+        "cladding": [
+          -2.0,
+          0.21,
+          -2.18
+        ]
+      }
+    }
+  },
+  "roof": {
+    "angle": 0.54,
+    "height": 17.8,
+    "width": 22.8,
+    "target": [
+      0,
+      5.35,
+      0.1
+    ],
+    "parts": {
+      "ZONE_ROOF": {
+        "roof_deck": [
+          0,
+          2.15,
+          -0.15
+        ],
+        "drainage": [
+          -1.08,
+          1.0,
+          -0.58
+        ]
+      },
+      "ZONE_PLANT": {
+        "air_handler": [
+          0,
+          2.32,
+          0.0
+        ],
+        "ductwork": [
+          0,
+          2.27,
+          -0.25
+        ],
+        "pumps": [
+          0,
+          2.28,
+          0.15
+        ]
+      }
+    }
+  },
+  "plant": {
+    "angle": 0.57,
+    "height": 18.1,
+    "width": 23.1,
+    "target": [
+      0,
+      5.45,
+      0.18
+    ],
+    "parts": {
+      "ZONE_PLANT": {
+        "air_handler": [
+          -1.45,
+          1.6,
+          -0.65
+        ],
+        "ductwork": [
+          0.7,
+          1.22,
+          0.95
+        ],
+        "pumps": [
+          -1.4,
+          0.9,
+          1.2
+        ]
+      }
+    }
+  },
+  "highlevel": {
+    "angle": 0.87,
+    "height": 15.2,
+    "width": 23.6,
+    "target": [
+      1.2,
+      4.65,
+      0.3
+    ],
+    "parts": {
+      "ZONE_HIGHLEVEL": {
+        "access_platform": [
+          2.25,
+          0.12,
+          0
+        ],
+        "rails": [
+          1.42,
+          0.32,
+          -0.1
+        ]
+      },
+      "ZONE_FABRIC": {
+        "curtain_wall": [
+          -0.3,
+          0,
+          -0.66
+        ]
+      }
+    }
+  },
+  "interior": {
+    "angle": 0.56,
+    "height": 15.7,
+    "width": 22.8,
+    "target": [
+      0,
+      4.3,
+      1.0
+    ],
+    "parts": {
+      "ZONE_INTERIOR": {
+        "office": [
+          -0.42,
+          0.12,
+          3.05
+        ],
+        "fitout": [
+          0.32,
+          0.72,
+          2.18
+        ]
+      }
+    }
+  },
+  "systems": {
+    "angle": 0.62,
+    "height": 15.1,
+    "width": 22.7,
+    "target": [
+      0.3,
+      4.3,
+      0.6
+    ],
+    "parts": {
+      "ZONE_SYSTEMS": {
+        "distribution": [
+          1.16,
+          0.3,
+          1.38
+        ],
+        "amenities": [
+          2.1,
+          0.15,
+          0.8
+        ]
+      }
+    }
+  },
+  "common": {
+    "angle": 0.57,
+    "height": 14.5,
+    "width": 21.5,
+    "target": [
+      0.2,
+      4.25,
+      0.7
+    ],
+    "parts": {
+      "ZONE_COMMON": {
+        "lobby": [
+          -0.95,
+          0.08,
+          2.28
+        ],
+        "vertical_access": [
+          1.45,
+          0.21,
+          1.22
+        ]
+      }
+    }
+  }
+}

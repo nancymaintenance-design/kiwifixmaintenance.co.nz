@@ -1,0 +1,411 @@
+.kf-roof-service {
+  --roof-tone: #37434c;
+  --roof-edge: #748690;
+}
+
+.kf-roof-service[data-roof-family="rainwater"] {
+  --roof-tone: #293c48;
+  --roof-edge: #7795a4;
+}
+
+.kf-roof-service[data-roof-family="protection"] {
+  --roof-tone: #3a3c37;
+  --roof-edge: #8b8e7e;
+}
+
+.kf-roof-service .kf-roof-hero {
+  min-height: 0;
+  padding-bottom: clamp(38px, 5vw, 76px);
+}
+
+.kf-roof-service .kf-topic-hero-grid { min-height: clamp(430px, 62svh, 645px); }
+.kf-roof-service .kf-topic-hero-copy { width: min(57%, 740px); }
+
+.kf-roof-service .kf-roof-hero h1 {
+  font-size: clamp(47px, 6.1vw, 97px);
+  max-width: 12ch;
+  text-wrap: balance;
+}
+
+html[lang^=zh] .kf-roof-service .kf-roof-hero h1 {
+  max-width: 10ch;
+  font-size: clamp(40px, 5.9vw, 93px);
+}
+
+.kf-roof-service .kf-topic-hero-image img { object-position: 56% 52%; }
+.kf-roof-service[data-roof-family="rainwater"] .kf-topic-hero-image { inset-inline-start: 32%; }
+.kf-roof-service[data-roof-family="rainwater"] .kf-topic-hero-image img { object-position: 59% 48%; }
+.kf-roof-service[data-roof-family="protection"] .kf-topic-hero-image img { object-position: 52% 45%; }
+
+.kf-roof-content {
+  padding: 0 max(var(--detail-gutter), calc((100% - var(--detail-max)) / 2)) clamp(43px, 7vw, 105px);
+  background: linear-gradient(153deg, #1d2327, #101214 44%, #141719);
+  color: #f4f7f8;
+}
+
+.kf-roof-content :is(h2,h3), .kf-roof-projects h2 { color: #f7f9fb; margin: 0; }
+.kf-roof-content h2, .kf-roof-projects h2 { font-size: clamp(29px,3.75vw,56px); font-weight: 830; letter-spacing: -.047em; line-height: 1.12; }
+.kf-roof-content p { color: #d7dfe3; font-size: clamp(15px,1.25vw,19px); line-height: 1.68; margin: 0; }
+
+.kf-roof-scope {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,.88fr);
+  align-items: stretch;
+  scroll-margin-top: 17px;
+  border: 1px solid var(--roof-edge);
+  border-radius: 8px clamp(20px,4vw,64px) 8px clamp(20px,4vw,64px);
+  overflow: hidden;
+  background: linear-gradient(100deg,var(--roof-tone),#22292c 71%);
+}
+
+.kf-roof-scope > div, .kf-roof-assurance { padding: clamp(23px,4.1vw,64px); }
+.kf-roof-scope ul { list-style: none; padding: 0; margin: clamp(16px,2.3vw,32px) 0 0; }
+.kf-roof-scope li { padding: 12px 0 12px 25px; border-bottom: 1px solid #66737a; position: relative; line-height: 1.42; font-size: clamp(15px,1.35vw,20px); }
+.kf-roof-scope li::before { content: ""; position: absolute; width: 10px; height: 2px; left: 0; top: 22px; background: var(--detail-lime); }
+.kf-roof-scope li:last-child { border: 0; }
+.kf-roof-assurance {
+  color: #101619;
+  background:
+    radial-gradient(ellipse at 22% 4%,#fff 0,transparent 68%),
+    linear-gradient(139deg,#e7edf0,#d9e2e7 67%,#aab8c0);
+}
+
+.kf-roof-assurance h2 { color: #172024; }
+.kf-roof-assurance p { color: #26343c; margin-top: clamp(15px,2vw,28px); max-width: 49ch; }
+.kf-roof-process { margin-top: clamp(52px,7vw,108px); }
+.kf-roof-process ol {
+  list-style: none;
+  padding: 0;
+  margin: clamp(23px,4vw,50px) 0 0;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: clamp(18px,3.3vw,48px);
+}
+.kf-roof-process li {
+  position: relative;
+  border-top: 1px solid var(--roof-edge);
+  padding: clamp(21px,2.7vw,38px) clamp(4px,1.1vw,16px) clamp(15px,2vw,29px) 0;
+}
+.kf-roof-process li::before { content: ""; position: absolute; width: 9px; height: 9px; border-radius: 50%; top: -5px; left: 0; background: var(--detail-lime); }
+.kf-roof-process h3 { font-size: clamp(20px,2.2vw,31px); line-height: 1.14; letter-spacing: -.035em; margin-bottom: 14px; }
+.kf-roof-process p { max-width: 62ch; }
+.kf-roof-process p + p { margin-top: 12px; }
+
+.kf-roof-faq, .kf-roof-related { margin-top: clamp(27px,5vw,74px); }
+.kf-roof-faq details { border-bottom: 1px solid #67737a; }
+.kf-roof-faq details:first-of-type { margin-top: 19px; border-top: 1px solid #67737a; }
+.kf-roof-faq summary { cursor: pointer; padding: 15px 0; font-weight: 720; line-height: 1.5; }
+.kf-roof-faq details p { margin: 0 0 16px; max-width: 76ch; }
+.kf-roof-related > div { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; margin-top: 17px; }
+.kf-roof-related a { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 16px 18px; background: #242b30; border: 1px solid #5e6a73; border-radius: 12px; color: #f6f8f9; font-weight: 720; }
+.kf-roof-related a span:last-child { color: var(--detail-lime); }
+.kf-roof-related a:hover { background: var(--roof-tone); }
+.kf-roof-projects { margin: 0; padding: clamp(34px,5vw,70px) max(var(--detail-gutter), calc((100% - var(--detail-max)) / 2)); background: #151719; color: #fff; }
+
+.kf-roof-editorial {
+  --roof-ink: #202523;
+  --roof-paper: #f6f6ef;
+  --roof-book-pad: clamp(26px,3.8vw,65px);
+  --roof-chapter-gap: clamp(39px,5vw,78px);
+  --roof-rule: #c4d0cf38;
+  background:
+    radial-gradient(ellipse 75% 470px at 50% 620px, #35403d61, transparent),
+    linear-gradient(#101214, #15191b 700px, #101214 1680px, #171c1d 83%, #111516);
+}
+
+.kf-roof-editorial .kf-roof-scope { padding-top: clamp(16px,2.8vw,44px); background: transparent; border: 0; border-radius: 0; overflow: visible; }
+.kf-roof-editorial .kf-roof-scope > div { padding: 0 clamp(22px,4vw,64px) 0 0; }
+.kf-roof-editorial .kf-roof-scope li { border-color: #e1e9e32c; }
+.kf-roof-editorial .kf-roof-assurance {
+  align-self: start;
+  padding: 0 0 0 clamp(22px,4vw,64px);
+  border-inline-start: 1px solid #e1e9e34f;
+  background: transparent;
+}
+.kf-roof-editorial .kf-roof-assurance h2 { color: #f7f9fb; }
+.kf-roof-editorial .kf-roof-assurance p { color: #d7dfe3; }
+.kf-roof-case-action { flex: none; }
+.kf-roof-case-action a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 23px;
+  min-height: 46px;
+  padding: 8px 17px;
+  border: 1px solid #b1d05c91;
+  border-radius: 99px;
+  color: #e5f4bd;
+  font-weight: 720;
+  text-decoration: none;
+}
+.kf-roof-case-action a:hover, .kf-roof-case-action a:focus-visible { background: #303b24; color: #f3ffdd; }
+
+.kf-roof-inspection { margin-block: var(--roof-chapter-gap) clamp(30px,4.4vw,66px); scroll-margin-top: 24px; }
+.kf-roof-spread {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  margin-inline: 4px;
+  filter: drop-shadow(0 19px 25px #0007);
+}
+.kf-roof-spread::before {
+  content: "";
+  position: absolute;
+  inset: 15% 2% -2%;
+  z-index: -3;
+  border-radius: 37% 30% 10% 17%;
+  background: #050708;
+  filter: blur(10px);
+  pointer-events: none;
+}
+.kf-roof-book-leaf {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: clamp(35px,4vw,67px) var(--roof-book-pad) clamp(31px,3.3vw,59px);
+  color: var(--roof-ink);
+}
+.kf-roof-book-leaf::before, .kf-roof-book-leaf::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  clip-path: var(--roof-leaf-outline);
+  border-radius: var(--roof-leaf-radius);
+}
+.kf-roof-book-leaf::before { z-index: -1; background: var(--roof-page-surface); }
+.kf-roof-book-leaf::after {
+  z-index: -2;
+  inset: -13px -8px -8px;
+  transform: var(--roof-page-offset);
+  background: linear-gradient(174deg,#f1f3ee 0 4px,#aebcb5 5px,#e5ebe5 7px 12px,#c3cec7 13px,#edf0ec 15px 19px,#c7d1cb 20px,#dce3dd 26px 96%,#a4b4aa 97%,#c5cec9 98%,#e1e6df 99%);
+}
+.kf-roof-book-opening {
+  --roof-leaf-outline: polygon(0 8%, 2% 4%, 7% 3%, 22% 3.7%, 40% 4.5%, 61% 5.7%, 82% 6.7%, 100% 7.4%, 100% 97.5%, 77% 98%, 48% 97.2%, 21% 95.5%, 5% 94%, 1.7% 92.4%, 0 89%);
+  --roof-leaf-radius: 4.8% 0 0 6%;
+  --roof-page-offset: perspective(1000px) rotateY(3deg) rotate(-.9deg);
+  --roof-page-surface: linear-gradient(90deg,#e4ebe7,#f6f8f4 8%,#f3f6f2 86%,#e4ebe5 96%,#acb8b1);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.kf-roof-book-photos {
+  --roof-leaf-outline: polygon(0 7.4%, 18% 7.1%, 40% 6.2%, 61% 4.7%, 80% 3%, 94% 1%, 98% .5%, 100% 3%, 100% 94.9%, 98.1% 98%, 94.5% 99%, 77% 98.9%, 50% 98%, 26% 97.4%, 0 97.5%);
+  --roof-leaf-radius: 0 4.6% 5% 0;
+  --roof-page-offset: perspective(900px) rotateY(-3deg) rotate(.85deg);
+  --roof-page-surface: linear-gradient(90deg,#a5b2ad,#e4ebe6 3.5%,#f8faf6 13%,#f6f8f4 88%,#e4ebe7);
+  padding-inline: clamp(19px,2.8vw,48px);
+}
+.kf-roof-inspection .kf-roof-book-subject {
+  width: 100%;
+  margin-bottom: clamp(14px,1.85vw,26px);
+  padding-block-end: 8px;
+  border-bottom: 1px solid #879f9944;
+  color: #405b5b;
+  font-size: clamp(12px,.92vw,15px);
+  font-weight: 730;
+}
+.kf-roof-inspection h2 {
+  max-width: 16ch;
+  color: #263c3b;
+  font-family: Georgia, "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+  font-size: clamp(33px,3.9vw,61px);
+  font-weight: 700;
+  letter-spacing: -.042em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+html[lang^=zh] .kf-roof-inspection h2 {
+  max-width: 8em;
+  white-space: pre-line;
+  text-wrap: wrap;
+  letter-spacing: -.045em;
+  font-size: clamp(32px,3.35vw,56px);
+}
+.kf-roof-book-opening h2 + p { color: #405654; max-width: 44ch; margin-top: clamp(13px,1.8vw,24px); }
+.kf-roof-book-opening a {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 42px;
+  margin-top: clamp(22px,3vw,43px);
+  padding: 7px 15px;
+  border-radius: 99px;
+  background: #315250;
+  color: #fff;
+  font-size: clamp(13px,1vw,16px);
+  font-weight: 720;
+  text-decoration: none;
+}
+.kf-roof-book-opening a:hover { background: #263f3e; }
+.kf-roof-book-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.kf-roof-book-photos > img {
+  aspect-ratio: 1.78;
+  object-position: center 50%;
+  border-radius: 1% 2.6% 1% 1%;
+  clip-path: polygon(0 3%, 22% 3.9%, 49% 3.2%, 74% 2%, 100% 0, 100% 99%, 65% 98.9%, 30% 98.2%, 0 97%);
+}
+.kf-roof-book-detail {
+  display: grid;
+  grid-template-columns: minmax(0,.82fr) minmax(0,1fr);
+  align-items: center;
+  gap: clamp(9px,1vw,16px);
+  margin-top: 4px;
+}
+.kf-roof-book-detail img { aspect-ratio: 2.4; object-position: 50% 61%; }
+.kf-roof-book-detail span { color: #344946; font-size: clamp(12px,1vw,15px); font-weight: 700; line-height: 1.4; }
+.kf-roof-book-notes {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  column-gap: clamp(22px,4vw,68px);
+  margin: clamp(31px,4.7vw,68px) 0 0;
+  padding: 0;
+  list-style: none;
+  scroll-margin-top: 17px;
+}
+.kf-roof-book-notes li {
+  border-top: 1px solid var(--roof-rule);
+  padding-block: clamp(14px,1.75vw,23px);
+}
+.kf-roof-book-notes h3 {
+  font-size: clamp(19px,1.65vw,26px);
+  line-height: 1.24;
+  margin-bottom: 8px;
+}
+
+.kf-roof-editorial .kf-roof-process { margin-top: 0; }
+.kf-roof-editorial .kf-roof-process ol {
+  column-gap: clamp(22px,4vw,68px);
+  row-gap: 0;
+  margin-top: clamp(14px,2.2vw,31px);
+}
+.kf-roof-editorial .kf-roof-process li {
+  border-color: var(--roof-rule);
+  padding: clamp(15px,2vw,26px) 0;
+}
+.kf-roof-editorial .kf-roof-process li::before { display: none; }
+.kf-roof-editorial .kf-roof-process h3 { font-size: clamp(21px,1.9vw,28px); margin-bottom: 8px; }
+.kf-roof-editorial .kf-roof-process li > p { max-width: 66ch; }
+.kf-roof-editorial #post-repair-check { scroll-margin-top: 17px; border-top-color: #90a35e; }
+.kf-roof-editorial #post-repair-check h3 { color: #d3ee8d; }
+
+.kf-roof-case {
+  display: grid;
+  grid-template-columns: minmax(0,1.18fr) minmax(0,.82fr);
+  align-items: center;
+  column-gap: clamp(24px,4vw,60px);
+  margin-block-start: var(--roof-chapter-gap);
+  padding-block: clamp(15px,3vw,40px);
+  border-block: 1px solid var(--roof-rule);
+  scroll-margin-top: 20px;
+}
+.kf-roof-case img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.85;
+  object-fit: cover;
+  object-position: 50% 48%;
+  border-radius: clamp(12px,1.6vw,24px);
+}
+.kf-roof-case h2 { font-size: clamp(30px,3.05vw,48px); text-wrap: balance; }
+.kf-roof-case p { margin-top: clamp(10px,1.4vw,19px); max-width: 51ch; }
+
+.kf-roof-followup {
+  display: grid;
+  grid-template-columns: minmax(0,1.18fr) minmax(0,.82fr);
+  gap: clamp(24px,5vw,76px);
+  margin-top: var(--roof-chapter-gap);
+}
+.kf-roof-followup .kf-roof-related { margin-top: 0; }
+.kf-roof-followup h2 { font-size: clamp(24px,2.8vw,41px); }
+.kf-roof-followup .kf-roof-related > div { grid-template-columns: minmax(0,1fr); gap: 0; margin-top: 15px; }
+.kf-roof-recovery > p { max-width: 62ch; margin-top: 15px; }
+.kf-roof-followup .kf-roof-related a {
+  padding: 12px 1px;
+  border: 0;
+  border-bottom: 1px solid var(--roof-rule);
+  border-radius: 0;
+  background: transparent;
+}
+.kf-roof-followup .kf-roof-related a:hover { background: transparent; color: var(--detail-lime); }
+.kf-roof-faq-editorial {
+  margin-top: var(--roof-chapter-gap);
+  padding: clamp(20px,3.1vw,48px);
+  border: 1px solid #85968f47;
+  border-radius: clamp(15px,2.5vw,36px);
+  background: linear-gradient(120deg,#232c2f,#181f22 53%,#161b1e);
+}
+.kf-roof-faq-heading { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; }
+.kf-roof-faq-heading h2 { font-size: clamp(28px,3.2vw,48px); }
+.kf-roof-faq-editorial details { border-color: var(--roof-rule); }
+.kf-roof-faq-editorial details:first-of-type { margin-top: clamp(15px,2.3vw,34px); border-color: var(--roof-rule); }
+.kf-roof-faq-editorial details:last-child { border-bottom: 0; }
+.kf-roof-faq-editorial summary {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 24px;
+  align-items: center;
+  gap: 15px;
+  padding: clamp(12px,1.4vw,20px) 0;
+  font-size: clamp(15px,1.3vw,19px);
+  list-style: none;
+}
+.kf-roof-faq-editorial summary::-webkit-details-marker { display: none; }
+.kf-roof-faq-editorial summary::after {
+  content: "";
+  width: 14px;
+  height: 14px;
+  justify-self: end;
+  color: #d8e6d8;
+  background: linear-gradient(currentColor,currentColor) center / 100% 1px no-repeat,
+    linear-gradient(currentColor,currentColor) center / 1px 100% no-repeat;
+}
+.kf-roof-faq-editorial details[open] summary { color: #d8ebaa; }
+.kf-roof-faq-editorial details[open] summary::after {
+  color: #d8ebaa;
+  background: linear-gradient(currentColor,currentColor) center / 100% 1px no-repeat;
+}
+.kf-roof-faq-editorial details > p { max-width: 76ch; margin: 0 34px 18px 0; }
+.kf-roof-editorial + .kf-topic-enquiry { background: #111516; border-top: 0; }
+.kf-roof-editorial + .kf-topic-enquiry::before { mask-image: linear-gradient(transparent,#000 26%); }
+
+@media(max-width: 850px) {
+  .kf-roof-spread {
+    grid-template-columns: minmax(0,1fr);
+    margin: 0;
+    border-radius: 19px;
+    background: linear-gradient(151deg,#fffffa,var(--roof-paper) 28%,#e6ede7);
+    box-shadow: 0 4px #a5afa8, 0 6px #5e6967;
+    filter: none;
+  }
+  .kf-roof-spread::before, .kf-roof-book-leaf::before, .kf-roof-book-leaf::after { display: none; }
+  .kf-roof-book-opening { padding-bottom: 22px; }
+  .kf-roof-book-photos { padding: 0 var(--roof-book-pad) var(--roof-book-pad); }
+  .kf-roof-book-photos > img { clip-path: none; border-radius: 7px; }
+  .kf-roof-book-notes { column-gap: 23px; }
+  .kf-roof-case, .kf-roof-followup { grid-template-columns: minmax(0,1fr); row-gap: 23px; }
+}
+
+@media(max-width: 690px) {
+  .kf-roof-service .kf-roof-hero { padding-bottom: 25px; }
+  .kf-roof-service .kf-topic-hero-grid { min-height: 0; }
+  .kf-roof-service .kf-topic-hero-copy { width: auto; }
+  .kf-roof-service .kf-roof-hero h1, html[lang^=zh] .kf-roof-service .kf-roof-hero h1 {
+    font-size: clamp(37px, 9.5vw, 59px);
+    max-width: 100%;
+    text-wrap: pretty;
+  }
+  .kf-roof-service[data-roof-family="rainwater"] .kf-topic-hero-image { inset-inline-start: auto; }
+  .kf-roof-scope, .kf-roof-process ol, .kf-roof-related > div { grid-template-columns: minmax(0,1fr); }
+  .kf-roof-book-notes { grid-template-columns: minmax(0,1fr); }
+  .kf-roof-process li { padding-inline: 0; }
+  .kf-roof-editorial .kf-roof-scope > div { padding: 0; }
+  .kf-roof-editorial .kf-roof-assurance { border-inline-start: 0; padding: 19px 0 0; }
+}
