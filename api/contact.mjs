@@ -30,7 +30,28 @@ const fieldLimits = {
   service: 100,
   description: 3500,
 };
-const emailPattern = /^[^@\s,;<>()[\]:\\"]+@[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?\.[a-z0-9]{2,63}$/i;
+// Keep these format checks in sync with the standalone contact-v22.js client.
+function validEmail(value) {
+  const [local, domain, extra] = value.split('@');
+  if (!domain || extra !== undefined || !local || local.length > 64) return false;
+  if (!local.split('.').every(part => /^[a-z0-9!#$%&'*+/=?^_`{|}~-]+$/i.test(part))) return false;
+  const labels = domain.split('.');
+  return labels.length > 1 && /^(?:[a-z]{2,63}|xn--[a-z0-9-]+)$/i.test(labels.at(-1)) &&
+    labels.every(label => /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i.test(label));
+}
+
+function validPhone(value) {
+  // Count the main number separately so an extension can't make a short number valid.
+  const main = value.normalize('NFKC').replace(/\s*(?:ext(?:ension)?\.?|x|#|转|分机)\s*\d{1,6}$/i, '')
+    .replace(/\((\d{1,6})\)/g, '$1');
+  const digits = main.replace(/\D/g, '');
+  return /^\+?\s*\d[\d .\u2010-\u2015-]*\d$/.test(main) &&
+    digits.length >= 7 && digits.length <= 15 && /[1-9]/.test(digits);
+}
+
+function invalidField(key) {
+  return result(400, { 'X-KiwiFix-Field': key });
+}
 
 function result(status, headers = {}) {
   return Response.json({ accepted: status === 200 }, {
@@ -56,14 +77,19 @@ async function readEnquiry(request) {
 
     const enquiry = {};
     for (const [key, limit] of Object.entries(fieldLimits)) {
-      if (typeof payload[key] !== 'string') return result(400);
-      const value = payload[key].trim();
-      if (!value || value.length > limit || value.includes('\0')) return result(400);
-      if (key !== 'description' && /[\r\n]/.test(value)) return result(400);
+      if (typeof payload[key] !== 'string') return invalidField(key);
+      const value = key === 'description' ? payload[key] : payload[key].trim();
+      if (!value.trim() || value.length > limit || value.includes('\0')) return invalidField(key);
+      if (key !== 'description' && /[\r\n]/.test(payload[key])) return invalidField(key);
       enquiry[key] = value;
     }
-    if (!emailPattern.test(enquiry.email) || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(enquiry.service)) {
-      return result(400);
+    if (!validPhone(enquiry.phone)) return invalidField('phone');
+    if (!validEmail(enquiry.email)) return invalidField('email');
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(enquiry.service)) return invalidField('service');
+    if (payload.topic !== undefined) {
+      if (typeof payload.topic !== 'string' || payload.topic.length > 160 ||
+          /[\u0000-\u001f\u007f\u2028\u2029]/.test(payload.topic)) return invalidField('service');
+      if (payload.topic.trim()) enquiry.topic = payload.topic.trim();
     }
     return { enquiry, language: payload.language === 'zh' ? 'zh' : 'en' };
   } catch {
@@ -112,6 +138,7 @@ export default {
       `Email: ${enquiry.email}`,
       `Property address: ${enquiry.address}`,
       `Service: ${enquiry.service}`,
+      ...(enquiry.topic ? [`Repair: ${enquiry.topic}`] : []),
       '',
       'Work requested:',
       enquiry.description,

@@ -95,7 +95,66 @@
   const nav = all('.kfd-toc a[href^="#"]');
   const sections = nav.map(link => document.getElementById(link.hash.slice(1)));
   const header = document.getElementById('site-header');
+  const rail = root.querySelector('.kfd-toc');
+  let active = -1;
+  let pending = -1;
+  let idle = 0;
   let frame = 0;
+  let resized = false;
+
+  // Move only the horizontal rail. scrollIntoView would also move the document.
+  function revealLink(link) {
+    if (!rail || !link || rail.scrollWidth <= rail.clientWidth) return;
+    const bounds = rail.getBoundingClientRect();
+    const item = link.getBoundingClientRect();
+    const inset = rail.clientLeft + parseFloat(getComputedStyle(rail).paddingLeft);
+    const left = item.left - bounds.left - inset;
+    const right = item.right - bounds.right + inset;
+    if (left < -0.5 || right > 0.5) {
+      rail.scrollLeft += left < -0.5 ? Math.floor(left) : Math.ceil(right);
+    }
+  }
+
+  function markSection(index, reveal = false) {
+    if (index !== active) {
+      active = index;
+      nav.forEach((link, i) => {
+        link.classList.toggle('is-current', i === active);
+        if (i === active) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+      reveal = true;
+    }
+    // Leave the user's horizontal swipe alone between section changes.
+    if (reveal) revealLink(nav[index]);
+  }
+
+  function resumeTracking() {
+    if (pending < 0) return;
+    clearTimeout(idle);
+    pending = -1;
+    updateNavigation();
+  }
+
+  function followLink(index) {
+    if (!sections[index]) return resumeTracking();
+    pending = index;
+    // Fallback for a cancelled jump with no scroll event. A slow frame while
+    // loading a long article must not release the selection mid-animation.
+    clearTimeout(idle);
+    idle = setTimeout(resumeTracking, 2500);
+    markSection(index, true);
+    updateNavigation();
+  }
+
+  function interruptJump(event) {
+    if (pending < 0 || (event.type === 'pointerdown' && rail.contains(event.target))) return;
+    if (event.type === 'keydown' && !['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' ', 'Escape', 'Tab'].includes(event.key)) return;
+    // Chrome can keep animating the anchor jump after the user's first scroll.
+    window.scrollTo({top: window.scrollY, behavior: 'instant'});
+    resumeTracking();
+  }
+
   function updateNavigation() {
     if (frame) return;
     frame = requestAnimationFrame(() => {
@@ -105,16 +164,44 @@
       sections.forEach((section, index) => {
         if (section && section.getBoundingClientRect().top <= top) current = index;
       });
-      nav.forEach((link, index) => {
-        link.classList.toggle('is-current', index === current);
-        if (index === current) link.setAttribute('aria-current', 'location');
-        else link.removeAttribute('aria-current');
-      });
+      // A native smooth anchor jump can pass several sections. Keep its destination
+      // selected until arrival or interruption.
+      if (current === pending) {
+        clearTimeout(idle);
+        pending = -1;
+      }
+      markSection(pending >= 0 ? pending : current, resized);
+      resized = false;
     });
   }
+
+  function refreshRail() {
+    resized = true;
+    updateNavigation();
+  }
+
+  nav.forEach((link, index) => {
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+      if (pending >= 0 && pending !== index) {
+        window.scrollTo({top: window.scrollY, behavior: 'instant'});
+      }
+      followLink(index);
+    });
+    link.addEventListener('focus', () => {
+      if (link.matches(':focus-visible')) revealLink(link);
+    });
+  });
+  window.addEventListener('hashchange', () => followLink(nav.findIndex(link => link.hash === location.hash)));
+  for (const type of ['pointerdown', 'wheel', 'keydown']) {
+    window.addEventListener(type, interruptJump, {passive: true});
+  }
   window.addEventListener('scroll', updateNavigation, {passive: true});
-  window.addEventListener('resize', updateNavigation, {passive: true});
-  updateNavigation();
+  window.addEventListener('resize', refreshRail, {passive: true});
+  document.addEventListener('kiwifix:language', refreshRail);
+  document.fonts?.ready.then(refreshRail);
+  if ('ResizeObserver' in window) new ResizeObserver(updateNavigation).observe(root);
+  refreshRail();
 
   const view = root.querySelector('.kfd-photo-view');
   const slider = root.querySelector('[data-kfd-zoom]');

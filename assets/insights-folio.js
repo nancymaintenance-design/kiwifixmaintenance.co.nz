@@ -21,7 +21,7 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const narrow = matchMedia('(max-width: 780px)');
   const gallery = new URL('../assets/gallery/large/', document.baseURI);
-  const detailPath = new URL('kf-1339.webp', gallery).href;
+  const detailPhoto = find('.if-detail img');
   const option = (en, zh) => document.documentElement.lang.startsWith('zh') ? zh : en;
   const words = text => text.toLowerCase().normalize('NFKC').replace(/[\p{P}\p{S}]+/gu, ' ').trim();
   const localized = element => element.dataset[option('en', 'zh')];
@@ -35,6 +35,7 @@
     topic: row.querySelector('.if-item-topic'),
     summary: row.querySelector('.if-item-summary'),
     read: row.querySelector('.if-read-link'),
+    thumb: row.querySelector('img').src,
     image: new URL(`${row.dataset.photo}.webp`, gallery).href,
     search: words([...row.querySelectorAll('[data-en][data-zh]')].flatMap(elem =>
       [elem.dataset.en, elem.dataset.zh]).concat([row.dataset.altEn, row.dataset.altZh]).join(' ')),
@@ -43,6 +44,7 @@
   let results = articles;
   let category = 'all';
   let cataloguePage = 0;
+  let catalogueOpener = null;
   let index = 0;
   let intended = 0;
   let direction = 1;
@@ -82,7 +84,11 @@
 
   function warmNeighbours() {
     if (results.length < 2 || navigator.connection?.saveData) return;
-    for (const offset of [-1, 1]) warm(results[wrap(index + offset)].image);
+    // Keep a light preview ready for a quick first turn in either direction.
+    for (const offset of [-1, 1]) {
+      const article = results[wrap(index + offset)];
+      if (!prepared.has(article.image)) warm(article.thumb);
+    }
   }
 
   function pages(article, pageIndex) {
@@ -104,11 +110,21 @@
       footer.append(read, element('span', 'if-count', `${format(pageIndex + 1)} / ${format(results.length)}`));
 
       const figure = element('figure', 'if-photo');
-      figure.append(image(article.image, article.row.dataset[option('altEn', 'altZh')]));
+      const photo = image(article.image, article.row.dataset[option('altEn', 'altZh')]);
+      const preview = prepared.get(article.thumb)?.photo;
+      if (preview?.naturalWidth && !photo.complete) {
+        // Cover a slow full-image fetch during the existing page turn.
+        figure.style.background = 'url("' + preview.src + '") center 54% / cover';
+        photo.addEventListener('load', () => figure.style.removeProperty('background'), {once: true});
+      }
+      figure.append(photo);
       const below = element('div', 'if-visual-footer');
       if (article.id === 'roof-path') {
         const detail = element('div', 'if-detail');
-        detail.append(image(detailPath, option('Metal roofing screw and sealing washer', '金属屋面固定螺丝与密封垫圈')));
+        const inset = detailPhoto.cloneNode(false);
+        inset.alt = option('Metal roofing screw and sealing washer', '金属屋面固定螺丝与密封垫圈');
+        inset.draggable = false;
+        detail.append(inset);
         below.append(detail, element('p', 'if-caption', option('Metal roofing & junctions', '金属屋面与连接节点')));
       } else {
         below.append(element('p', 'if-caption', article.row.dataset[option('altEn', 'altZh')]));
@@ -135,8 +151,10 @@
     status.textContent = count > 1 ? `${total} · ${index + 1}/${count}` : total;
   }
 
-  function renderCatalogue() {
+  function renderCatalogue(keepVisible) {
     const pageSize = narrow.matches ? 4 : 6;
+    const position = keepVisible ? results.findIndex(article => article.read === keepVisible) : -1;
+    if (position >= 0) cataloguePage = Math.floor(position / pageSize);
     const pageCount = Math.max(1, Math.ceil(results.length / pageSize));
     cataloguePage = Math.min(cataloguePage, pageCount - 1);
     const start = cataloguePage * pageSize;
@@ -444,6 +462,16 @@
     run();
   }
 
+  // Fetch a full neighbour only when a reader approaches that side or its control.
+  function prepareTurn(event) {
+    if (results.length < 2 || navigator.connection?.saveData) return;
+    const target = event.target.closest('.if-prev, .if-next, [data-side]');
+    if (!target || target.contains(event.relatedTarget) || event.target.closest('a')) return;
+    const step = target.matches('.if-prev, [data-side="prev"]') ? -1 : 1;
+    warm(results[wrap(intended + step)].image);
+  }
+  archive.addEventListener('pointerover', prepareTurn);
+  archive.addEventListener('focusin', prepareTurn);
   previous.addEventListener('click', () => move(-1));
   next.addEventListener('click', () => move(1));
   cataloguePrevious.addEventListener('click', () => moveCatalogue(-1));
@@ -454,6 +482,7 @@
     move(event.key === 'ArrowRight' ? 1 : -1);
   });
   archive.addEventListener('click', event => {
+    catalogueOpener = event.target.closest('a.if-read-link');
     if (event.target.closest('[data-reset],.if-reset')) {
       reset();
       search.focus({preventScroll: true});
@@ -483,7 +512,8 @@
   document.addEventListener('kiwifix:language', () => filter(true));
   narrow.addEventListener('change', () => {
     if (active) finish(active);
-    renderCatalogue();
+    // Keep the original link on the current page when the reader changes orientation.
+    renderCatalogue(document.querySelector('#if-reader[open]') ? catalogueOpener : document.activeElement);
   });
   reduced.addEventListener('change', () => { if (active) finish(active); });
   window.addEventListener('resize', () => {
@@ -492,9 +522,11 @@
 
   filter();
   const preload = () => {
+    if (narrow.matches) return; // Mobile paper has no desktop leaf textures.
     for (const side of ['left', 'right']) warm(new URL(`../assets/insights/folio-top-${side}.webp`, document.baseURI).href);
   };
   if (!navigator.connection?.saveData) {
+    narrow.addEventListener('change', preload);
     if ('requestIdleCallback' in window) requestIdleCallback(preload, {timeout: 1000});
     else window.addEventListener('load', preload, {once: true});
   }

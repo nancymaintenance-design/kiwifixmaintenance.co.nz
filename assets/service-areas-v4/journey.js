@@ -7,7 +7,7 @@ var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var state={city:0,region:'auckland',town:'Auckland',playing:!reduce,tourAt:performance.now(),motionAt:performance.now(),tourToken:0,visible:!document.hidden,mode:'stationary-photo-transitions',filter:'all'};
 var quoteBase=DATA.contactUrl;var locationInput=$('#property-location');locationInput.value='';
 var active=null,frameId=0,sceneToken=0,transitionCounter=0,lastEffect='none',transitioning=false,shownCity=-1;
-var TOUR_MS=9000,loaded={},effects=['four-way','center-unroll','staggered-panels','diagonal-reveal'];
+var TOUR_MS=9000,warmIndex=-1,loaded={},effects=['four-way','center-unroll','staggered-panels','diagonal-reveal'];
 var tr=function(en,zh){return document.documentElement.lang.indexOf('zh')===0?zh:en;};
 var now=function(){return performance.now();};
 var ease=function(x){x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);};
@@ -21,7 +21,9 @@ function updateCaseLink(id,item){
  var link=document.getElementById(id);
  if(!link||!item.caseHref)return;
  link.setAttribute('href',item.caseHref);
- link.querySelector('span').textContent=tr(item.en+' repair work',item.zh+'施工案例');
+ var job=tr(item.caseEn,item.caseZh);
+ link.querySelector('span').textContent=job;
+ link.setAttribute('aria-label',label(item)+' · '+job);
 }
 function updateCityView(){
  var c=cities[state.city];
@@ -58,9 +60,12 @@ function travel(from,to,token){
 }
 // Matte-style transitions; the final frame is always the original stationary photo.
 // Every region reuses the same authenticated Wikimedia photograph from the previous preview.
-function loadScene(index){
- if(loaded[index])return loaded[index];
- var img=new Image();img.src=cities[index].scene;loaded[index]=img;return img;
+function loadScene(index,warm){
+ var img=loaded[index];
+ if(!img)img=loaded[index]=new Image();
+ if(!img.complete||!img.src)img.fetchPriority=warm?'low':'high';
+ if(!img.src)img.src=cities[index].scene;
+ return img;
 }
 function drawCover(img,w,h,dx,dy){
  var ratio=Math.max(w/img.naturalWidth,h/img.naturalHeight),iw=img.naturalWidth*ratio,ih=img.naturalHeight*ratio;
@@ -129,12 +134,13 @@ function showScene(index,initial,replay){
  var c=cities[index],img=loadScene(index),token=++sceneToken,chosen=effects[transitionCounter%effects.length];
  if(!initial&&!reduce)transitionCounter++;
  if(frameId)cancelAnimationFrame(frameId);
- transitioning=false;canvas.hidden=true;
+ warmIndex=-1;transitioning=false;canvas.hidden=true;
  function commit(){
   if(token!==sceneToken)return;
-  still.src=img.src;still.alt=tr(c.en+' · '+c.landmark,c.zh+' · '+c.landmarkZh);
+  if(still.src!==img.src)still.src=img.src;
+  still.alt=tr(c.en+' · '+c.landmark,c.zh+' · '+c.landmarkZh);
   active=img;shownCity=index;transitioning=false;canvas.hidden=true;frameId=0;
-  loadScene((index+1)%cities.length);
+  if(state.playing)warmIndex=(index+1)%cities.length;
  }
  function ready(){
   if(token!==sceneToken)return;
@@ -164,18 +170,59 @@ function renderRegion(){
  $('#kj-region-name').textContent=tr(r.en,r.zh);
  updateCaseLink('kj-region-case',r);
  $('#kj-feature-label').textContent=c?tr(c.en+' · '+c.landmark,c.zh+' · '+c.landmarkZh):tr(r.photoLabel,r.photoLabelZh);
- var fi=$('#kj-feature-img');var desired=c?c.photo:r.photo;if(fi.src!==desired)fi.src=desired;fi.alt=c?tr(c.en+' landmark photograph',c.zh+'地标照片'):tr(r.photoLabel+' photograph',r.photoLabelZh+'实景照片');
+ var fi=$('#kj-feature-img');var desired=c?c.photo:r.photo;if(fi.getAttribute('src')!==desired)fi.src=desired;fi.alt=c?tr(c.en+' landmark photograph',c.zh+'地标照片'):tr(r.photoLabel+' photograph',r.photoLabelZh+'实景照片');
  var towns=$('#kj-towns');towns.textContent='';
  r.towns.forEach(function(t){
   var b=document.createElement('button');b.className='kj-town';b.type='button';b.textContent=t;b.setAttribute('aria-pressed',String(state.town===t));
   b.addEventListener('click',function(){state.town=t;locationInput.value=t;renderRegion();var matching=cities.filter(function(c){return c.en===t;})[0];if(matching&&cityIndex(matching)!==state.city){selectCity(cityIndex(matching),false);}});towns.appendChild(b);
  });
  $$('.kj-region').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.region===r.key));});
- var loc=state.town||r.en;$('#kj-region-quote').href=quoteBase+'?location='+encodeURIComponent(loc);
+ var loc=state.town||r.en;$('#kj-region-quote').href=quoteBase+'?location='+encodeURIComponent(loc)+'#project-brief';
  var town=cities.find(function(city){return city.en===loc;});
  var quotePlace=town?town.zh:(loc===r.en?r.zh:loc);
  $('#kj-quote-label').textContent=tr('Request a quote in '+loc,'申请维修报价（'+quotePlace+'）');
 }
+// Keep the original buttons, coordinates and click handlers. Only the transparent
+// touch layer is clipped, so adjacent pins share the space halfway between them.
+function enableTouchPins(){
+ var atlas=$('.kj-atlas'),pins=$$('.kj-pin[data-city]');
+ if(!atlas||!pins.length||!window.ResizeObserver||!CSS.supports('clip-path','polygon(0 0,100% 0,0 100%)'))return;
+ pins.forEach(function(pin){
+  var dot=document.createElement('span');
+  dot.className='kj-pin-dot';
+  dot.appendChild(pin.querySelector('.kj-pin-label'));
+  pin.appendChild(dot);
+  pin.classList.add('kj-touch');
+ });
+ function fit(){
+  var w=atlas.clientWidth,h=atlas.clientHeight,r=pins[0].offsetWidth/2;
+  if(!w||!h)return;
+  pins.forEach(function(pin){
+   var city=cities[+pin.dataset.city],points=[[-r,-r],[r,-r],[r,r],[-r,r]];
+   cities.forEach(function(other){
+    var dx=(other.x-city.x)*w/100,dy=(other.y-city.y)*h/100,d2=dx*dx+dy*dy;
+    if(!d2||d2>=4*r*r)return;
+    // Points on our side of the perpendicular bisector have a non-positive score.
+    function score(p){return p[0]*dx+p[1]*dy-d2/2;}
+    var kept=[];
+    points.forEach(function(p,i){
+     var q=points[(i+1)%points.length],a=score(p),b=score(q);
+     if(a<=0)kept.push(p);
+     if((a<=0)!==(b<=0)){
+      var t=a/(a-b);
+      kept.push([p[0]+t*(q[0]-p[0]),p[1]+t*(q[1]-p[1])]);
+     }
+    });
+    points=kept;
+   });
+   var polygon=points.map(function(p){return (p[0]+r).toFixed(2)+'px '+(p[1]+r).toFixed(2)+'px';});
+   pin.style.setProperty('--kj-hit','polygon('+polygon.join(',')+')');
+  });
+ }
+ new ResizeObserver(fit).observe(atlas);
+ fit();
+}
+if(window.matchMedia('(any-pointer: coarse)').matches)enableTouchPins();
 $$('[data-city]').forEach(function(b){b.addEventListener('click',function(){selectCity(+b.dataset.city,true);});});
 $$('[data-region]').forEach(function(b){b.addEventListener('click',function(){
  var r=findRegion(b.dataset.region);state.region=r.key;state.town=r.en;locationInput.value=r.en;renderRegion();
@@ -193,6 +240,10 @@ function loop(t){
  if(state.visible){
   var elapsed=(t-state.motionAt)/1000;
   if(state.playing&&t-state.tourAt>TOUR_MS){selectCity(state.city+1,false);elapsed=0;}
+  // Let the visible photograph load first. Warm only the next stop, six seconds before arrival.
+  if(warmIndex>=0&&t-state.tourAt>=TOUR_MS/3){
+   loadScene(warmIndex,true);warmIndex=-1;
+  }
   // The original transparent left-facing asset matches the bird on the company logo.
   // An arcing entrance, one tucked roll, a small settling motion, and a leftward exit.
   // Only the mascot moves; the architectural photograph stays fixed.

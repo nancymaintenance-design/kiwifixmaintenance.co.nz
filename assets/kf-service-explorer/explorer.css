@@ -72,6 +72,10 @@
 @keyframes kfs-leader-flow{from{stroke-dashoffset:36}to{stroke-dashoffset:0}}
 .kfs-hotspots{position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;z-index:5}
 .kfs-hotspot{position:absolute;left:var(--hx);top:var(--hy);display:grid;place-items:center;width:24px;height:24px;border-radius:50%;transform:translate(-50%,-50%);border:1px solid #d0f69d9c;background:#0a150fd9;color:#fff;pointer-events:auto;cursor:pointer;transition:background .22s;white-space:nowrap}
+/* Increase the touch surface without changing the measured marker, leader or label. */
+@media (any-pointer:coarse),(max-width:1000px){
+ .kfs-hotspot::before{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%);border-radius:50%}
+}
 .kfs-hotspot-dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 9px #c7ff0099}
 .kfs-hotspot>span:nth-child(2){position:absolute;top:calc(100% + 5px);left:50%;transform:translateX(-50%);padding:5px 7px;background:#10170eeb;font-size:10px;line-height:1.1;opacity:0;pointer-events:none;color:#fff;border-radius:3px}
 .kfs-hotspot:is(:hover,.is-hovered,[aria-pressed=true]){background:var(--lime);border-color:#fafdc7}

@@ -1,0 +1,23 @@
+/* One production-style contact component, shared by homepage and contact page. */
+.kf-enquiry{color:#111a12;background:linear-gradient(145deg,#fbfdf9,#e3e9e1);border-radius:26px;min-width:0}
+.kf-enquiry-heading{border-bottom:1px solid #b9c8b7;padding:0 0 25px;margin-bottom:26px}
+.kf-enquiry-heading h3{font-size:clamp(27px,3vw,42px);letter-spacing:-.045em;line-height:1.12;margin:0 0 10px;font-weight:800}
+.kf-enquiry-heading p{margin:0;font-size:15px;line-height:1.6;color:#415042}
+.kf-enquiry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:21px 18px}
+.kf-enquiry-field{min-width:0;display:grid;gap:8px;align-content:start}
+.kf-enquiry-full{grid-column:1/-1}
+.kf-enquiry-field label{font-size:14px;font-weight:700;line-height:1.4;color:#172417}
+.kf-enquiry-field label span[aria-hidden]{color:#547000}
+.kf-enquiry input,.kf-enquiry select,.kf-enquiry textarea{display:block;box-sizing:border-box;width:100%;min-width:0;border-radius:13px;border:1px solid #abb9ab;padding:14px 15px;min-height:55px;font:inherit;font-size:16px;line-height:1.5;background:#fff;color:#142014;margin:0;outline:0}
+.kf-enquiry select{padding-right:30px}
+.kf-enquiry textarea{resize:vertical;min-height:125px}
+.kf-enquiry input::placeholder,.kf-enquiry textarea::placeholder{color:#68746a;opacity:1}
+.kf-enquiry :is(input,select,textarea):focus-visible{border-color:#527400;outline:2px solid #87ae1a;outline-offset:2px}
+.kf-enquiry-note{margin:23px 0 17px;color:#455346;font-size:13px;line-height:1.7}
+.kf-enquiry-submit{border:1px solid #101611;background:#101611;color:#c6ff00;display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;min-height:63px;border-radius:15px;padding:17px 22px;font:inherit;font-weight:780;cursor:pointer;transition:background .2s,color .2s}
+.kf-enquiry-submit:hover:not(:disabled){background:#c6ff00;color:#101611}
+.kf-enquiry-submit:disabled{cursor:wait;opacity:.65}
+.kf-enquiry-status{border-radius:13px;border:1px solid #99a995;padding:15px;margin:16px 0 0;line-height:1.65;font-size:14px;font-weight:650;background:#f0f5ec;color:#263a18}
+.kf-enquiry-status[data-state="error"]{background:#fff1ed;color:#8e2417;border-color:#dcaa9a}
+.kf-enquiry-status[hidden]{display:none!important}
+@media(max-width:550px){.kf-enquiry-grid{grid-template-columns:minmax(0,1fr);gap:17px}.kf-enquiry-heading{margin-bottom:21px}.kf-enquiry input,.kf-enquiry select,.kf-enquiry textarea{min-height:53px}.kf-enquiry{padding:23px!important}}

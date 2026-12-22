@@ -203,8 +203,14 @@
     if (!visible) settleDock();
   }
 
-  function jumpToAnswers(behavior = scrollBehaviour()) {
+  function jumpToAnswers(behavior = scrollBehaviour(), keyboard = false) {
     clearTimeout(scrollTimer);
+    if (keyboard) {
+      // Move the keyboard with the jump. Keep the existing scroll and dock animation in charge.
+      const result = shown.length ? rail.querySelector('[aria-pressed="true"]') : empty;
+      if (result === empty) empty.tabIndex = -1;
+      result?.focus({preventScroll: true});
+    }
     const headerBottom = header?.getBoundingClientRect().bottom ?? 0;
     const answerTop = answers.getBoundingClientRect().top - 4;
     const cardBottom = track.getBoundingClientRect().bottom + 2;
@@ -323,7 +329,7 @@
     updateBeam();
   }
 
-  filters.forEach(button => button.addEventListener('click', () => {
+  filters.forEach(button => button.addEventListener('click', event => {
     clearTimeout(scrollTimer);
     category = button.dataset.qfilter;
     search.value = '';
@@ -335,9 +341,11 @@
       return;
     }
     if (!cards.includes(button)) return;
+    const keyboard = event.detail === 0 && document.activeElement === button;
     scrollTimer = setTimeout(() => {
+      if (keyboard && document.activeElement !== button) return;
       if (narrow.matches) track.scrollTo({left: button.offsetLeft - 2, behavior: scrollBehaviour()});
-      jumpToAnswers();
+      jumpToAnswers(scrollBehaviour(), keyboard);
     }, reduced.matches ? 0 : 400);
   }));
 
@@ -360,7 +368,7 @@
     render();
   });
   search.addEventListener('keydown', event => {
-    if (event.key === 'Enter') jumpToAnswers();
+    if (event.key === 'Enter' && !event.isComposing) jumpToAnswers(scrollBehaviour(), true);
   });
   clear.addEventListener('click', () => {
     clearTimeout(scrollTimer);
@@ -369,13 +377,26 @@
     render();
     search.focus();
   });
-  faq.querySelectorAll('[data-quick-en]').forEach(button => button.addEventListener('click', () => {
+  faq.querySelectorAll('[data-quick-en]').forEach(button => button.addEventListener('click', event => {
     quickTerm = button;
     search.value = localise(button, 'quick');
     render();
-    jumpToAnswers();
+    jumpToAnswers(scrollBehaviour(), event.detail === 0);
   }));
 
+  // Reveal keyboard focus inside the phone's horizontal rail or the desktop question list.
+  rail.addEventListener('focusin', event => {
+    const button = event.target;
+    if (!button.matches('button:focus-visible')) return;
+    const bounds = rail.getBoundingClientRect();
+    const item = button.getBoundingClientRect();
+    const left = item.left - bounds.left;
+    const top = item.top - bounds.top;
+    const inset = 5; // 2px focus outline plus its 3px offset
+    const dx = left < inset ? left - inset : Math.max(0, left + item.width + inset - rail.clientWidth);
+    const dy = top < inset ? top - inset : Math.max(0, top + item.height + inset - rail.clientHeight);
+    if (dx || dy) rail.scrollBy({left: dx, top: dy, behavior: 'instant'});
+  });
   rail.addEventListener('click', event => {
     const button = event.target.closest('[data-fq-target]');
     if (button) select(shown.find(item => item.node.id === button.dataset.fqTarget));

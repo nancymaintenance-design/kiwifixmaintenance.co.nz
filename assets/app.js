@@ -136,10 +136,25 @@
     document.dispatchEvent(new CustomEvent('kiwifix:language',{detail:{language}}));
     state.dirty=true;requestFrame();
   }
+  const navigation=$('main-nav');
   function setMenu(open){
+    if(state.menuOpen===!!open)return;
     state.menuOpen=!!open;flag(document.body,'menu-open',state.menuOpen);attr(menu,'aria-expanded',state.menuOpen);
     attr(menu,'aria-label',copy[language][state.menuOpen?'menuClose':'menuOpen']);refreshSuspension();
+    if(state.menuOpen && navigation){
+      navigation.scrollTop=0;
+      navigation.querySelector('a[href]')?.focus({preventScroll:true});
+    }
   }
+  // Mirror the supporting pages without bypassing the scene suspension logic.
+  function leaveMenu(event){
+    if(state.menuOpen && !header.contains(event.target))setMenu(false);
+  }
+  document.addEventListener('focusin',leaveMenu);
+  document.addEventListener('pointerdown',leaveMenu,{passive:true});
+  header.addEventListener('click',event=>{if(event.target.closest('a'))setMenu(false);});
+  window.addEventListener('pagehide',()=>setMenu(false));
+  window.matchMedia('(min-width:1121px)').addEventListener?.('change',event=>{if(event.matches)setMenu(false);});
   menu.addEventListener('click',()=>setMenu(!state.menuOpen));
   langButton.addEventListener('click',()=>setLanguage(language==='en'?'zh':'en'));
 
@@ -209,7 +224,7 @@
   window.addEventListener('touchmove',event=>{if(event.touches.length!==1)return;const point=event.touches[0];if(!point||!touchStart||touchStart.taken)return;const dx=Math.abs(point.clientX-touchStart.x),dy=Math.abs(point.clientY-touchStart.y);if(dy>6&&dy>dx){touchStart.taken=true;takeScrollControl();}},{passive:true});
   window.addEventListener('touchend',()=>{touchStart=null;},{passive:true});
   window.addEventListener('keydown',event=>{
-    if(event.key==='Escape'&&state.menuOpen){setMenu(false);menu.focus?.();return;}
+    if(event.key==='Escape'&&state.menuOpen){setMenu(false);menu.focus?.({preventScroll:true});return;}
     if(event.defaultPrevented||event.altKey||event.metaKey||event.ctrlKey)return;
     if(event.target.closest?.('input,textarea,select,button,a,[contenteditable="true"]'))return;
     if(['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].includes(event.key))takeScrollControl();

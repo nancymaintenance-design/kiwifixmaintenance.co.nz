@@ -23,6 +23,7 @@
     const languageKey = chinese ? 'Zh' : 'En';
     const defaultTopic = service?.value === pageService ? form.dataset[`enquiryDefault${languageKey}`] : '';
     const name = selectedHeading ? selectedHeading.dataset[chinese ? 'zh' : 'en'] : defaultTopic;
+    form.dataset.enquiryTopicId = selectedHeading?.closest('[id]')?.id || '';
     project.hidden = !name;
     if (!name) {
       project.textContent = '';

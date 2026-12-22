@@ -61,7 +61,11 @@ function reset(){
  cancelDirectoryJump();selected=null;++selectEpoch;if(caseTimer)clearTimeout(caseTimer);updateControls();showFallback('overview');if(FALLBACK)placeFallbackLabels();if(model&&!FALLBACK)startPose('overview');
 }
 zoneButtons.forEach(b=>{
- b.addEventListener('click',e=>{selectZone(b.dataset.zone);if(b.classList.contains('kfm-exhibit'))revealDirectory(b.dataset.zone,e.detail===0);});
+ b.addEventListener('click',e=>{
+  // Pointer taps on expanded markers are handled at pointerup. Keyboard
+  // and assistive clicks still activate the native button.
+  if(e.detail&&wideTargets.matches&&b.classList.contains('kfs-hotspot'))return;
+  selectZone(b.dataset.zone);if(b.classList.contains('kfm-exhibit'))revealDirectory(b.dataset.zone,e.detail===0);});
  b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')setHover(b.dataset.zone)});
  b.addEventListener('pointerleave',()=>setHover(null));
  b.addEventListener('focus',()=>setHover(b.dataset.zone));
@@ -183,7 +187,7 @@ async function loadPoses(){
 }
 async function loadModelBuffer(){
  if(config?.glbBase64)return bytes64(config.glbBase64);
- const response=await fetch(new URL('service_space_explodable.glb',import.meta.url));
+ const response=await fetch(new URL('../static-v4/service_space_explodable.4649731d1f85.glb',import.meta.url));
  if(!response.ok)throw Error('Model unavailable');
  return response.arrayBuffer();
 }
@@ -258,9 +262,47 @@ hero.addEventListener('pointermove',e=>{
 hero.addEventListener('pointerleave',()=>{pointerInside=false;pointer.x=0;pointer.y=0;hero.style.setProperty('--mx','56%');hero.style.setProperty('--my','45%');hero.style.setProperty('--px','0');hero.style.setProperty('--py','0');setHover(null);requestDraw()});
 canvas.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&!drag&&performance.now()-lastRay>38){lastRay=performance.now();setHover(rayZone(e))}});
 canvas.addEventListener('pointerleave',()=>{if(!drag?.active)setHover(null)});
-canvas.addEventListener('pointerdown',e=>{if(FALLBACK||e.button!==0)return;drag={x:e.clientX,y:e.clientY,angle:current.angle,height:current.height,active:false,id:e.pointerId}});
-canvas.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(!drag.active&&Math.abs(dx)>7&&Math.abs(dx)>Math.abs(dy)){drag.active=true;try{canvas.setPointerCapture(e.pointerId)}catch(_){}}if(!drag.active)return;if(animation){step(performance.now());const pose=poses[selected||'overview'];for(const p of parts)p.node.position.set(...destination(pose,p));current.width=pose.width;current.target=[...pose.target]}animation=null;current.angle=drag.angle+dx*.006;current.height=Math.max(9,Math.min(19,drag.height-dy*.031));requestDraw()});
-function stop(e){if(drag?.id!==e.pointerId)return;const click=e.type==='pointerup'&&!drag.active&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<8;drag=null;if(click){const key=rayZone(e);if(key)selectZone(key)}}canvas.addEventListener('pointerup',stop);canvas.addEventListener('pointercancel',stop);canvas.addEventListener('pointerleave',e=>{if(!drag?.active)drag=null});
+// The pressed marker sits above its neighbours. Resolve overlapping touch
+// surfaces by distance on press, before the moving model changes their order.
+const wideTargets=matchMedia('(any-pointer:coarse),(max-width:1000px)');
+function nearestMarker(e,hit){
+ let closest=hit,best=Infinity;
+ for(const h of hotspots){
+  const r=h.getBoundingClientRect();
+  if(!r.width||!r.height)continue;
+  const distance=Math.hypot(e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2);
+  if(distance<best){closest=h;best=distance}
+ }
+ return closest.dataset.zone;
+}
+stage.addEventListener('pointerdown',e=>{
+ if(e.button!==0||!e.isPrimary)return;
+ const hit=e.target.closest('.kfs-hotspot');
+ if(hit?!wideTargets.matches:e.target!==canvas||FALLBACK)return;
+ drag={x:e.clientX,y:e.clientY,angle:current.angle,height:current.height,active:false,id:e.pointerId,key:hit?nearestMarker(e,hit):null};
+ if(hit)try{stage.setPointerCapture(e.pointerId)}catch(_){}
+});
+stage.addEventListener('pointermove',e=>{
+ if(!drag||drag.id!==e.pointerId||FALLBACK)return;
+ const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(!drag.active&&Math.abs(dx)>7&&Math.abs(dx)>Math.abs(dy)){
+  drag.active=true;
+  try{canvas.setPointerCapture(e.pointerId)}catch(_){}
+ }
+ if(!drag.active)return;
+ if(animation){step(performance.now());const pose=poses[selected||'overview'];for(const p of parts)p.node.position.set(...destination(pose,p));current.width=pose.width;current.target=[...pose.target]}
+ animation=null;current.angle=drag.angle+dx*.006;current.height=Math.max(9,Math.min(19,drag.height-dy*.031));requestDraw();
+});
+function stop(e){
+ if(drag?.id!==e.pointerId)return;
+ const press=drag;drag=null;
+ if(e.type!=='pointerup'||press.active||Math.hypot(e.clientX-press.x,e.clientY-press.y)>=8)return;
+ const key=press.key||rayZone(e);
+ if(key)selectZone(key);
+}
+stage.addEventListener('pointerup',stop);
+stage.addEventListener('pointercancel',stop);
+stage.addEventListener('pointerleave',e=>{if(drag?.id===e.pointerId&&!drag.active)drag=null});
 new ResizeObserver(resize).observe(stage);new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible)requestDraw();else if(frame){cancelAnimationFrame(frame);frame=0}},{rootMargin:'100px'}).observe(stage);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)requestDraw();else if(frame){cancelAnimationFrame(frame);frame=0}});document.addEventListener('kiwifix:preview-visibility',e=>{visible=!e.detail?.hidden;if(visible)requestDraw();else if(frame){cancelAnimationFrame(frame);frame=0}});
 reduced.addEventListener?.('change',()=>{if(animation)requestDraw()});

@@ -19,7 +19,7 @@
 .fx-ink-target.fx-ink-active::after{animation:fx-ink-wave 780ms cubic-bezier(.18,.7,.2,1)}
 @keyframes fx-ink-wave{0%{transform:translate(-50%,-50%) scale(.02);opacity:.25}50%{opacity:.14}100%{transform:translate(-50%,-50%) scale(1);opacity:0}}
 /* Progressive enhancement: native links and the accessible HTML work without it. */
-@view-transition{navigation:auto}
+/* Each document opts in before its external stylesheets start loading. */
 .fx-ready .brand{view-transition-name:kiwifix-brand}
 .fx-ready #kiwi-guide{view-transition-name:kiwifix-navigator}
 .fx-ready #fx-spatial-canvas{view-transition-name:kiwifix-shared-field}

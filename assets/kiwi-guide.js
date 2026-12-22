@@ -10,11 +10,20 @@
   const ownScript = document.currentScript;
   const config = window.KiwiFixGuideConfig || {};
   const siteRoot = new URL(config.root || '../', config.root ? location.href : ownScript.src);
-  const pagePath = config.page || ownScript.dataset.guidePage || 'index.html';
+  const pageKey = config.page || ownScript.dataset.guidePage || 'index.html';
+  const directoryPath = path => path.replace(/^\/+/, '').replace(/(^|\/)index\.html(?=[?#]|$)/, '$1');
+  const pagePath = directoryPath(pageKey);
   const pageURL = new URL(pagePath, siteRoot);
   const resource = path => window.KiwiFixGuideAssets?.[path] || new URL(path, siteRoot).href;
-  const route = path => new URL(path, siteRoot).href;
-  const pageRoute = path => new URL(path, pageURL).href;
+  function pageLink(path, base) {
+    const url = new URL(path, path.startsWith('#') ? location.href : base);
+    if (/^https?:$/.test(url.protocol) && url.origin === siteRoot.origin) {
+      url.pathname = url.pathname.replace(/\/index\.html$/, '/');
+    }
+    return url.href;
+  }
+  const route = path => pageLink(path, siteRoot);
+  const pageRoute = path => pageLink(path, pageURL);
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const narrow = matchMedia('(max-width: 640px)');
   const SESSION_KEY = 'kiwifix-guide-minimized-v12';
@@ -81,7 +90,7 @@
   const motionPaused = () => sharedPaused || reduced.matches;
   const held = () => !panel.hidden || pointerHeld;
   let drag=null,dragReleases=0,dragMoves=0,orbitMoves=0,orbitReleases=0;
-  const isHome = pagePath === 'index.html' || pagePath === '';
+  const isHome = pagePath === '';
   const homeQuote = isHome ? document.getElementById('quote-start') : null;
   let quoteBounds = null, quoteClip = '';
   const heroBoundary = isHome ? document.querySelector('.cinematic-scene') :
@@ -132,7 +141,7 @@
   poster.width = 1536; poster.height = 1024;
   poster.loading = 'lazy'; poster.decoding = 'async';
   const cue = element('a', 'kiwi-guide__cue', guide);
-  cue.href = route('services/index.html');
+  cue.href = route('services/');
   const cueText = element('span', '', cue);
   const cueArrow = element('span', 'kiwi-guide__arrow', cue, '↗');
   cueArrow.setAttribute('aria-hidden', 'true');
@@ -168,15 +177,19 @@
   const nextArrow = element('span', 'kiwi-guide-panel__next-arrow', nextLink, '↗');
   nextArrow.setAttribute('aria-hidden', 'true');
   const properties = element('div', 'kiwi-guide-panel__properties', panelBody);
-  const residential = link('', properties, 'residential/index.html');
-  const commercial = link('', properties, 'commercial/index.html');
+  const residential = link('', properties, 'residential/');
+  const commercial = link('', properties, 'commercial/');
   const categories = element('div', 'kiwi-guide-panel__tabs', panelBody);
   categories.setAttribute('role', 'tablist');
   const groups = element('div', 'kiwi-guide-panel__groups', panelBody);
   const footer = element('div', 'kiwi-guide-panel__footer', panel);
-  const allServices = link('', footer, 'services/index.html');
-  const areasLink = link('', footer, 'service-areas/index.html');
-  const contactLink = link('kiwi-guide-panel__quote', footer, 'contact/index.html');
+  const allServices = link('', footer, 'services/');
+  const areasLink = link('', footer, 'service-areas/');
+  // Reuse the page's own brief to keep its repair topic and any work already entered.
+  const quotePath = document.getElementById('service-enquiry') ? '#service-enquiry'
+    : document.getElementById('quote-start') ? '#quote-start'
+    : document.querySelector('a.kf-footer-quote')?.getAttribute('href') || 'contact/#project-brief';
+  const contactLink = link('kiwi-guide-panel__quote', footer, quotePath);
   const serviceLinks = [];
   const groupTabs = [];
   const categoryNames = {
@@ -189,7 +202,9 @@
     en:{title:'Service navigator',next:'Suggested next step',categories:'Service categories',quote:'Request a quote'},
     zh:{title:'服务导航',next:'当前推荐',categories:'服务分类',quote:'申请维修报价'},
   };
-  const catalog = window.KiwiFixCatalog?.services || [];
+  const catalog = (window.KiwiFixCatalog?.services || []).map(service => ({
+    ...service, path: directoryPath(service.path)
+  }));
   for (const [category, label] of Object.entries(categoryNames)) {
     const entries = catalog.filter(service => service.group === category);
     if (!entries.length) continue;
@@ -237,16 +252,16 @@
   }
 
   function pageContext() {
-    const currentService = catalog.find(service => service.path.split('#')[0] === pagePath && service.path !== 'services/index.html#furniture-assembly');
-    if (currentService) return {href:route('contact/index.html?service=' + encodeURIComponent(currentService.id)),key:'plan'};
-    if (pagePath === 'contact/index.html') return {href:route('services/index.html'),key:'scope'};
-    if (pagePath === 'insights/kitchen-repair-or-renovation/index.html') return {href:route('services/kitchen-renovations/index.html'),key:'kitchen'};
-    if (pagePath === 'insights/between-tenancy-repair-planning/index.html') return {href:route('residential/index.html#rental-maintenance'),key:'home'};
-    if (pagePath === 'about-us/index.html' || pagePath === 'insights/index.html') return {href:route('services/index.html'),key:'scope'};
-    if (pagePath === 'residential/index.html') return {href:route('services/index.html'),key:'scope'};
-    if (pagePath === 'commercial/index.html') return {href:route('contact/index.html'),key:'brief'};
-    if (isHome) return {href:route('services/index.html'),key:'cue'};
-    return {href:route('contact/index.html'),key:'brief'};
+    const currentService = catalog.some(service => service.path === pagePath);
+    if (currentService || quotePath === '#service-enquiry') return {href:contactLink.href,key:'plan'};
+    if (pagePath === 'contact/') return {href:route('services/'),key:'scope'};
+    if (pagePath === 'insights/kitchen-repair-or-renovation/') return {href:route('services/kitchen-renovations/'),key:'kitchen'};
+    if (pagePath === 'insights/between-tenancy-repair-planning/') return {href:route('residential/#rental-maintenance'),key:'home'};
+    if (pagePath === 'about-us/' || pagePath === 'insights/') return {href:route('services/'),key:'scope'};
+    if (pagePath === 'residential/') return {href:route('services/'),key:'scope'};
+    if (pagePath === 'commercial/') return {href:contactLink.href,key:'brief'};
+    if (isHome) return {href:route('services/'),key:'cue'};
+    return {href:contactLink.href,key:'brief'};
   }
   function contextFor(section) {
     if (!section?.dataset.guideHref) return pageContext();
@@ -392,6 +407,13 @@
   toggle.addEventListener('click', () => isOpen ? close() : open());
   minimize.addEventListener('click', () => setMinimized(true));
   closeButton.addEventListener('click', () => close());
+  panel.addEventListener('keydown', event => {
+    if (event.key !== 'Tab' || event.altKey || event.ctrlKey || event.metaKey) return;
+    if (event.target !== (event.shiftKey ? minimize : contactLink)) return;
+    // Collapse back to the bird before Tab can reach links underneath the panel.
+    event.preventDefault();
+    close();
+  });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && isOpen) { event.preventDefault(); close(); }
   });
@@ -954,7 +976,10 @@
   window.addEventListener('resize',placePanel,{passive:true});
   window.visualViewport?.addEventListener('resize',placePanel,{passive:true});
   window.visualViewport?.addEventListener('scroll',placePanel,{passive:true});
-  document.addEventListener('focusin',schedule);
+  document.addEventListener('focusin', event => {
+    if (isOpen && !panel.contains(event.target) && !guide.contains(event.target)) close(false);
+    schedule();
+  });
   document.addEventListener('focusout',schedule);
   // Footer animation geometry is now final, including on a fast scroll.
   document.addEventListener('animationend',event=>{if(event.target.closest?.('[data-kf-footer]'))schedule();});
@@ -1052,7 +1077,7 @@
   }
   window.KiwiFixGuide = Object.freeze({
     open,close,minimize:()=>setMinimized(true),restore:()=>setMinimized(false),refresh:schedule,setMotionPaused,
-    stats:()=>({version:'V4.1',guideVersion:'V35',page:pagePath,view:bird.getAttribute('view'),componentState,open:isOpen,minimized,position:lastPosition,layoutUpdates:renderCount,
+    stats:()=>({version:'V4.1',guideVersion:'V35',page:pageKey,view:bird.getAttribute('view'),componentState,open:isOpen,minimized,position:lastPosition,layoutUpdates:renderCount,
       gate:{contentOnly:true,visible:!contentGated&&!suppression&&!previewHidden&&!guide.hidden&&!footerMerged,reason:contentGated?'before-h2':previewHidden?'preview-hidden':suppression?'interaction':'content',heading:firstContentHeading?.id||firstContentHeading?.textContent.trim().slice(0,90)||null,heroBottom:heroBoundary?.getBoundingClientRect().bottom??null},
       orientation:{method:'unchanged-component public rotate()',clock:viewClock,yaw:typeof bird.yaw==='number'?bird.yaw:null,tilt:typeof bird.tilt==='number'?bird.tilt:null,targetYaw:viewTargetYaw,targetTilt:viewTargetTilt,autonomousViewChanges:viewIndex,orbitMoves,orbitReleases,manualHold:Math.max(0,viewManualUntil-motionClock),...viewStats},
       composition:{nativeWidth:NATIVE_WIDTH,nativeHeight:NATIVE_WIDTH*2/3,stage:guide.dataset.stage,stageChanges,footerDock:{available:Boolean(footerLogo),merged:footerMerged,placement:guide.dataset.placement},service:focusedService,categoryChanges:focusChanges},

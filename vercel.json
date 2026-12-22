@@ -9,6 +9,96 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
+    },
+    {
+      "source": "/assets/static-v4/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/kiwifix/engine.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/assets/kiwifix/kiwi-v41.glb",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/kiwifix/kiwi-v41.webp",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/kiwifix/kiwi-v41-right.webp",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/kiwifix-logo-v12.webp",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/kiwifix-logo-footer-v33.webp",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:section(about-us|commercial|contact|faq|insights|residential|service-areas|services)",
+      "destination": "/:section/",
+      "permanent": true
+    },
+    {
+      "source": "/:section(about-us|commercial|contact|faq|insights|residential|service-areas|services)/index.html",
+      "destination": "/:section/",
+      "permanent": true
+    },
+    {
+      "source": "/:section(commercial|insights|service-areas|services)/:slug([a-z0-9-]+)",
+      "destination": "/:section/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/:section(commercial|insights|service-areas|services)/:slug([a-z0-9-]+)/index.html",
+      "destination": "/:section/:slug/",
+      "permanent": true
     }
   ]
 }

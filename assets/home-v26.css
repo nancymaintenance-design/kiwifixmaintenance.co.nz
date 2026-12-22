@@ -165,3 +165,24 @@
   .kiwifix-home .v19-journey.v22-journey #areas::after{height:clamp(155px,24vw,220px)}
   #areas .kf-map-credits summary{font-size:11px;min-height:32px;padding:7px 0}
 }
+
+/* Follow the existing title transform. Fade away before the lower scene. */
+@media (max-width: 740px) {
+  .kiwifix-home #hero-copy::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -132px -155px -46px -55px;
+    pointer-events: none;
+    opacity: var(--heading-dock, 0);
+    background: linear-gradient(90deg, rgba(5,8,9,.73) 12%, rgba(5,8,9,.63) 47%, rgba(5,8,9,.53) 66%, transparent 100%);
+    mask-image: linear-gradient(transparent, #000 26%, #000 72%, transparent);
+  }
+  .kiwifix-home #hero-copy .hero-lead {
+    color: rgb(255 255 255 / calc(.69 + .25 * var(--heading-dock, 0)));
+    text-shadow: 0 1px 4px rgba(0,0,0,.62);
+  }
+  .kiwifix-home #hero-copy :is(.eyebrow,.h1-ownership) {
+    color: rgb(255 255 255 / calc(.78 + .16 * var(--heading-dock, 0)));
+  }
+}

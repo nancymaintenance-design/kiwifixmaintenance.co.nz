@@ -7,9 +7,9 @@
   const language = () => document.documentElement.lang.startsWith('zh') ? 'zh' : 'en';
   const words = (en, zh) => language() === 'zh' ? zh : en;
   const business = {
-    repairs:{label:['REPAIR THE DETAILS','照顾日常使用细节'],title:['Keep everyday spaces working.','让日常使用的空间顺畅运转。'],description:['We organise door, wall, floor and fixture repairs around the areas involved and the access available.','我们结合涉及的空间与进场条件，安排门、墙面、地面与设施维修。'],href:'commercial/index.html#workspaces',link:['View the repair scope','查看维修范围']},
-    planned:{label:['CONNECT THE UPKEEP','把维护安排衔接起来'],title:['Give maintenance a clearer plan.','让日常维护更有条理。'],description:['We discuss building areas, related tasks and visit arrangements so connected maintenance can be considered together.','我们把建筑部位、关联事项与进场安排放在一起沟通，协调相关维护。'],href:'commercial/index.html#maintenance-plan',link:['Explore maintenance planning','了解维护安排']},
-    tenancy:{label:['PREPARE FOR WHAT’S NEXT','为下一阶段使用做好准备'],title:['Bring handover repairs together.','统筹交接前后的维修工作。'],description:['We connect the agreed repair list with the spaces involved, from paintwork and floors to cupboards, doors and fittings.','我们将约定的维修清单落实到涉及的空间，从漆面和地板，到柜体、门及五金配件。'],href:'commercial/index.html#between-tenancies',link:['Plan between-tenancy repairs','了解租户交接维修']}
+    repairs:{label:['REPAIR THE DETAILS','照顾日常使用细节'],title:['Keep everyday spaces working.','让日常使用的空间顺畅运转。'],description:['We organise door, wall, floor and fixture repairs around the areas involved and the access available.','我们结合涉及的空间与进场条件，安排门、墙面、地面与设施维修。'],href:'commercial/#workspaces',link:['View the repair scope','查看维修范围']},
+    planned:{label:['CONNECT THE UPKEEP','把维护安排衔接起来'],title:['Give maintenance a clearer plan.','让日常维护更有条理。'],description:['We discuss building areas, related tasks and visit arrangements so connected maintenance can be considered together.','我们把建筑部位、关联事项与进场安排放在一起沟通，协调相关维护。'],href:'commercial/#maintenance-plan',link:['Explore maintenance planning','了解维护安排']},
+    tenancy:{label:['PREPARE FOR WHAT’S NEXT','为下一阶段使用做好准备'],title:['Bring handover repairs together.','统筹交接前后的维修工作。'],description:['We connect the agreed repair list with the spaces involved, from paintwork and floors to cupboards, doors and fittings.','我们将约定的维修清单落实到涉及的空间，从漆面和地板，到柜体、门及五金配件。'],href:'commercial/#between-tenancies',link:['Plan between-tenancy repairs','了解租户交接维修']}
   };
   const scope = {
     renovations:['Renovations','翻新'],

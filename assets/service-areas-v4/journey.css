@@ -22,10 +22,17 @@ html[lang^=zh] .kj-copy h1{font-size:clamp(39px,3.8vw,72px);max-width:none;lette
 .kj-map-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 18px 14px #0009);pointer-events:none}
 .kj-route{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
 .kj-route path{vector-effect:non-scaling-stroke;stroke:#c6ff0080;stroke-width:1.6;stroke-dasharray:4 5;fill:none;stroke-linecap:round}
-.kj-pin{position:absolute;top:var(--y);left:var(--x);transform:translate(-50%,-50%);width:17px;height:17px;padding:0;border-radius:50%;background:#101b15;border:2px solid #adea2b;box-shadow:0 0 8px #baff0055;display:grid;place-items:center;z-index:2;transition:scale .3s,box-shadow .35s}
-.kj-pin:after{content:"";width:6px;height:6px;border-radius:50%;background:var(--kj-lime)}
-.kj-pin[aria-pressed=true]{scale:1.30;box-shadow:0 0 0 6px #aafa0034,0 0 20px #c6ff00c7}
-.kj-pin:hover{scale:1.35}
+.kj-pin{position:absolute;top:var(--y);left:var(--x);transform:translate(-50%,-50%);padding:0;z-index:2}
+.kj-pin:not(.kj-touch),.kj-pin-dot{width:17px;height:17px;border-radius:50%;background:#101b15;border:2px solid #adea2b;box-shadow:0 0 8px #baff0055;display:grid;place-items:center;transition:scale .3s,box-shadow .35s}
+.kj-pin:not(.kj-touch):after,.kj-pin-dot:after{content:"";width:6px;height:6px;border-radius:50%;background:var(--kj-lime)}
+.kj-pin[aria-pressed=true]:not(.kj-touch),.kj-pin[aria-pressed=true] .kj-pin-dot{scale:1.30;box-shadow:0 0 0 6px #aafa0034,0 0 20px #c6ff00c7}
+.kj-pin:not(.kj-touch):hover,.kj-pin:hover .kj-pin-dot{scale:1.35}
+/* A transparent touch surface shares the original city button and stays still as its dot pulses. */
+.kj-pin.kj-touch{width:44px;height:44px;border:0;background:transparent;pointer-events:none}
+.kj-pin.kj-touch::before{content:"";position:absolute;inset:0;border-radius:50%;clip-path:var(--kj-hit);pointer-events:auto}
+.kj-pin-dot{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.kj-main .kj-pin.kj-touch:focus-visible{outline:none}
+.kj-pin.kj-touch:focus-visible .kj-pin-dot{outline:3px solid var(--kj-lime);outline-offset:4px}
 .kj-pin-label{position:absolute;white-space:nowrap;pointer-events:none;display:none;left:50%;top:-35px;transform:translateX(-50%);background:var(--kj-lime);color:#151b0a;border-radius:10px;padding:5px 10px;font-size:11px;font-weight:750}
 .kj-pin[aria-pressed=true] .kj-pin-label,.kj-pin:hover .kj-pin-label{display:block}
 .kj-map-bird{position:absolute;left:0;top:0;transform:translate(-49%,-76%);width:clamp(50px,4.7vw,88px);height:auto;filter:drop-shadow(0 0 10px #d7ff0299);pointer-events:none;z-index:5}
