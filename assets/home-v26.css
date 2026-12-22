@@ -25,7 +25,7 @@
 .v26-continuum-photo{
   position:absolute;z-index:-1;pointer-events:none;left:0;right:0;top:22%;bottom:0;
   background-image:linear-gradient(90deg,#11251de8 0%,#142b20a3 31%,#11251d70 53%,#11251dd9 82%),
-    linear-gradient(0deg,#0c1815 0%,transparent 48%,#14271e 100%),url("gallery/large/kf-0949.webp");
+    linear-gradient(0deg,#0c1815 0%,transparent 48%,#14271e 100%),url("real-portfolio/steel-roof-572.webp");
   background-size:cover;background-position:center,center,center 58%;
   mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000d 53%,transparent 100%);
   opacity:.82;
