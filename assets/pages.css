@@ -39,6 +39,7 @@
 .p-copy-section h2{font-size:clamp(28px,3vw,43px);line-height:1.14;font-weight:550;letter-spacing:-.045em;margin:0 0 24px;max-width:25ch}
 .p-copy-section p{font-size:17px;line-height:1.85;color:#53594d;margin:0 0 19px}
 .p-copy-section p:last-child{margin-bottom:0}
+.page-body a.p-article-reference{color:inherit;text-decoration:underline;text-underline-offset:.16em}
 .p-related-inline{display:flex;flex-wrap:wrap;gap:9px 18px;align-items:baseline;margin-top:24px;font-size:15px;line-height:1.6}
 .p-related-inline>span{font-size:13px;font-weight:700;color:#747c69;text-transform:uppercase;letter-spacing:.05em;flex-basis:100%;margin-bottom:2px}
 .p-related-inline>a{border-bottom:1px solid #94a079;color:#24310d;padding-bottom:3px;transition:background .2s}

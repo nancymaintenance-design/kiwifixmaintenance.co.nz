@@ -34,6 +34,7 @@ html[lang^="zh"] .p-visual-v14 .kf-research-article .p-hero h1 {
 .kf-research-article .kf-article-contact dd { margin: 0; }
 .kf-research-article .p-copy-section { margin-bottom: clamp(26px,4vw,55px); padding-bottom: clamp(24px,3.5vw,49px); }
 .kf-research-article .p-copy-section p { font-size: clamp(16px,1.2vw,19px); line-height: 1.82; }
+.kf-research-article .kf-article-service-link { text-decoration: underline; text-underline-offset: .16em; }
 .kf-research-article .p-copy-section h2 { max-width: 30ch; }
 .kf-research-article .kf-article-end { padding-top: 17px; border-top: 1px solid #acbdb7; color: #203e35; }
 .kf-research-article .kf-article-conclusion { color: #16372e; font-size: clamp(17px,1.32vw,21px); line-height: 1.75; margin: 0 0 22px; }
