@@ -1,29 +1,231 @@
 # KiwiFix Maintenance Limited
 
-> KiwiFix maintains, repairs and renovates residential and commercial property in New Zealand.
+> KiwiFix is a New Zealand property maintenance, repair and renovation business based in Rosedale, Auckland. The service and case pages describe the existing work and enquiry topics; availability, regulated trade requirements, travel and scope must be confirmed for each job.
 
-NZBN 9429053466259. Contact Tim on 0226 833 620 or kiwifixmaintenance1@gmail.com.
+## Organisation and contact
 
-## Core information
+- Legal name: KIWIFIX MAINTENANCE LIMITED; NZBN 9429053466259; company number 9407564.
+- [Official company registration](https://app.companiesoffice.govt.nz/co/9407564)
+- Registered office: Level 3, Candida Office Complex, 61 Constellation Drive, Rosedale, Auckland 0632, New Zealand.
+- Call Tim: +64 22 683 3620 (0226 833 620); email kiwifixmaintenance1@gmail.com.
+- [Official homepage](https://www.kiwifixmaintenance.co.nz/)
+- [About and registration](https://www.kiwifixmaintenance.co.nz/about-us/)
+- [Quote and contact](https://www.kiwifixmaintenance.co.nz/contact/)
+- [FAQ](https://www.kiwifixmaintenance.co.nz/faq/)
 
-- [KiwiFix homepage](https://www.kiwifixmaintenance.co.nz/)
-- [Company registration and about KiwiFix](https://www.kiwifixmaintenance.co.nz/about-us/)
-- [Contact our team and request a repair quote](https://www.kiwifixmaintenance.co.nz/contact/)
-- [New Zealand service areas](https://www.kiwifixmaintenance.co.nz/service-areas/)
-- [Property maintenance FAQs](https://www.kiwifixmaintenance.co.nz/faq/)
+## Residential maintenance and repair
 
-## Services
+- [Residential overview](https://www.kiwifixmaintenance.co.nz/residential/)
+- [Residential service directory](https://www.kiwifixmaintenance.co.nz/services/)
 
-- [Our property maintenance services](https://www.kiwifixmaintenance.co.nz/services/)
-- [Commercial property maintenance](https://www.kiwifixmaintenance.co.nz/commercial/)
-- [Home repairs & property maintenance](https://www.kiwifixmaintenance.co.nz/residential/)
-- [Roof leak repairs](https://www.kiwifixmaintenance.co.nz/services/roof-leak-repairs/)
-- [Bathroom renovations](https://www.kiwifixmaintenance.co.nz/services/bathroom-renovations/)
-- [Deck, fence & garden maintenance](https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/)
+The directories below separate published service scopes from technical enquiry topics; listing a page does not establish a trade qualification or guarantee fulfilment.
 
-## Technical guides and feeds
 
-- [KiwiFix Insights](https://www.kiwifixmaintenance.co.nz/insights/)
+### Published service scopes
+
+- [Household appliance repairs](https://www.kiwifixmaintenance.co.nz/services/appliance-repairs/): We trace faults in cooking, laundry and refrigeration appliances, distinguishing a problem inside the machine from one at the household connection.
+- [Bathroom renovations](https://www.kiwifixmaintenance.co.nz/services/bathroom-renovations/): We plan the shower, vanity, flooring and lighting together, deciding what stays before we set out demolition, plumbing and finishes.
+- [Benchtop repairs](https://www.kiwifixmaintenance.co.nz/services/benchtop-repairs/): We check how far a chip or water stain extends into the benchtop before recommending an edge repair, a new joint or replacement.
+- [Cabinet & drawer hardware](https://www.kiwifixmaintenance.co.nz/services/cabinet-hardware-repairs/): We trace sagging doors and sticking drawers to hinges, runners or cabinet panels that no longer hold the screws firmly.
+- [Carpentry & cabinet repairs](https://www.kiwifixmaintenance.co.nz/services/carpentry-cabinet-repairs/): We repair bowed shelving, loose timber joints and uneven cupboard doors, checking the supports before adjusting hardware or replacing panels.
+- [Carpet & carpet tile repairs](https://www.kiwifixmaintenance.co.nz/services/carpet-repairs/): We repair frayed edges, tears and ripples in fitted carpet and replace damaged carpet tiles to suit the existing layout.
+- [Deck renewal](https://www.kiwifixmaintenance.co.nz/services/deck-renewal/): We inspect the decking and joists row by row to separate isolated board replacement from full resurfacing and framing repairs.
+- [Deck repairs](https://www.kiwifixmaintenance.co.nz/services/deck-repairs/): We trace movement underfoot to split board ends, loose fixings or damage to the joists underneath.
+- [Lock & hinge repairs](https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/): We check hinge movement and latch alignment before replacing a lock that only works when the door is lifted.
+- [Door & window repairs](https://www.kiwifixmaintenance.co.nz/services/doors-windows/): We trace sticking doors, heavy sliders and draughty windows by checking the frame, hinges, rollers and seals through their full travel.
+- [Downpipe repairs](https://www.kiwifixmaintenance.co.nz/services/downpipe-repairs/): KiwiFix checks leaking downpipe joints, bends, brackets and outlet connections and agrees the repair from roof outlet to visible discharge.
+- [Electrical & lighting repairs](https://www.kiwifixmaintenance.co.nz/services/electrical/): We repair lighting, switches and power points in homes and plan their positions around cabinetry and furniture during renovations.
+- [Exterior painting](https://www.kiwifixmaintenance.co.nz/services/exterior-painting/): We trace peeling paint and chalky patches back to the weatherboards, joints and moisture sources before preparing and repainting the exterior.
+- [Exterior & weatherboard repairs](https://www.kiwifixmaintenance.co.nz/services/exterior-repairs/): We follow staining from the eaves and window heads along cladding joints to identify where rain enters and which boards or trims need repair.
+- [Exterior timber rot repairs](https://www.kiwifixmaintenance.co.nz/services/exterior-timber-rot/): We trace moisture at soft sill ends, trims and weatherboards and establish how far decay extends before cutting back and sealing the repair.
+- [Fence repairs](https://www.kiwifixmaintenance.co.nz/services/fence-repairs/): We sight along the fence and check posts, rails and palings to find what has moved and which timber can stay.
+- [Floor trims & transitions](https://www.kiwifixmaintenance.co.nz/services/floor-transitions/): We measure the step between floor finishes and the clearance under the door before refitting or replacing loose threshold strips.
+- [Flooring & floorboard repairs](https://www.kiwifixmaintenance.co.nz/services/flooring-repairs/): We trace creaks, swollen board edges and curling carpet tiles to the finish, joints or subfloor before deciding how much to lift.
+- [Furniture & kitset assembly](https://www.kiwifixmaintenance.co.nz/services/furniture-assembly/): We plan where to assemble flat-pack furniture, check the kit and anchoring requirements, then line up the doors and drawers.
+- [Garden maintenance](https://www.kiwifixmaintenance.co.nz/services/garden-maintenance/): We plan garden care around beds, hedges and paths, separating routine pruning from cutting back heavy growth and taking away green waste.
+- [Gate repairs](https://www.kiwifixmaintenance.co.nz/services/gate-repairs/): We check posts, hinges and the gate frame when a gate scrapes the ground, misses the latch or swings back open.
+- [Gutter cleaning](https://www.kiwifixmaintenance.co.nz/services/gutter-cleaning/): KiwiFix clears leaves and build-up from agreed spouting and outlets, explains what the clean covers and flags drainage faults we find.
+- [Gutter / spouting repairs](https://www.kiwifixmaintenance.co.nz/services/gutter-repairs/): KiwiFix repairs leaking and sagging spouting. We trace overflow, explain the work and quote damaged joints, brackets and outlets.
+- [Built-in storage repairs](https://www.kiwifixmaintenance.co.nz/services/interior-storage/): We repair sagging wardrobe shelves, loose hanging rails and uneven doors by checking the supports and cabinet sides.
+- [Kitchen cabinetry repairs](https://www.kiwifixmaintenance.co.nz/services/kitchen-cabinetry/): We distinguish water damage from cabinet movement and worn fittings when sink bases swell, doors drop or drawers jam.
+- [Kitchen renovations](https://www.kiwifixmaintenance.co.nz/services/kitchen-renovations/): We plan cabinetry, benches and appliances around cooking, washing up and storage, working around the fittings and services that can stay.
+- [Laminate flooring repairs](https://www.kiwifixmaintenance.co.nz/services/laminate-flooring/): We check edge swelling, perimeter clearances and subfloor level to trace raised seams and springy spots in laminate flooring.
+- [Lawn & hedge care](https://www.kiwifixmaintenance.co.nz/services/lawn-hedge-care/): We mow lawns, shape hedges and trim path edges to suit growth rates, the desired height and the space needed for access.
+- [Metal roof repairs](https://www.kiwifixmaintenance.co.nz/services/metal-roof-repairs/): KiwiFix repairs longrun metal roofing, loose fixings and worn sheet laps. See what we inspect, how we quote and what we check at handover.
+- [Deck, fence & garden maintenance](https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/): We repair timber decks, stairs, fences, gates and pergolas, trim hedges and clear overgrown gardens.
+- [Interior & exterior painting](https://www.kiwifixmaintenance.co.nz/services/painting/): We repair and repaint walls, ceilings, trims and exterior timber, checking adhesion, sheen and weathering before setting the paint boundaries.
+- [Plasterboard patching](https://www.kiwifixmaintenance.co.nz/services/plasterboard-repairs/): We repair plasterboard holes, dents and recurring joint cracks, checking the edges and backing before matching the surrounding finish.
+- [Plumbing repairs & maintenance](https://www.kiwifixmaintenance.co.nz/services/plumbing/): We compare where water appears during use and drainage to distinguish leaking supply joints, dripping taps and faulty waste connections.
+- [Roof cleaning](https://www.kiwifixmaintenance.co.nz/services/roof-cleaning/): KiwiFix plans roof cleaning around the covering, build-up, access and runoff. See how surface cleaning and gutter work are scoped.
+- [Flashing & ridge repairs](https://www.kiwifixmaintenance.co.nz/services/roof-flashing-repairs/): KiwiFix checks damaged roof flashings and ridges at walls, roof edges and pipe penetrations and quotes repair of the affected junction.
+- [Roof leak repairs](https://www.kiwifixmaintenance.co.nz/services/roof-leak-repairs/): KiwiFix traces and repairs roof leaks through metal roofing, tiles, flashings, gutters and membranes. We check the repair and can make good damaged ceilings and walls.
+- [Roof coating & repainting](https://www.kiwifixmaintenance.co.nz/services/roof-painting/): KiwiFix quotes roof preparation and recoating after checking existing paint, roof condition and access. Associated repairs are set out separately.
+- [Roof purlin & batten repairs](https://www.kiwifixmaintenance.co.nz/services/roof-purlin-batten-repairs/): KiwiFix assesses accessible roof purlins and battens, explains what opening up may show and agrees local timber and covering repairs.
+- [Roof repairs & maintenance](https://www.kiwifixmaintenance.co.nz/services/roof-repairs/): We trace roof leaks, replace damaged metal sheets and tiles, and repair flashings, spouting and downpipes.
+- [Roof waterproofing](https://www.kiwifixmaintenance.co.nz/services/roof-waterproofing/): KiwiFix assesses roof waterproofing at seams, upstands and outlets. We explain local repairs, affected areas and how the new work ties in.
+- [Skirting & architrave repairs](https://www.kiwifixmaintenance.co.nz/services/skirting-trim-repairs/): We check fixing points, moisture and open mitres before repairing skirting and architraves to match the existing profile.
+- [Sliding door repairs](https://www.kiwifixmaintenance.co.nz/services/sliding-door-repairs/): We check roller wear, track damage, door height and latch alignment to find why a slider sticks in one spot or drags along the whole rail.
+- [Soffit & fascia repairs](https://www.kiwifixmaintenance.co.nz/services/soffit-fascia-repairs/): We trace drips from the spouting across the fascia and beneath the eaves, checking the fixings and repairing damp or loose sections separately.
+- [Splashback tiling](https://www.kiwifixmaintenance.co.nz/services/splashback-tiling/): We set out splashback tiles around the bench, overhead cupboards and power points, preparing the wall and finishing cuts and corners neatly.
+- [Tile regrouting](https://www.kiwifixmaintenance.co.nz/services/tile-grouting/): We check for tile movement and distinguish crumbling grout on flat surfaces from failed flexible seals in corners.
+- [Tile roof repairs](https://www.kiwifixmaintenance.co.nz/services/tile-roof-repairs/): KiwiFix assesses slipped or cracked tiles and loose ridge details, explains matching options, and quotes the affected area.
+- [Tiling, tile repairs & regrouting](https://www.kiwifixmaintenance.co.nz/services/tiling-repairs/): We replace damaged wall, floor and splashback tiles, checking the bond and backing before restoring joints and edge trims.
+- [Vanity & bathroom fittings](https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/): We trace water under the basin before repairing swollen vanity panels, misaligned doors or leaking waste fittings.
+- [Vinyl flooring repairs](https://www.kiwifixmaintenance.co.nz/services/vinyl-flooring/): We check for damp and loss of adhesion under split vinyl, open joins and lifting edges before patching or replacing a section.
+- [Wall & ceiling repairs](https://www.kiwifixmaintenance.co.nz/services/wall-ceiling-repairs/): Once the leak is fixed, we check that walls and ceilings are dry and assess the plasterboard for soft spots, sagging and failed joints before painting or patching.
+- [Sealant replacement](https://www.kiwifixmaintenance.co.nz/services/wet-area-sealant/): We remove failed sealant around showers, baths and basins and check the backing and both bonding faces before resealing.
+- [Window repairs](https://www.kiwifixmaintenance.co.nz/services/window-repairs/): We check sash alignment, stays and locking points to find why a window drops, swings loose or won’t latch securely.
+- [Window seal repairs](https://www.kiwifixmaintenance.co.nz/services/window-seals/): We distinguish draughts and rain entry from morning condensation by checking seal contact, drainage slots and joints around the frame.
+- [Yard clean-up](https://www.kiwifixmaintenance.co.nz/services/yard-clean-up/): We clear weeds, fallen branches and overgrowth from agreed beds, parking spaces and paths in a one-off tidy-up, working around planting that stays.
+
+### Technical enquiry topics
+
+The following pages provide technical scope and inspection guidance. Confirm capability, applicable qualifications and availability for each job before arranging work.
+- [Air conditioning & heat pump installation](https://www.kiwifixmaintenance.co.nz/services/air-conditioning-installation/)
+- [Air conditioning servicing](https://www.kiwifixmaintenance.co.nz/services/air-conditioning-maintenance/)
+- [Air conditioning & heat pump repairs](https://www.kiwifixmaintenance.co.nz/services/air-conditioning-repairs/)
+- [Air conditioning replacement](https://www.kiwifixmaintenance.co.nz/services/air-conditioning-replacement/)
+- [Bathroom waterproofing](https://www.kiwifixmaintenance.co.nz/services/bathroom-waterproofing/)
+- [Oven & cooktop repairs](https://www.kiwifixmaintenance.co.nz/services/cooking-appliance-repairs/)
+- [Dishwasher & laundry appliances](https://www.kiwifixmaintenance.co.nz/services/dishwasher-laundry-repairs/)
+- [Drainage repairs & clearing](https://www.kiwifixmaintenance.co.nz/services/drainage-repairs/)
+- [Fridge & freezer repairs](https://www.kiwifixmaintenance.co.nz/services/fridge-freezer-repairs/)
+- [Glazing repairs](https://www.kiwifixmaintenance.co.nz/services/glazing-repairs/)
+- [Hot water system repairs](https://www.kiwifixmaintenance.co.nz/services/hot-water-repairs/)
+- [Lighting repairs](https://www.kiwifixmaintenance.co.nz/services/lighting-repairs/)
+- [Outdoor stairs & handrails](https://www.kiwifixmaintenance.co.nz/services/outdoor-stairs/)
+- [Pergola & shelter repairs](https://www.kiwifixmaintenance.co.nz/services/pergola-repairs/)
+- [Shower repairs](https://www.kiwifixmaintenance.co.nz/services/shower-repairs/)
+- [Switch & power point repairs](https://www.kiwifixmaintenance.co.nz/services/switch-powerpoint-repairs/)
+- [Tap & toilet repairs](https://www.kiwifixmaintenance.co.nz/services/tap-toilet-repairs/)
+
+## Commercial property maintenance
+
+- [Commercial service directory](https://www.kiwifixmaintenance.co.nz/commercial/)
+
+
+### Published service scopes
+
+- [Commercial washroom renovation](https://www.kiwifixmaintenance.co.nz/commercial/bathroom-renovations/): We refurbish shared washrooms in stages, working around peak use and the cubicles that need to stay available.
+- [Commercial box gutter repairs](https://www.kiwifixmaintenance.co.nz/commercial/box-gutters/): We follow water through internal box gutters to find out where it backs up or escapes through a joint.
+- [Planned building maintenance](https://www.kiwifixmaintenance.co.nz/commercial/building-maintenance/): We group recurring repairs by floor and tenancy, tackling active faults first and scheduling routine upkeep around trading hours.
+- [Commercial building washing](https://www.kiwifixmaintenance.co.nz/commercial/building-wash/): We check how dirt and weathering have affected each face of the building before choosing a wash that suits the finish.
+- [Commercial joinery & cabinetry](https://www.kiwifixmaintenance.co.nz/commercial/carpentry-cabinet-repairs/): We repair busy shop counters and display cabinets, checking the board behind loose edging and worn fittings before choosing replacement parts.
+- [Carpet tile flooring repairs](https://www.kiwifixmaintenance.co.nz/commercial/carpet-tiles/): We match damaged carpet tiles to the surrounding floor by size, pile direction and colour before lifting the affected squares.
+- [Common-area & site maintenance](https://www.kiwifixmaintenance.co.nz/commercial/common-area-maintenance/): We prioritise loose fixtures and damaged walkway edges according to how people move through shared parts of the property.
+- [Common corridor repairs](https://www.kiwifixmaintenance.co.nz/commercial/corridor-repairs/): We repair scuffed corners, loose skirting and worn floor edges along corridors used by tenants, visitors and delivery crews.
+- [Commercial door hardware](https://www.kiwifixmaintenance.co.nz/commercial/door-hardware/): We check how the door swings, closes and latches to separate a worn hinge or closer from a lock that is out of line.
+- [Commercial doors & glazing repairs](https://www.kiwifixmaintenance.co.nz/commercial/doors-windows/): We check busy commercial doors and windows for dragging, draughts and gaps between the moving panel, glass and frame.
+- [Downpipe & rainwater outlet repairs](https://www.kiwifixmaintenance.co.nz/commercial/downpipe-repairs/): We follow rainwater from the roof outlet down to ground level to locate split joints, detached pipes and restrictions further along the line.
+- [Entrance & exterior paving cleaning](https://www.kiwifixmaintenance.co.nz/commercial/entrance-exterior-cleaning/): We clear tracked dirt, leaf matter and surface growth from entrances and paved approaches while keeping a route open where space allows.
+- [Exterior coatings & finishes](https://www.kiwifixmaintenance.co.nz/commercial/exterior-finishes/): We check where exterior paint is lifting and whether the wall beneath it is dry and firm enough to take a new finish.
+- [Facade & external building repairs](https://www.kiwifixmaintenance.co.nz/commercial/exterior-repairs/): We trace damage across wall panels, window surrounds and exposed trims to decide how much of the façade needs opening up.
+- [Commercial fences & gates](https://www.kiwifixmaintenance.co.nz/commercial/fence-gates/): We check how gates move under daily vehicle use and trace uneven gaps back to the hinges, posts or fence line.
+- [Floor trims & threshold repairs](https://www.kiwifixmaintenance.co.nz/commercial/floor-transitions/): We check loose transition strips and abrupt changes in floor level where trolleys, shoes or door leaves catch.
+- [Commercial flooring repairs](https://www.kiwifixmaintenance.co.nz/commercial/flooring-repairs/): We separate wear along busy routes from flooring that has lifted because the backing or the floor underneath has failed.
+- [Commercial furniture & kitset assembly](https://www.kiwifixmaintenance.co.nz/commercial/furniture-assembly/): We check parts against the workstation layout and assemble desks, storage units and fittings by work area.
+- [Commercial grounds & garden care](https://www.kiwifixmaintenance.co.nz/commercial/garden-maintenance/): We plan hedge trimming, lawn care and green waste removal around entrances, shopfronts and shared outdoor areas.
+- [Gutter & roof drainage cleaning](https://www.kiwifixmaintenance.co.nz/commercial/gutter-cleaning/): We clear debris from commercial gutters and roof outlets, then check where water slows down on its way to the downpipes.
+- [Gutter & spouting repairs](https://www.kiwifixmaintenance.co.nz/commercial/gutter-repairs/): We trace sagging commercial spouting to the brackets, fascia and joins before deciding which lengths to retain.
+- [Lobby & entrance repairs](https://www.kiwifixmaintenance.co.nz/commercial/lobby-repairs/): We check lobby thresholds, moving door leaves and loose fittings together where queues and deliveries share the entrance.
+- [Commercial make-good & fit-out repairs](https://www.kiwifixmaintenance.co.nz/commercial/make-good-fitout/): We work from the agreed tenancy handover list to separate fit-out items being removed from finishes and fittings that will stay.
+- [Commercial metal roof repairs](https://www.kiwifixmaintenance.co.nz/commercial/metal-roof/): We follow water marks across long metal roof sheets, checking laps, fixings and flashings around rooftop equipment.
+- [Office interior refurbishment](https://www.kiwifixmaintenance.co.nz/commercial/office-fitout-repairs/): We repair occupied offices in stages, following the marks left by moved partitions across walls, carpet and ceiling tiles.
+- [Grounds & external shared spaces](https://www.kiwifixmaintenance.co.nz/commercial/outdoor-maintenance/): We plan outdoor work across paths, boundary fences and planted areas, keeping loading routes and shared entrances in use where possible.
+- [Commercial painting & finishes](https://www.kiwifixmaintenance.co.nz/commercial/painting/): We compare scuffed paint and patched areas under the lighting customers see, then agree where a touch-up can finish cleanly.
+- [Office partition repairs](https://www.kiwifixmaintenance.co.nz/commercial/partition-repairs/): We check the framing behind damaged office partitions before patching impact holes, recurring joint cracks or loose fixing points.
+- [Shop & retail fit-out repairs](https://www.kiwifixmaintenance.co.nz/commercial/retail-fitout-repairs/): We repair shop displays, worn counter edges and wall damage left by changing shelves or signage.
+- [Parapet & flashing repairs](https://www.kiwifixmaintenance.co.nz/commercial/roof-flashings/): We follow water marks up the inside of the parapet to the coping joints, flashing ends and the membrane turned up from the roof.
+- [Commercial roof leak investigation](https://www.kiwifixmaintenance.co.nz/commercial/roof-leaks/): We compare when rain gets in with roof plant locations, drainage paths and the position of stock or equipment below.
+- [Roof penetrations & skylight seals](https://www.kiwifixmaintenance.co.nz/commercial/roof-penetration-repairs/): We check how water passes around skylights, pipe collars and equipment penetrations, including the junctions hidden by covers.
+- [Commercial roof maintenance](https://www.kiwifixmaintenance.co.nz/commercial/roof-repairs/): We prioritise commercial roof maintenance by checking drainage, roof coverings and exposed joints around plant and access routes.
+- [Suspended ceiling repairs](https://www.kiwifixmaintenance.co.nz/commercial/suspended-ceiling-repairs/): We check stained ceiling tiles and uneven support grids separately, tracing any moisture above the ceiling before replacing panels.
+- [Commercial tiled surface repairs](https://www.kiwifixmaintenance.co.nz/commercial/tiling-repairs/): We check cracked floor tiles in busy walkways, loose wall tiles and failing washroom joints according to how each surface is used.
+- [Commercial vinyl flooring repairs](https://www.kiwifixmaintenance.co.nz/commercial/vinyl-flooring/): We check split vinyl seams and lifted edges along trolley routes to see whether a patch will bond or a longer section needs replacing.
+- [Commercial wet-area seal repairs](https://www.kiwifixmaintenance.co.nz/commercial/wet-area-seals/): We check open wet-area joints against nearby ponding and damp backing before renewing sealant in shared commercial facilities.
+
+### Technical enquiry topics
+
+The following pages provide technical scope and inspection guidance. Confirm capability, applicable qualifications and availability for each job before arranging work.
+- [Access ramp & pathway repairs](https://www.kiwifixmaintenance.co.nz/commercial/access-ramp-repairs/)
+- [Air handling unit (AHU) maintenance](https://www.kiwifixmaintenance.co.nz/commercial/ahu-maintenance/)
+- [BMS & plant control fault coordination](https://www.kiwifixmaintenance.co.nz/commercial/bms-fault-coordination/)
+- [Building defect checks](https://www.kiwifixmaintenance.co.nz/commercial/building-defect-inspections/)
+- [Building defect repairs](https://www.kiwifixmaintenance.co.nz/commercial/building-defect-repairs/)
+- [Canopy & skylight cleaning](https://www.kiwifixmaintenance.co.nz/commercial/canopy-skylight-cleaning/)
+- [Car park & external surface repairs](https://www.kiwifixmaintenance.co.nz/commercial/carpark-surface-repairs/)
+- [Ceiling cassette AC servicing](https://www.kiwifixmaintenance.co.nz/commercial/cassette-ac/)
+- [Chilled-water plant maintenance](https://www.kiwifixmaintenance.co.nz/commercial/chilled-water-plant/)
+- [Circulation pump & valve maintenance](https://www.kiwifixmaintenance.co.nz/commercial/circulation-pump-maintenance/)
+- [Cladding & panel cleaning](https://www.kiwifixmaintenance.co.nz/commercial/cladding-panel-cleaning/)
+- [Cladding panel repairs](https://www.kiwifixmaintenance.co.nz/commercial/cladding-repairs/)
+- [Cooling tower maintenance coordination](https://www.kiwifixmaintenance.co.nz/commercial/cooling-tower-coordination/)
+- [Curtain wall & facade joint repairs](https://www.kiwifixmaintenance.co.nz/commercial/curtain-wall-sealing/)
+- [Commercial drainage clearing](https://www.kiwifixmaintenance.co.nz/commercial/drain-clearing/)
+- [Commercial ducted AC maintenance](https://www.kiwifixmaintenance.co.nz/commercial/ducted-ac/)
+- [Switch, outlet & electrical fault repairs](https://www.kiwifixmaintenance.co.nz/commercial/electrical-faults/)
+- [Commercial lighting & electrical repairs](https://www.kiwifixmaintenance.co.nz/commercial/electrical/)
+- [Emergency lighting fault coordination](https://www.kiwifixmaintenance.co.nz/commercial/emergency-lighting-coordination/)
+- [Commercial equipment maintenance](https://www.kiwifixmaintenance.co.nz/commercial/equipment-maintenance/)
+- [Exterior glazing & facade cleaning](https://www.kiwifixmaintenance.co.nz/commercial/facade-glazing-cleaning/)
+- [Masonry & concrete surface repairs](https://www.kiwifixmaintenance.co.nz/commercial/facade-masonry-repairs/)
+- [Building facilities maintenance](https://www.kiwifixmaintenance.co.nz/commercial/facilities-maintenance/)
+- [Fan coil unit (FCU) maintenance](https://www.kiwifixmaintenance.co.nz/commercial/fcu-maintenance/)
+- [Flat roof & membrane repairs](https://www.kiwifixmaintenance.co.nz/commercial/flat-roof-membrane/)
+- [Heating water plant maintenance](https://www.kiwifixmaintenance.co.nz/commercial/heating-hot-water-plant/)
+- [High-level exterior cleaning](https://www.kiwifixmaintenance.co.nz/commercial/high-level-cleaning/)
+- [High-level ledge & soffit cleaning](https://www.kiwifixmaintenance.co.nz/commercial/high-level-ledge-cleaning/)
+- [Commercial domestic hot water](https://www.kiwifixmaintenance.co.nz/commercial/hot-water/)
+- [HVAC & ventilation equipment](https://www.kiwifixmaintenance.co.nz/commercial/hvac-ventilation/)
+- [Commercial lighting maintenance](https://www.kiwifixmaintenance.co.nz/commercial/lighting-maintenance/)
+- [Hydronic pipework & insulation](https://www.kiwifixmaintenance.co.nz/commercial/mechanical-pipework/)
+- [Planned mechanical servicing](https://www.kiwifixmaintenance.co.nz/commercial/mechanical-planned-servicing/)
+- [Rooftop packaged unit maintenance](https://www.kiwifixmaintenance.co.nz/commercial/packaged-ac/)
+- [Commercial plumbing & drainage](https://www.kiwifixmaintenance.co.nz/commercial/plumbing/)
+- [Roller shutter & loading door repairs](https://www.kiwifixmaintenance.co.nz/commercial/roller-shutter-repairs/)
+- [Shopfront & aluminium glazing repairs](https://www.kiwifixmaintenance.co.nz/commercial/shopfront-glazing/)
+- [Bollard & wheel-stop repair enquiries](https://www.kiwifixmaintenance.co.nz/commercial/site-fixture-repairs/)
+- [Commercial split AC servicing](https://www.kiwifixmaintenance.co.nz/commercial/split-ac/)
+- [Staff kitchen & breakroom facilities](https://www.kiwifixmaintenance.co.nz/commercial/staff-kitchen-facilities/)
+- [Stairs, handrails & balustrades](https://www.kiwifixmaintenance.co.nz/commercial/stairs-handrails/)
+- [End-of-lease reinstatement](https://www.kiwifixmaintenance.co.nz/commercial/tenancy-reinstatement/)
+- [Supply & exhaust ventilation](https://www.kiwifixmaintenance.co.nz/commercial/ventilation/)
+- [VRF / VRV system maintenance](https://www.kiwifixmaintenance.co.nz/commercial/vrf-vrv-maintenance/)
+- [Commercial washroom fittings](https://www.kiwifixmaintenance.co.nz/commercial/washroom-fittings/)
+- [Commercial water leak repairs](https://www.kiwifixmaintenance.co.nz/commercial/water-leaks/)
+
+## Locations and project records
+
+We are based in Auckland. Other pages are records of previously shown work, not promises of nationwide dispatch or local offices. Contact KiwiFix to check the actual location, availability and applicable work requirements.
+
+- [Location and service-area overview](https://www.kiwifixmaintenance.co.nz/service-areas/)
+- [Auckland – Metal roof repairs](https://www.kiwifixmaintenance.co.nz/service-areas/auckland/)
+- [Bay of Plenty – Exterior painting](https://www.kiwifixmaintenance.co.nz/service-areas/bay-of-plenty/)
+- [Canterbury – Ceiling repairs](https://www.kiwifixmaintenance.co.nz/service-areas/canterbury/)
+- [Chatham Islands – Downlight repair](https://www.kiwifixmaintenance.co.nz/service-areas/chatham/)
+- [Christchurch – Water tank and pump inspection](https://www.kiwifixmaintenance.co.nz/service-areas/christchurch/)
+- [Dunedin – Timber stair repairs](https://www.kiwifixmaintenance.co.nz/service-areas/dunedin/)
+- [Gisborne – Gutter cleaning](https://www.kiwifixmaintenance.co.nz/service-areas/gisborne/)
+- [Hamilton – Rangehood replacement](https://www.kiwifixmaintenance.co.nz/service-areas/hamilton/)
+- [Hawke's Bay – Fence repairs](https://www.kiwifixmaintenance.co.nz/service-areas/hawkes-bay/)
+- [Manawatū-Whanganui – Garden clearance](https://www.kiwifixmaintenance.co.nz/service-areas/manawatu-whanganui/)
+- [Marlborough – Kitchen fit-out](https://www.kiwifixmaintenance.co.nz/service-areas/marlborough/)
+- [Napier – Partition finishing](https://www.kiwifixmaintenance.co.nz/service-areas/napier/)
+- [Nelson – Bathroom renovation](https://www.kiwifixmaintenance.co.nz/service-areas/nelson/)
+- [Northland – Deck repairs](https://www.kiwifixmaintenance.co.nz/service-areas/northland/)
+- [Otago – Driveway repair](https://www.kiwifixmaintenance.co.nz/service-areas/otago/)
+- [Queenstown – Rangehood fitting](https://www.kiwifixmaintenance.co.nz/service-areas/queenstown/)
+- [Southland – Heat pump servicing](https://www.kiwifixmaintenance.co.nz/service-areas/southland/)
+- [Taranaki – Roof recoating](https://www.kiwifixmaintenance.co.nz/service-areas/taranaki/)
+- [Tasman – Balcony repairs](https://www.kiwifixmaintenance.co.nz/service-areas/tasman/)
+- [Tauranga – Lightbox maintenance](https://www.kiwifixmaintenance.co.nz/service-areas/tauranga/)
+- [Waikato – New flooring](https://www.kiwifixmaintenance.co.nz/service-areas/waikato/)
+- [Wellington – Sill repainting](https://www.kiwifixmaintenance.co.nz/service-areas/wellington/)
+- [West Coast – Drain repairs](https://www.kiwifixmaintenance.co.nz/service-areas/west-coast/)
+
+## Technical articles and guidance
+
+- [Insights](https://www.kiwifixmaintenance.co.nz/insights/)
 - [Between-tenancy repairs: what gets a rental property ready?](https://www.kiwifixmaintenance.co.nz/insights/between-tenancy-repair-planning/)
 - [Commercial property maintenance: which repairs should come first?](https://www.kiwifixmaintenance.co.nz/insights/commercial-maintenance-priorities/)
 - [Deck repairs: when do decking boards or joists need replacing?](https://www.kiwifixmaintenance.co.nz/insights/deck-board-and-joist-repairs/)
@@ -33,7 +235,13 @@ NZBN 9429053466259. Contact Tim on 0226 833 620 or kiwifixmaintenance1@gmail.com
 - [Property repairs: how do we quote and sequence several jobs?](https://www.kiwifixmaintenance.co.nz/insights/planning-several-repairs/)
 - [Roof leak repairs: where is the water getting in?](https://www.kiwifixmaintenance.co.nz/insights/roof-leak-diagnosis/)
 - [Window condensation or a leak? How we trace damp walls](https://www.kiwifixmaintenance.co.nz/insights/window-condensation-or-leak/)
-- [English RSS](https://www.kiwifixmaintenance.co.nz/feed.xml)
-- [English JSON Feed](https://www.kiwifixmaintenance.co.nz/feed.json)
-- [Simplified Chinese RSS](https://www.kiwifixmaintenance.co.nz/feed.zh.xml)
-- [Simplified Chinese JSON Feed](https://www.kiwifixmaintenance.co.nz/feed.zh.json)
+
+## Languages and machine-readable resources
+
+The same canonical pages support English (en-NZ) and Simplified Chinese (zh-Hans) through their existing language switch; there are no separate language URLs. Articles have the corresponding English and Chinese editions in the feeds.
+
+- [XML sitemap](https://www.kiwifixmaintenance.co.nz/sitemap.xml)
+- [KiwiFix Insights (English)](https://www.kiwifixmaintenance.co.nz/feed.xml)
+- [KiwiFix Insights (English JSON)](https://www.kiwifixmaintenance.co.nz/feed.json)
+- [KiwiFix 资讯 (简体中文)](https://www.kiwifixmaintenance.co.nz/feed.zh.xml)
+- [KiwiFix 资讯 (简体中文 JSON)](https://www.kiwifixmaintenance.co.nz/feed.zh.json)

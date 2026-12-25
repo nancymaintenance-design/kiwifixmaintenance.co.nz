@@ -26,7 +26,7 @@
 
 
 
-<script type="application/ld+json" data-seo-policy="route-index-v1">
+<script type="application/ld+json" data-seo-policy="route-index-v3">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -60,6 +60,14 @@
       ],
       "sameAs": [
         "https://app.companiesoffice.govt.nz/co/9407564"
+      ],
+      "hasOfferCatalog": [
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/#offer-catalog"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#offer-catalog"
+        }
       ]
     },
     {
@@ -99,19 +107,6 @@
       }
     },
     {
-      "@type": "Service",
-      "@id": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/#service",
-      "url": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/",
-      "name": "Vanity & bathroom fittings",
-      "description": "We trace water under the basin before repairing swollen vanity panels, misaligned doors or leaking waste fittings.",
-      "provider": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
-      },
-      "mainEntityOfPage": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/#webpage"
-      }
-    },
-    {
       "@type": "BreadcrumbList",
       "@id": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/#breadcrumb",
       "itemListElement": [
@@ -134,6 +129,56 @@
           "item": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/"
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/#service",
+      "url": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/",
+      "name": "Vanity & bathroom fittings",
+      "description": "We trace water under the basin before repairing swollen vanity panels, misaligned doors or leaking waste fittings.",
+      "provider": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/#webpage"
+      },
+      "serviceType": "Vanity & bathroom fittings",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Homeowners, landlords and residential property managers"
+      },
+      "areaServed": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location"
+      },
+      "offers": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/#offer"
+      },
+      "isRelatedTo": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/bathroom-renovations/#service"
+      }
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location",
+      "name": "Auckland",
+      "containedInPlace": {
+        "@type": "Country",
+        "name": "New Zealand"
+      },
+      "subjectOf": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#webpage"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/#offer",
+      "itemOffered": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/#service"
+      },
+      "offeredBy": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      },
+      "url": "https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/"
     }
   ]
 }

@@ -27,7 +27,7 @@
 <meta property="og:image" content="https://www.kiwifixmaintenance.co.nz/assets/kiwifix-logo-v12.webp">
 <meta property="og:site_name" content="KiwiFix">
 <meta property="og:locale" content="en_NZ">
-<script type="application/ld+json">
+<script type="application/ld+json" data-seo-policy="route-index-v3">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -61,6 +61,14 @@
       ],
       "sameAs": [
         "https://app.companiesoffice.govt.nz/co/9407564"
+      ],
+      "hasOfferCatalog": [
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/#offer-catalog"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#offer-catalog"
+        }
       ]
     },
     {
@@ -100,19 +108,6 @@
       }
     },
     {
-      "@type": "Service",
-      "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#service",
-      "url": "https://www.kiwifixmaintenance.co.nz/commercial/",
-      "name": "Commercial property maintenance",
-      "description": "Commercial repairs for offices, shops, shared buildings and tenancy handovers: painting, floors, joinery, lighting, plumbing and outdoor care.",
-      "provider": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
-      },
-      "mainEntityOfPage": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#webpage"
-      }
-    },
-    {
       "@type": "BreadcrumbList",
       "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#breadcrumb",
       "itemListElement": [
@@ -127,6 +122,457 @@
           "position": 2,
           "name": "Commercial maintenance",
           "item": "https://www.kiwifixmaintenance.co.nz/commercial/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#service",
+      "url": "https://www.kiwifixmaintenance.co.nz/commercial/",
+      "name": "Commercial property maintenance",
+      "description": "Commercial repairs for offices, shops, shared buildings and tenancy handovers: painting, floors, joinery, lighting, plumbing and outdoor care.",
+      "provider": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#webpage"
+      },
+      "serviceType": "Commercial property maintenance",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Commercial property owners and facility managers"
+      },
+      "areaServed": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#offer-catalog"
+      }
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location",
+      "name": "Auckland",
+      "containedInPlace": {
+        "@type": "Country",
+        "name": "New Zealand"
+      },
+      "subjectOf": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#webpage"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#offer-catalog",
+      "name": "Commercial property maintenance services",
+      "numberOfItems": 37,
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/bathroom-renovations/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/bathroom-renovations/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/bathroom-renovations/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/box-gutters/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/box-gutters/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/box-gutters/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/building-maintenance/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/building-maintenance/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/building-maintenance/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/building-wash/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/building-wash/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/building-wash/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/carpentry-cabinet-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/carpentry-cabinet-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/carpentry-cabinet-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/carpet-tiles/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/carpet-tiles/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/carpet-tiles/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/common-area-maintenance/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/common-area-maintenance/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/common-area-maintenance/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/corridor-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/corridor-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/corridor-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/door-hardware/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/door-hardware/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/door-hardware/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/doors-windows/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/doors-windows/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/doors-windows/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/downpipe-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/downpipe-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/downpipe-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/entrance-exterior-cleaning/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/entrance-exterior-cleaning/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/entrance-exterior-cleaning/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/exterior-finishes/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/exterior-finishes/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/exterior-finishes/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/exterior-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/exterior-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/exterior-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/fence-gates/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/fence-gates/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/fence-gates/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/floor-transitions/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/floor-transitions/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/floor-transitions/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/flooring-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/flooring-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/flooring-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/furniture-assembly/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/furniture-assembly/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/furniture-assembly/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/garden-maintenance/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/garden-maintenance/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/garden-maintenance/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/gutter-cleaning/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/gutter-cleaning/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/gutter-cleaning/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/gutter-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/gutter-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/gutter-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/lobby-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/lobby-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/lobby-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/make-good-fitout/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/make-good-fitout/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/make-good-fitout/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/metal-roof/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/metal-roof/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/metal-roof/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/office-fitout-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/office-fitout-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/office-fitout-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/outdoor-maintenance/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/outdoor-maintenance/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/outdoor-maintenance/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/painting/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/painting/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/painting/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/partition-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/partition-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/partition-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/retail-fitout-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/retail-fitout-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/retail-fitout-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/roof-flashings/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/roof-flashings/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/roof-flashings/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/roof-leaks/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/roof-leaks/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/roof-leaks/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/roof-penetration-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/roof-penetration-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/roof-penetration-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/roof-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/roof-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/roof-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/suspended-ceiling-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/suspended-ceiling-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/suspended-ceiling-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/tiling-repairs/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/tiling-repairs/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/tiling-repairs/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/vinyl-flooring/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/vinyl-flooring/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/vinyl-flooring/"
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/wet-area-seals/#offer",
+          "itemOffered": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/commercial/wet-area-seals/#service"
+          },
+          "offeredBy": {
+            "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+          },
+          "url": "https://www.kiwifixmaintenance.co.nz/commercial/wet-area-seals/"
         }
       ]
     }
@@ -186,7 +632,7 @@
       </ol>
     </div>
     <figure class="kf-service-quote-photo">
-      <img src="../assets/kf-service-explorer/studio-photos/commercial-shutter-detail.webp" width="1020" height="816" alt="" loading="lazy" decoding="async">
+      <img src="../assets/kf-service-explorer/studio-photos/commercial-shutter-detail.webp" width="1020" height="816" alt="Partly lowered metal roller shutter with a ladder beside the guide track" loading="lazy" decoding="async" data-static-alt-en="Partly lowered metal roller shutter with a ladder beside the guide track" data-static-alt-zh="半降的金属卷帘门，导轨旁放有梯子">
     </figure>
   </div>
   <div class="kf-service-quote-faq">

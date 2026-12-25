@@ -28,7 +28,7 @@
 <meta property="og:image" content="https://www.kiwifixmaintenance.co.nz/assets/kiwifix-logo-v12.webp">
 <meta property="og:site_name" content="KiwiFix">
 <meta property="og:locale" content="en_NZ">
-<script type="application/ld+json">
+<script type="application/ld+json" data-seo-policy="route-index-v3">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -62,6 +62,14 @@
       ],
       "sameAs": [
         "https://app.companiesoffice.govt.nz/co/9407564"
+      ],
+      "hasOfferCatalog": [
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/#offer-catalog"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#offer-catalog"
+        }
       ]
     },
     {
@@ -101,19 +109,6 @@
       }
     },
     {
-      "@type": "Service",
-      "@id": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/#service",
-      "url": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/",
-      "name": "Deck, fence & garden maintenance",
-      "description": "We repair timber decks, stairs, fences, gates and pergolas, trim hedges and clear overgrown gardens.",
-      "provider": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
-      },
-      "mainEntityOfPage": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/#webpage"
-      }
-    },
-    {
       "@type": "BreadcrumbList",
       "@id": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/#breadcrumb",
       "itemListElement": [
@@ -136,6 +131,53 @@
           "item": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/"
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/#service",
+      "url": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/",
+      "name": "Deck, fence & garden maintenance",
+      "description": "We repair timber decks, stairs, fences, gates and pergolas, trim hedges and clear overgrown gardens.",
+      "provider": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/#webpage"
+      },
+      "serviceType": "Deck, fence & garden maintenance",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Homeowners, landlords and residential property managers"
+      },
+      "areaServed": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location"
+      },
+      "offers": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/#offer"
+      }
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location",
+      "name": "Auckland",
+      "containedInPlace": {
+        "@type": "Country",
+        "name": "New Zealand"
+      },
+      "subjectOf": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#webpage"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/#offer",
+      "itemOffered": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/#service"
+      },
+      "offeredBy": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      },
+      "url": "https://www.kiwifixmaintenance.co.nz/services/outdoor-maintenance/"
     }
   ]
 }
@@ -164,7 +206,7 @@
 <div class="p-guide-stop p-guide-stop--intro" data-guide-en="Request a repair quote" data-guide-href="#service-enquiry" data-guide-section="page-intro" data-guide-zh="申请维修报价"><div aria-hidden="true" data-guide-dock=""></div></div>
 <!-- KiwiFix reserved guide intro: end -->
 </div>
-<figure class="kf-topic-hero-image"><img alt="" decoding="async" fetchpriority="high" height="816" loading="eager" src="../../assets/kf-service-explorer/studio-photos/housing-deck.webp" width="1020"/></figure>
+<figure class="kf-topic-hero-image"><img alt="Covered timber deck with railings overlooking a garden" decoding="async" fetchpriority="high" height="816" loading="eager" src="../../assets/kf-service-explorer/studio-photos/housing-deck.webp" width="1020" data-static-alt-en="Covered timber deck with railings overlooking a garden" data-static-alt-zh="带屋檐和栏杆、面向庭院的木露台"/></figure>
 </div>
 <nav aria-label="Repair categories" class="kf-topic-hero-rail" data-label-en="Repair categories" data-label-zh="维修分类">
 <a href="#decks"><span data-en="Decks" data-zh="露台维修">Decks</span><span aria-hidden="true">↘</span></a>
