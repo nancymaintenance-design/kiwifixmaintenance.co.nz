@@ -1,10 +1,124 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/</loc>
+  </url>
+  <url>
     <loc>https://www.kiwifixmaintenance.co.nz/about-us/</loc>
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/commercial/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/bathroom-renovations/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/box-gutters/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/building-maintenance/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/building-wash/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/carpentry-cabinet-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/carpet-tiles/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/common-area-maintenance/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/corridor-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/door-hardware/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/doors-windows/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/downpipe-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/entrance-exterior-cleaning/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/exterior-finishes/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/exterior-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/fence-gates/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/floor-transitions/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/flooring-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/furniture-assembly/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/garden-maintenance/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/gutter-cleaning/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/gutter-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/lobby-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/make-good-fitout/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/metal-roof/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/office-fitout-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/outdoor-maintenance/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/painting/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/partition-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/retail-fitout-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/roof-flashings/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/roof-leaks/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/roof-penetration-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/roof-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/suspended-ceiling-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/tiling-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/vinyl-flooring/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/commercial/wet-area-seals/</loc>
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/contact/</loc>
@@ -13,7 +127,7 @@
     <loc>https://www.kiwifixmaintenance.co.nz/faq/</loc>
   </url>
   <url>
-    <loc>https://www.kiwifixmaintenance.co.nz/</loc>
+    <loc>https://www.kiwifixmaintenance.co.nz/insights/</loc>
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/insights/between-tenancy-repair-planning/</loc>
@@ -23,9 +137,6 @@
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/insights/deck-board-and-joist-repairs/</loc>
-  </url>
-  <url>
-    <loc>https://www.kiwifixmaintenance.co.nz/insights/</loc>
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/insights/kitchen-repair-or-renovation/</loc>
@@ -52,13 +163,37 @@
     <loc>https://www.kiwifixmaintenance.co.nz/service-areas/</loc>
   </url>
   <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/service-areas/auckland/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/</loc>
+  </url>
+  <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/appliance-repairs/</loc>
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/bathroom-renovations/</loc>
   </url>
   <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/benchtop-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/cabinet-hardware-repairs/</loc>
+  </url>
+  <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/carpentry-cabinet-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/carpet-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/deck-renewal/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/deck-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/</loc>
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/doors-windows/</loc>
@@ -70,10 +205,31 @@
     <loc>https://www.kiwifixmaintenance.co.nz/services/electrical/</loc>
   </url>
   <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/exterior-painting/</loc>
+  </url>
+  <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/exterior-repairs/</loc>
   </url>
   <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/exterior-timber-rot/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/fence-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/floor-transitions/</loc>
+  </url>
+  <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/flooring-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/furniture-assembly/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/garden-maintenance/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/gate-repairs/</loc>
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/gutter-cleaning/</loc>
@@ -82,10 +238,19 @@
     <loc>https://www.kiwifixmaintenance.co.nz/services/gutter-repairs/</loc>
   </url>
   <url>
-    <loc>https://www.kiwifixmaintenance.co.nz/services/</loc>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/interior-storage/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/kitchen-cabinetry/</loc>
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/kitchen-renovations/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/laminate-flooring/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/lawn-hedge-care/</loc>
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/metal-roof-repairs/</loc>
@@ -95,6 +260,9 @@
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/painting/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/plasterboard-repairs/</loc>
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/plumbing/</loc>
@@ -121,9 +289,45 @@
     <loc>https://www.kiwifixmaintenance.co.nz/services/roof-waterproofing/</loc>
   </url>
   <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/skirting-trim-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/sliding-door-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/soffit-fascia-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/splashback-tiling/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/tile-grouting/</loc>
+  </url>
+  <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/tile-roof-repairs/</loc>
   </url>
   <url>
     <loc>https://www.kiwifixmaintenance.co.nz/services/tiling-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/vanity-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/vinyl-flooring/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/wall-ceiling-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/wet-area-sealant/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/window-repairs/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/window-seals/</loc>
+  </url>
+  <url>
+    <loc>https://www.kiwifixmaintenance.co.nz/services/yard-clean-up/</loc>
   </url>
 </urlset>

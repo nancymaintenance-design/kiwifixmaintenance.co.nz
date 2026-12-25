@@ -81,23 +81,1943 @@
       "permanent": true
     },
     {
-      "source": "/:section(about-us|commercial|contact|faq|insights|residential|service-areas|services)",
-      "destination": "/:section/",
+      "source": "/about-us/index.html",
+      "destination": "/about-us/",
       "permanent": true
     },
     {
-      "source": "/:section(about-us|commercial|contact|faq|insights|residential|service-areas|services)/index.html",
-      "destination": "/:section/",
+      "source": "/about-us",
+      "destination": "/about-us/",
       "permanent": true
     },
     {
-      "source": "/:section(commercial|insights|service-areas|services)/:slug([a-z0-9-]+)",
-      "destination": "/:section/:slug/",
+      "source": "/commercial/index.html",
+      "destination": "/commercial/",
       "permanent": true
     },
     {
-      "source": "/:section(commercial|insights|service-areas|services)/:slug([a-z0-9-]+)/index.html",
-      "destination": "/:section/:slug/",
+      "source": "/commercial",
+      "destination": "/commercial/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/access-ramp-repairs/index.html",
+      "destination": "/commercial/access-ramp-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/access-ramp-repairs",
+      "destination": "/commercial/access-ramp-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/ahu-maintenance/index.html",
+      "destination": "/commercial/ahu-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/ahu-maintenance",
+      "destination": "/commercial/ahu-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/bathroom-renovations/index.html",
+      "destination": "/commercial/bathroom-renovations/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/bathroom-renovations",
+      "destination": "/commercial/bathroom-renovations/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/bms-fault-coordination/index.html",
+      "destination": "/commercial/bms-fault-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/bms-fault-coordination",
+      "destination": "/commercial/bms-fault-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/box-gutters/index.html",
+      "destination": "/commercial/box-gutters/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/box-gutters",
+      "destination": "/commercial/box-gutters/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/building-defect-inspections/index.html",
+      "destination": "/commercial/building-defect-inspections/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/building-defect-inspections",
+      "destination": "/commercial/building-defect-inspections/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/building-defect-repairs/index.html",
+      "destination": "/commercial/building-defect-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/building-defect-repairs",
+      "destination": "/commercial/building-defect-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/building-maintenance/index.html",
+      "destination": "/commercial/building-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/building-maintenance",
+      "destination": "/commercial/building-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/building-wash/index.html",
+      "destination": "/commercial/building-wash/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/building-wash",
+      "destination": "/commercial/building-wash/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/canopy-skylight-cleaning/index.html",
+      "destination": "/commercial/canopy-skylight-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/canopy-skylight-cleaning",
+      "destination": "/commercial/canopy-skylight-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/carpark-surface-repairs/index.html",
+      "destination": "/commercial/carpark-surface-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/carpark-surface-repairs",
+      "destination": "/commercial/carpark-surface-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/carpentry-cabinet-repairs/index.html",
+      "destination": "/commercial/carpentry-cabinet-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/carpentry-cabinet-repairs",
+      "destination": "/commercial/carpentry-cabinet-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/carpet-tiles/index.html",
+      "destination": "/commercial/carpet-tiles/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/carpet-tiles",
+      "destination": "/commercial/carpet-tiles/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/cassette-ac/index.html",
+      "destination": "/commercial/cassette-ac/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/cassette-ac",
+      "destination": "/commercial/cassette-ac/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/chilled-water-plant/index.html",
+      "destination": "/commercial/chilled-water-plant/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/chilled-water-plant",
+      "destination": "/commercial/chilled-water-plant/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/circulation-pump-maintenance/index.html",
+      "destination": "/commercial/circulation-pump-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/circulation-pump-maintenance",
+      "destination": "/commercial/circulation-pump-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/cladding-panel-cleaning/index.html",
+      "destination": "/commercial/cladding-panel-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/cladding-panel-cleaning",
+      "destination": "/commercial/cladding-panel-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/cladding-repairs/index.html",
+      "destination": "/commercial/cladding-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/cladding-repairs",
+      "destination": "/commercial/cladding-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/common-area-maintenance/index.html",
+      "destination": "/commercial/common-area-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/common-area-maintenance",
+      "destination": "/commercial/common-area-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/cooling-tower-coordination/index.html",
+      "destination": "/commercial/cooling-tower-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/cooling-tower-coordination",
+      "destination": "/commercial/cooling-tower-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/corridor-repairs/index.html",
+      "destination": "/commercial/corridor-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/corridor-repairs",
+      "destination": "/commercial/corridor-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/curtain-wall-sealing/index.html",
+      "destination": "/commercial/curtain-wall-sealing/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/curtain-wall-sealing",
+      "destination": "/commercial/curtain-wall-sealing/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/door-hardware/index.html",
+      "destination": "/commercial/door-hardware/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/door-hardware",
+      "destination": "/commercial/door-hardware/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/doors-windows/index.html",
+      "destination": "/commercial/doors-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/doors-windows",
+      "destination": "/commercial/doors-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/downpipe-repairs/index.html",
+      "destination": "/commercial/downpipe-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/downpipe-repairs",
+      "destination": "/commercial/downpipe-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/drain-clearing/index.html",
+      "destination": "/commercial/drain-clearing/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/drain-clearing",
+      "destination": "/commercial/drain-clearing/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/ducted-ac/index.html",
+      "destination": "/commercial/ducted-ac/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/ducted-ac",
+      "destination": "/commercial/ducted-ac/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/electrical-faults/index.html",
+      "destination": "/commercial/electrical-faults/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/electrical-faults",
+      "destination": "/commercial/electrical-faults/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/electrical/index.html",
+      "destination": "/commercial/electrical/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/electrical",
+      "destination": "/commercial/electrical/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/emergency-lighting-coordination/index.html",
+      "destination": "/commercial/emergency-lighting-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/emergency-lighting-coordination",
+      "destination": "/commercial/emergency-lighting-coordination/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/entrance-exterior-cleaning/index.html",
+      "destination": "/commercial/entrance-exterior-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/entrance-exterior-cleaning",
+      "destination": "/commercial/entrance-exterior-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/equipment-maintenance/index.html",
+      "destination": "/commercial/equipment-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/equipment-maintenance",
+      "destination": "/commercial/equipment-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/exterior-finishes/index.html",
+      "destination": "/commercial/exterior-finishes/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/exterior-finishes",
+      "destination": "/commercial/exterior-finishes/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/exterior-repairs/index.html",
+      "destination": "/commercial/exterior-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/exterior-repairs",
+      "destination": "/commercial/exterior-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/facade-glazing-cleaning/index.html",
+      "destination": "/commercial/facade-glazing-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/facade-glazing-cleaning",
+      "destination": "/commercial/facade-glazing-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/facade-masonry-repairs/index.html",
+      "destination": "/commercial/facade-masonry-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/facade-masonry-repairs",
+      "destination": "/commercial/facade-masonry-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/facilities-maintenance/index.html",
+      "destination": "/commercial/facilities-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/facilities-maintenance",
+      "destination": "/commercial/facilities-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/fcu-maintenance/index.html",
+      "destination": "/commercial/fcu-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/fcu-maintenance",
+      "destination": "/commercial/fcu-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/fence-gates/index.html",
+      "destination": "/commercial/fence-gates/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/fence-gates",
+      "destination": "/commercial/fence-gates/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/flat-roof-membrane/index.html",
+      "destination": "/commercial/flat-roof-membrane/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/flat-roof-membrane",
+      "destination": "/commercial/flat-roof-membrane/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/floor-transitions/index.html",
+      "destination": "/commercial/floor-transitions/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/floor-transitions",
+      "destination": "/commercial/floor-transitions/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/flooring-repairs/index.html",
+      "destination": "/commercial/flooring-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/flooring-repairs",
+      "destination": "/commercial/flooring-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/furniture-assembly/index.html",
+      "destination": "/commercial/furniture-assembly/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/furniture-assembly",
+      "destination": "/commercial/furniture-assembly/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/garden-maintenance/index.html",
+      "destination": "/commercial/garden-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/garden-maintenance",
+      "destination": "/commercial/garden-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/gutter-cleaning/index.html",
+      "destination": "/commercial/gutter-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/gutter-cleaning",
+      "destination": "/commercial/gutter-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/gutter-repairs/index.html",
+      "destination": "/commercial/gutter-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/gutter-repairs",
+      "destination": "/commercial/gutter-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/heating-hot-water-plant/index.html",
+      "destination": "/commercial/heating-hot-water-plant/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/heating-hot-water-plant",
+      "destination": "/commercial/heating-hot-water-plant/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/high-level-cleaning/index.html",
+      "destination": "/commercial/high-level-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/high-level-cleaning",
+      "destination": "/commercial/high-level-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/high-level-ledge-cleaning/index.html",
+      "destination": "/commercial/high-level-ledge-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/high-level-ledge-cleaning",
+      "destination": "/commercial/high-level-ledge-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/hot-water/index.html",
+      "destination": "/commercial/hot-water/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/hot-water",
+      "destination": "/commercial/hot-water/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/hvac-ventilation/index.html",
+      "destination": "/commercial/hvac-ventilation/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/hvac-ventilation",
+      "destination": "/commercial/hvac-ventilation/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/lighting-maintenance/index.html",
+      "destination": "/commercial/lighting-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/lighting-maintenance",
+      "destination": "/commercial/lighting-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/lobby-repairs/index.html",
+      "destination": "/commercial/lobby-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/lobby-repairs",
+      "destination": "/commercial/lobby-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/make-good-fitout/index.html",
+      "destination": "/commercial/make-good-fitout/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/make-good-fitout",
+      "destination": "/commercial/make-good-fitout/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/mechanical-pipework/index.html",
+      "destination": "/commercial/mechanical-pipework/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/mechanical-pipework",
+      "destination": "/commercial/mechanical-pipework/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/mechanical-planned-servicing/index.html",
+      "destination": "/commercial/mechanical-planned-servicing/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/mechanical-planned-servicing",
+      "destination": "/commercial/mechanical-planned-servicing/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/metal-roof/index.html",
+      "destination": "/commercial/metal-roof/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/metal-roof",
+      "destination": "/commercial/metal-roof/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/office-fitout-repairs/index.html",
+      "destination": "/commercial/office-fitout-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/office-fitout-repairs",
+      "destination": "/commercial/office-fitout-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/outdoor-maintenance/index.html",
+      "destination": "/commercial/outdoor-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/outdoor-maintenance",
+      "destination": "/commercial/outdoor-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/packaged-ac/index.html",
+      "destination": "/commercial/packaged-ac/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/packaged-ac",
+      "destination": "/commercial/packaged-ac/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/painting/index.html",
+      "destination": "/commercial/painting/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/painting",
+      "destination": "/commercial/painting/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/partition-repairs/index.html",
+      "destination": "/commercial/partition-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/partition-repairs",
+      "destination": "/commercial/partition-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/plumbing/index.html",
+      "destination": "/commercial/plumbing/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/plumbing",
+      "destination": "/commercial/plumbing/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/retail-fitout-repairs/index.html",
+      "destination": "/commercial/retail-fitout-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/retail-fitout-repairs",
+      "destination": "/commercial/retail-fitout-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/roller-shutter-repairs/index.html",
+      "destination": "/commercial/roller-shutter-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/roller-shutter-repairs",
+      "destination": "/commercial/roller-shutter-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/roof-flashings/index.html",
+      "destination": "/commercial/roof-flashings/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/roof-flashings",
+      "destination": "/commercial/roof-flashings/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/roof-leaks/index.html",
+      "destination": "/commercial/roof-leaks/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/roof-leaks",
+      "destination": "/commercial/roof-leaks/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/roof-penetration-repairs/index.html",
+      "destination": "/commercial/roof-penetration-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/roof-penetration-repairs",
+      "destination": "/commercial/roof-penetration-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/roof-repairs/index.html",
+      "destination": "/commercial/roof-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/roof-repairs",
+      "destination": "/commercial/roof-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/shopfront-glazing/index.html",
+      "destination": "/commercial/shopfront-glazing/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/shopfront-glazing",
+      "destination": "/commercial/shopfront-glazing/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/site-fixture-repairs/index.html",
+      "destination": "/commercial/site-fixture-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/site-fixture-repairs",
+      "destination": "/commercial/site-fixture-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/split-ac/index.html",
+      "destination": "/commercial/split-ac/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/split-ac",
+      "destination": "/commercial/split-ac/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/staff-kitchen-facilities/index.html",
+      "destination": "/commercial/staff-kitchen-facilities/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/staff-kitchen-facilities",
+      "destination": "/commercial/staff-kitchen-facilities/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/stairs-handrails/index.html",
+      "destination": "/commercial/stairs-handrails/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/stairs-handrails",
+      "destination": "/commercial/stairs-handrails/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/suspended-ceiling-repairs/index.html",
+      "destination": "/commercial/suspended-ceiling-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/suspended-ceiling-repairs",
+      "destination": "/commercial/suspended-ceiling-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/tenancy-reinstatement/index.html",
+      "destination": "/commercial/tenancy-reinstatement/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/tenancy-reinstatement",
+      "destination": "/commercial/tenancy-reinstatement/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/tiling-repairs/index.html",
+      "destination": "/commercial/tiling-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/tiling-repairs",
+      "destination": "/commercial/tiling-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/ventilation/index.html",
+      "destination": "/commercial/ventilation/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/ventilation",
+      "destination": "/commercial/ventilation/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/vinyl-flooring/index.html",
+      "destination": "/commercial/vinyl-flooring/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/vinyl-flooring",
+      "destination": "/commercial/vinyl-flooring/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/vrf-vrv-maintenance/index.html",
+      "destination": "/commercial/vrf-vrv-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/vrf-vrv-maintenance",
+      "destination": "/commercial/vrf-vrv-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/washroom-fittings/index.html",
+      "destination": "/commercial/washroom-fittings/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/washroom-fittings",
+      "destination": "/commercial/washroom-fittings/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/water-leaks/index.html",
+      "destination": "/commercial/water-leaks/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/water-leaks",
+      "destination": "/commercial/water-leaks/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/wet-area-seals/index.html",
+      "destination": "/commercial/wet-area-seals/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial/wet-area-seals",
+      "destination": "/commercial/wet-area-seals/",
+      "permanent": true
+    },
+    {
+      "source": "/contact/index.html",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/index.html",
+      "destination": "/faq/",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/index.html",
+      "destination": "/insights/",
+      "permanent": true
+    },
+    {
+      "source": "/insights",
+      "destination": "/insights/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/between-tenancy-repair-planning/index.html",
+      "destination": "/insights/between-tenancy-repair-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/between-tenancy-repair-planning",
+      "destination": "/insights/between-tenancy-repair-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/commercial-maintenance-priorities/index.html",
+      "destination": "/insights/commercial-maintenance-priorities/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/commercial-maintenance-priorities",
+      "destination": "/insights/commercial-maintenance-priorities/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/deck-board-and-joist-repairs/index.html",
+      "destination": "/insights/deck-board-and-joist-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/deck-board-and-joist-repairs",
+      "destination": "/insights/deck-board-and-joist-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/kitchen-repair-or-renovation/index.html",
+      "destination": "/insights/kitchen-repair-or-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/kitchen-repair-or-renovation",
+      "destination": "/insights/kitchen-repair-or-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/leaking-shower-waterproofing/index.html",
+      "destination": "/insights/leaking-shower-waterproofing/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/leaking-shower-waterproofing",
+      "destination": "/insights/leaking-shower-waterproofing/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/leaning-fence-and-gate-repairs/index.html",
+      "destination": "/insights/leaning-fence-and-gate-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/leaning-fence-and-gate-repairs",
+      "destination": "/insights/leaning-fence-and-gate-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/planning-several-repairs/index.html",
+      "destination": "/insights/planning-several-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/planning-several-repairs",
+      "destination": "/insights/planning-several-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/roof-leak-diagnosis/index.html",
+      "destination": "/insights/roof-leak-diagnosis/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/roof-leak-diagnosis",
+      "destination": "/insights/roof-leak-diagnosis/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/window-condensation-or-leak/index.html",
+      "destination": "/insights/window-condensation-or-leak/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/window-condensation-or-leak",
+      "destination": "/insights/window-condensation-or-leak/",
+      "permanent": true
+    },
+    {
+      "source": "/residential/index.html",
+      "destination": "/residential/",
+      "permanent": true
+    },
+    {
+      "source": "/residential",
+      "destination": "/residential/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/index.html",
+      "destination": "/service-areas/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas",
+      "destination": "/service-areas/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/auckland/index.html",
+      "destination": "/service-areas/auckland/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/auckland",
+      "destination": "/service-areas/auckland/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/bay-of-plenty/index.html",
+      "destination": "/service-areas/bay-of-plenty/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/bay-of-plenty",
+      "destination": "/service-areas/bay-of-plenty/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/canterbury/index.html",
+      "destination": "/service-areas/canterbury/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/canterbury",
+      "destination": "/service-areas/canterbury/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/chatham/index.html",
+      "destination": "/service-areas/chatham/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/chatham",
+      "destination": "/service-areas/chatham/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/christchurch/index.html",
+      "destination": "/service-areas/christchurch/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/christchurch",
+      "destination": "/service-areas/christchurch/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/dunedin/index.html",
+      "destination": "/service-areas/dunedin/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/dunedin",
+      "destination": "/service-areas/dunedin/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/gisborne/index.html",
+      "destination": "/service-areas/gisborne/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/gisborne",
+      "destination": "/service-areas/gisborne/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/hamilton/index.html",
+      "destination": "/service-areas/hamilton/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/hamilton",
+      "destination": "/service-areas/hamilton/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/hawkes-bay/index.html",
+      "destination": "/service-areas/hawkes-bay/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/hawkes-bay",
+      "destination": "/service-areas/hawkes-bay/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/manawatu-whanganui/index.html",
+      "destination": "/service-areas/manawatu-whanganui/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/manawatu-whanganui",
+      "destination": "/service-areas/manawatu-whanganui/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/marlborough/index.html",
+      "destination": "/service-areas/marlborough/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/marlborough",
+      "destination": "/service-areas/marlborough/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/napier/index.html",
+      "destination": "/service-areas/napier/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/napier",
+      "destination": "/service-areas/napier/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/nelson/index.html",
+      "destination": "/service-areas/nelson/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/nelson",
+      "destination": "/service-areas/nelson/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/northland/index.html",
+      "destination": "/service-areas/northland/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/northland",
+      "destination": "/service-areas/northland/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/otago/index.html",
+      "destination": "/service-areas/otago/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/otago",
+      "destination": "/service-areas/otago/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/queenstown/index.html",
+      "destination": "/service-areas/queenstown/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/queenstown",
+      "destination": "/service-areas/queenstown/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/southland/index.html",
+      "destination": "/service-areas/southland/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/southland",
+      "destination": "/service-areas/southland/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/taranaki/index.html",
+      "destination": "/service-areas/taranaki/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/taranaki",
+      "destination": "/service-areas/taranaki/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/tasman/index.html",
+      "destination": "/service-areas/tasman/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/tasman",
+      "destination": "/service-areas/tasman/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/tauranga/index.html",
+      "destination": "/service-areas/tauranga/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/tauranga",
+      "destination": "/service-areas/tauranga/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/waikato/index.html",
+      "destination": "/service-areas/waikato/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/waikato",
+      "destination": "/service-areas/waikato/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/wellington/index.html",
+      "destination": "/service-areas/wellington/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/wellington",
+      "destination": "/service-areas/wellington/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/west-coast/index.html",
+      "destination": "/service-areas/west-coast/",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/west-coast",
+      "destination": "/service-areas/west-coast/",
+      "permanent": true
+    },
+    {
+      "source": "/services/index.html",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services/air-conditioning-installation/index.html",
+      "destination": "/services/air-conditioning-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/services/air-conditioning-installation",
+      "destination": "/services/air-conditioning-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/services/air-conditioning-maintenance/index.html",
+      "destination": "/services/air-conditioning-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/services/air-conditioning-maintenance",
+      "destination": "/services/air-conditioning-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/services/air-conditioning-repairs/index.html",
+      "destination": "/services/air-conditioning-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/air-conditioning-repairs",
+      "destination": "/services/air-conditioning-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/air-conditioning-replacement/index.html",
+      "destination": "/services/air-conditioning-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/services/air-conditioning-replacement",
+      "destination": "/services/air-conditioning-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/services/appliance-repairs/index.html",
+      "destination": "/services/appliance-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/appliance-repairs",
+      "destination": "/services/appliance-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/bathroom-renovations/index.html",
+      "destination": "/services/bathroom-renovations/",
+      "permanent": true
+    },
+    {
+      "source": "/services/bathroom-renovations",
+      "destination": "/services/bathroom-renovations/",
+      "permanent": true
+    },
+    {
+      "source": "/services/bathroom-waterproofing/index.html",
+      "destination": "/services/bathroom-waterproofing/",
+      "permanent": true
+    },
+    {
+      "source": "/services/bathroom-waterproofing",
+      "destination": "/services/bathroom-waterproofing/",
+      "permanent": true
+    },
+    {
+      "source": "/services/benchtop-repairs/index.html",
+      "destination": "/services/benchtop-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/benchtop-repairs",
+      "destination": "/services/benchtop-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/cabinet-hardware-repairs/index.html",
+      "destination": "/services/cabinet-hardware-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/cabinet-hardware-repairs",
+      "destination": "/services/cabinet-hardware-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/carpentry-cabinet-repairs/index.html",
+      "destination": "/services/carpentry-cabinet-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/carpentry-cabinet-repairs",
+      "destination": "/services/carpentry-cabinet-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/carpet-repairs/index.html",
+      "destination": "/services/carpet-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/carpet-repairs",
+      "destination": "/services/carpet-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/cooking-appliance-repairs/index.html",
+      "destination": "/services/cooking-appliance-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/cooking-appliance-repairs",
+      "destination": "/services/cooking-appliance-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/deck-renewal/index.html",
+      "destination": "/services/deck-renewal/",
+      "permanent": true
+    },
+    {
+      "source": "/services/deck-renewal",
+      "destination": "/services/deck-renewal/",
+      "permanent": true
+    },
+    {
+      "source": "/services/deck-repairs/index.html",
+      "destination": "/services/deck-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/deck-repairs",
+      "destination": "/services/deck-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/dishwasher-laundry-repairs/index.html",
+      "destination": "/services/dishwasher-laundry-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/dishwasher-laundry-repairs",
+      "destination": "/services/dishwasher-laundry-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/door-lock-hardware/index.html",
+      "destination": "/services/door-lock-hardware/",
+      "permanent": true
+    },
+    {
+      "source": "/services/door-lock-hardware",
+      "destination": "/services/door-lock-hardware/",
+      "permanent": true
+    },
+    {
+      "source": "/services/doors-windows/index.html",
+      "destination": "/services/doors-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/services/doors-windows",
+      "destination": "/services/doors-windows/",
+      "permanent": true
+    },
+    {
+      "source": "/services/downpipe-repairs/index.html",
+      "destination": "/services/downpipe-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/downpipe-repairs",
+      "destination": "/services/downpipe-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/drainage-repairs/index.html",
+      "destination": "/services/drainage-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/drainage-repairs",
+      "destination": "/services/drainage-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/electrical/index.html",
+      "destination": "/services/electrical/",
+      "permanent": true
+    },
+    {
+      "source": "/services/electrical",
+      "destination": "/services/electrical/",
+      "permanent": true
+    },
+    {
+      "source": "/services/exterior-painting/index.html",
+      "destination": "/services/exterior-painting/",
+      "permanent": true
+    },
+    {
+      "source": "/services/exterior-painting",
+      "destination": "/services/exterior-painting/",
+      "permanent": true
+    },
+    {
+      "source": "/services/exterior-repairs/index.html",
+      "destination": "/services/exterior-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/exterior-repairs",
+      "destination": "/services/exterior-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/exterior-timber-rot/index.html",
+      "destination": "/services/exterior-timber-rot/",
+      "permanent": true
+    },
+    {
+      "source": "/services/exterior-timber-rot",
+      "destination": "/services/exterior-timber-rot/",
+      "permanent": true
+    },
+    {
+      "source": "/services/fence-repairs/index.html",
+      "destination": "/services/fence-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/fence-repairs",
+      "destination": "/services/fence-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/floor-transitions/index.html",
+      "destination": "/services/floor-transitions/",
+      "permanent": true
+    },
+    {
+      "source": "/services/floor-transitions",
+      "destination": "/services/floor-transitions/",
+      "permanent": true
+    },
+    {
+      "source": "/services/flooring-repairs/index.html",
+      "destination": "/services/flooring-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/flooring-repairs",
+      "destination": "/services/flooring-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/fridge-freezer-repairs/index.html",
+      "destination": "/services/fridge-freezer-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/fridge-freezer-repairs",
+      "destination": "/services/fridge-freezer-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/furniture-assembly/index.html",
+      "destination": "/services/furniture-assembly/",
+      "permanent": true
+    },
+    {
+      "source": "/services/furniture-assembly",
+      "destination": "/services/furniture-assembly/",
+      "permanent": true
+    },
+    {
+      "source": "/services/garden-maintenance/index.html",
+      "destination": "/services/garden-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/services/garden-maintenance",
+      "destination": "/services/garden-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/services/gate-repairs/index.html",
+      "destination": "/services/gate-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/gate-repairs",
+      "destination": "/services/gate-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/glazing-repairs/index.html",
+      "destination": "/services/glazing-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/glazing-repairs",
+      "destination": "/services/glazing-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/gutter-cleaning/index.html",
+      "destination": "/services/gutter-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/gutter-cleaning",
+      "destination": "/services/gutter-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/gutter-repairs/index.html",
+      "destination": "/services/gutter-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/gutter-repairs",
+      "destination": "/services/gutter-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/hot-water-repairs/index.html",
+      "destination": "/services/hot-water-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/hot-water-repairs",
+      "destination": "/services/hot-water-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/interior-storage/index.html",
+      "destination": "/services/interior-storage/",
+      "permanent": true
+    },
+    {
+      "source": "/services/interior-storage",
+      "destination": "/services/interior-storage/",
+      "permanent": true
+    },
+    {
+      "source": "/services/kitchen-cabinetry/index.html",
+      "destination": "/services/kitchen-cabinetry/",
+      "permanent": true
+    },
+    {
+      "source": "/services/kitchen-cabinetry",
+      "destination": "/services/kitchen-cabinetry/",
+      "permanent": true
+    },
+    {
+      "source": "/services/kitchen-renovations/index.html",
+      "destination": "/services/kitchen-renovations/",
+      "permanent": true
+    },
+    {
+      "source": "/services/kitchen-renovations",
+      "destination": "/services/kitchen-renovations/",
+      "permanent": true
+    },
+    {
+      "source": "/services/laminate-flooring/index.html",
+      "destination": "/services/laminate-flooring/",
+      "permanent": true
+    },
+    {
+      "source": "/services/laminate-flooring",
+      "destination": "/services/laminate-flooring/",
+      "permanent": true
+    },
+    {
+      "source": "/services/lawn-hedge-care/index.html",
+      "destination": "/services/lawn-hedge-care/",
+      "permanent": true
+    },
+    {
+      "source": "/services/lawn-hedge-care",
+      "destination": "/services/lawn-hedge-care/",
+      "permanent": true
+    },
+    {
+      "source": "/services/lighting-repairs/index.html",
+      "destination": "/services/lighting-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/lighting-repairs",
+      "destination": "/services/lighting-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/metal-roof-repairs/index.html",
+      "destination": "/services/metal-roof-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/metal-roof-repairs",
+      "destination": "/services/metal-roof-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/outdoor-maintenance/index.html",
+      "destination": "/services/outdoor-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/services/outdoor-maintenance",
+      "destination": "/services/outdoor-maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/services/outdoor-stairs/index.html",
+      "destination": "/services/outdoor-stairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/outdoor-stairs",
+      "destination": "/services/outdoor-stairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/painting/index.html",
+      "destination": "/services/painting/",
+      "permanent": true
+    },
+    {
+      "source": "/services/painting",
+      "destination": "/services/painting/",
+      "permanent": true
+    },
+    {
+      "source": "/services/pergola-repairs/index.html",
+      "destination": "/services/pergola-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/pergola-repairs",
+      "destination": "/services/pergola-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/plasterboard-repairs/index.html",
+      "destination": "/services/plasterboard-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/plasterboard-repairs",
+      "destination": "/services/plasterboard-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/plumbing/index.html",
+      "destination": "/services/plumbing/",
+      "permanent": true
+    },
+    {
+      "source": "/services/plumbing",
+      "destination": "/services/plumbing/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-cleaning/index.html",
+      "destination": "/services/roof-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-cleaning",
+      "destination": "/services/roof-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-flashing-repairs/index.html",
+      "destination": "/services/roof-flashing-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-flashing-repairs",
+      "destination": "/services/roof-flashing-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-leak-repairs/index.html",
+      "destination": "/services/roof-leak-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-leak-repairs",
+      "destination": "/services/roof-leak-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-painting/index.html",
+      "destination": "/services/roof-painting/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-painting",
+      "destination": "/services/roof-painting/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-purlin-batten-repairs/index.html",
+      "destination": "/services/roof-purlin-batten-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-purlin-batten-repairs",
+      "destination": "/services/roof-purlin-batten-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-repairs/index.html",
+      "destination": "/services/roof-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-repairs",
+      "destination": "/services/roof-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-waterproofing/index.html",
+      "destination": "/services/roof-waterproofing/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-waterproofing",
+      "destination": "/services/roof-waterproofing/",
+      "permanent": true
+    },
+    {
+      "source": "/services/shower-repairs/index.html",
+      "destination": "/services/shower-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/shower-repairs",
+      "destination": "/services/shower-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/skirting-trim-repairs/index.html",
+      "destination": "/services/skirting-trim-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/skirting-trim-repairs",
+      "destination": "/services/skirting-trim-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/sliding-door-repairs/index.html",
+      "destination": "/services/sliding-door-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/sliding-door-repairs",
+      "destination": "/services/sliding-door-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/soffit-fascia-repairs/index.html",
+      "destination": "/services/soffit-fascia-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/soffit-fascia-repairs",
+      "destination": "/services/soffit-fascia-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/splashback-tiling/index.html",
+      "destination": "/services/splashback-tiling/",
+      "permanent": true
+    },
+    {
+      "source": "/services/splashback-tiling",
+      "destination": "/services/splashback-tiling/",
+      "permanent": true
+    },
+    {
+      "source": "/services/switch-powerpoint-repairs/index.html",
+      "destination": "/services/switch-powerpoint-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/switch-powerpoint-repairs",
+      "destination": "/services/switch-powerpoint-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/tap-toilet-repairs/index.html",
+      "destination": "/services/tap-toilet-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/tap-toilet-repairs",
+      "destination": "/services/tap-toilet-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/tile-grouting/index.html",
+      "destination": "/services/tile-grouting/",
+      "permanent": true
+    },
+    {
+      "source": "/services/tile-grouting",
+      "destination": "/services/tile-grouting/",
+      "permanent": true
+    },
+    {
+      "source": "/services/tile-roof-repairs/index.html",
+      "destination": "/services/tile-roof-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/tile-roof-repairs",
+      "destination": "/services/tile-roof-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/tiling-repairs/index.html",
+      "destination": "/services/tiling-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/tiling-repairs",
+      "destination": "/services/tiling-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/vanity-repairs/index.html",
+      "destination": "/services/vanity-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/vanity-repairs",
+      "destination": "/services/vanity-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/vinyl-flooring/index.html",
+      "destination": "/services/vinyl-flooring/",
+      "permanent": true
+    },
+    {
+      "source": "/services/vinyl-flooring",
+      "destination": "/services/vinyl-flooring/",
+      "permanent": true
+    },
+    {
+      "source": "/services/wall-ceiling-repairs/index.html",
+      "destination": "/services/wall-ceiling-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/wall-ceiling-repairs",
+      "destination": "/services/wall-ceiling-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/wet-area-sealant/index.html",
+      "destination": "/services/wet-area-sealant/",
+      "permanent": true
+    },
+    {
+      "source": "/services/wet-area-sealant",
+      "destination": "/services/wet-area-sealant/",
+      "permanent": true
+    },
+    {
+      "source": "/services/window-repairs/index.html",
+      "destination": "/services/window-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/window-repairs",
+      "destination": "/services/window-repairs/",
+      "permanent": true
+    },
+    {
+      "source": "/services/window-seals/index.html",
+      "destination": "/services/window-seals/",
+      "permanent": true
+    },
+    {
+      "source": "/services/window-seals",
+      "destination": "/services/window-seals/",
+      "permanent": true
+    },
+    {
+      "source": "/services/yard-clean-up/index.html",
+      "destination": "/services/yard-clean-up/",
+      "permanent": true
+    },
+    {
+      "source": "/services/yard-clean-up",
+      "destination": "/services/yard-clean-up/",
       "permanent": true
     }
   ]

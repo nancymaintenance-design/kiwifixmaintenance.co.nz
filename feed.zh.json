@@ -7,7 +7,7 @@
   "feed_url": "https://www.kiwifixmaintenance.co.nz/feed.zh.json",
   "items": [
     {
-      "id": "https://kiwifixmaintenance.co.nz/insights/between-tenancy-repair-planning/#article:zh-Hans",
+      "id": "https://www.kiwifixmaintenance.co.nz/insights/between-tenancy-repair-planning/#article:zh-Hans",
       "url": "https://www.kiwifixmaintenance.co.nz/insights/between-tenancy-repair-planning/",
       "title": "出租房换租维修： 交接前先修什么、怎么安排？",
       "summary": "退租到下一位租户进场之间，要在有限时间里恢复受损部位，还要确认门窗、地面和厨卫交付后能正常使用。我们和房东或物业经理对齐维修清单、进场安排和交接标准。",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "id": "https://kiwifixmaintenance.co.nz/insights/commercial-maintenance-priorities/#article:zh-Hans",
+      "id": "https://www.kiwifixmaintenance.co.nz/insights/commercial-maintenance-priorities/#article:zh-Hans",
       "url": "https://www.kiwifixmaintenance.co.nz/insights/commercial-maintenance-priorities/",
       "title": "商业物业维护： 营业或办公期间，哪些维修要先做？",
       "summary": "同一栋商业物业可能同时有屋面渗水、入口门拖地和饰面老化。我们会和物业团队确认问题对通行、营业和资产的影响，先排出施工顺序，再确定各项如何进场。",
@@ -35,7 +35,7 @@
       ]
     },
     {
-      "id": "https://kiwifixmaintenance.co.nz/insights/deck-board-and-joist-repairs/#article:zh-Hans",
+      "id": "https://www.kiwifixmaintenance.co.nz/insights/deck-board-and-joist-repairs/#article:zh-Hans",
       "url": "https://www.kiwifixmaintenance.co.nz/insights/deck-board-and-joist-repairs/",
       "title": "木露台维修： 换几块地板，还是要修承重龙骨？",
       "summary": "木露台有一块板开裂、台阶松动，或者踩上去整段发软，检查重点都不一样。我们会看露台面板及可见的下方构件，找到松动或积水的源头，再决定修哪些部位。",
@@ -49,7 +49,7 @@
       ]
     },
     {
-      "id": "https://kiwifixmaintenance.co.nz/insights/kitchen-repair-or-renovation/#article:zh-Hans",
+      "id": "https://www.kiwifixmaintenance.co.nz/insights/kitchen-repair-or-renovation/#article:zh-Hans",
       "url": "https://www.kiwifixmaintenance.co.nz/insights/kitchen-repair-or-renovation/",
       "title": "厨房橱柜维修与厨房翻新： 原有柜体和台面能保留吗？",
       "summary": "柜门掉角、水槽下柜板起鼓、台面边缘翘起，分别对应不同修法。我们会检查损坏在哪一层、哪些部位仍可保留，以及旧柜体、台面和防溅板怎么跟新做的部位衔接。",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "id": "https://kiwifixmaintenance.co.nz/insights/leaking-shower-waterproofing/#article:zh-Hans",
+      "id": "https://www.kiwifixmaintenance.co.nz/insights/leaking-shower-waterproofing/#article:zh-Hans",
       "url": "https://www.kiwifixmaintenance.co.nz/insights/leaking-shower-waterproofing/",
       "title": "淋浴间漏水： 重新填缝还是修复防水层？",
       "summary": "淋浴间外侧出现积水或水渍，来源可能是玻璃隔断、给排水连接处，也可能在瓷砖下面。我们结合水迹位置和出现时机，先区分漏水路径，再确定填缝、密封或防水修复的范围。",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "id": "https://kiwifixmaintenance.co.nz/insights/leaning-fence-and-gate-repairs/#article:zh-Hans",
+      "id": "https://www.kiwifixmaintenance.co.nz/insights/leaning-fence-and-gate-repairs/#article:zh-Hans",
       "url": "https://www.kiwifixmaintenance.co.nz/insights/leaning-fence-and-gate-repairs/",
       "title": "围栏与院门维修： 围栏歪斜、院门拖地怎么修？",
       "summary": "围栏向一边倾斜，有可能是立柱根部腐朽、横梁损坏，或围栏受力后固定点松了。我们先查是哪里在动，再确定应该换立柱、修一段围栏，还是调整院门。",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "id": "https://kiwifixmaintenance.co.nz/insights/planning-several-repairs/#article:zh-Hans",
+      "id": "https://www.kiwifixmaintenance.co.nz/insights/planning-several-repairs/#article:zh-Hans",
       "url": "https://www.kiwifixmaintenance.co.nz/insights/planning-several-repairs/",
       "title": "多项物业维修： 一起做怎么报价、怎么安排顺序？",
       "summary": "门关不牢、地板有一处踩着发软、天花板留有水印，都可以放进同一份维修计划。我们会弄清哪些问题有关联、哪些工作可以一起报价，以及怎样安排工序才不会返工。",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "id": "https://kiwifixmaintenance.co.nz/insights/roof-leak-diagnosis/#article:zh-Hans",
+      "id": "https://www.kiwifixmaintenance.co.nz/insights/roof-leak-diagnosis/#article:zh-Hans",
       "url": "https://www.kiwifixmaintenance.co.nz/insights/roof-leak-diagnosis/",
       "title": "屋面漏水维修： 雨水到底从哪里进来？",
       "summary": "天花板出现水渍时，我们会结合位置、漏水时的风雨和上方屋面构造，追查进水点。金属板、泛水和雨水排放都有可能留下相似的水痕，修法却各不相同。",
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "id": "https://kiwifixmaintenance.co.nz/insights/window-condensation-or-leak/#article:zh-Hans",
+      "id": "https://www.kiwifixmaintenance.co.nz/insights/window-condensation-or-leak/#article:zh-Hans",
       "url": "https://www.kiwifixmaintenance.co.nz/insights/window-condensation-or-leak/",
       "title": "窗户结露还是漏水？ 冷凝水与墙面返潮怎么排查",
       "summary": "冬天早晨玻璃挂水、雨后窗角留印、淋浴间背面的墙板发潮，水的来路各不一样。我们会从最先湿的地方查起，结合发生时间找原因。",

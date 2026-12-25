@@ -1,0 +1,1440 @@
+{
+  "canonicalOrigin": "https://www.kiwifixmaintenance.co.nz",
+  "source": "GSC Coverage Drilldown 2026-12-25; current tracked static source at a1a1230; published catalog and service hubs; confirmed Auckland office only.",
+  "routes": {
+    "/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/about-us/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/commercial/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/commercial/access-ramp-repairs/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Accessibility compliance and safety-critical structural repair scope not confirmed.",
+      "title": "Access ramp & pathway repairs",
+      "sourceWords": 893,
+      "sourceInternalLinks": 7
+    },
+    "/commercial/ahu-maintenance/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Air handling unit (AHU) maintenance",
+      "sourceWords": 956,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/bathroom-renovations/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial washroom renovation",
+      "sourceWords": 901,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/bms-fault-coordination/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "BMS & plant control fault coordination",
+      "sourceWords": 943,
+      "sourceInternalLinks": 1
+    },
+    "/commercial/box-gutters/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial box gutter repairs",
+      "sourceWords": 933,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/building-defect-inspections/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Professional inspection/structural diagnosis scope and credentials not confirmed; commercial hub already owns general maintenance.",
+      "title": "Building defect checks",
+      "sourceWords": 946,
+      "sourceInternalLinks": 9
+    },
+    "/commercial/building-defect-repairs/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Generic defect-repair intent overlaps existing commercial maintenance hub; retain pending Owner confirmation.",
+      "title": "Building defect repairs",
+      "sourceWords": 933,
+      "sourceInternalLinks": 8
+    },
+    "/commercial/building-maintenance/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Published inherited commercial category for planned recurring building maintenance; distinct scheduling and prioritisation intent, separate from the commercial overview and specialist plant work.",
+      "title": "Planned building maintenance",
+      "sourceWords": 914,
+      "sourceInternalLinks": 11
+    },
+    "/commercial/building-wash/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Exterior wall washing described on commercial directory; no specific height or licensed-work claim added.",
+      "title": "Commercial building washing",
+      "sourceWords": 908,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/canopy-skylight-cleaning/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Fragile roof access and safe work capability not independently verified.",
+      "title": "Canopy & skylight cleaning",
+      "sourceWords": 904,
+      "sourceInternalLinks": 2
+    },
+    "/commercial/carpark-surface-repairs/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Car park surface and civil works capability not confirmed beyond general property maintenance.",
+      "title": "Car park & external surface repairs",
+      "sourceWords": 922,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/carpentry-cabinet-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial joinery & cabinetry",
+      "sourceWords": 910,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/carpet-tiles/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Carpet tile flooring repairs",
+      "sourceWords": 911,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/cassette-ac/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Ceiling cassette AC servicing",
+      "sourceWords": 902,
+      "sourceInternalLinks": 3
+    },
+    "/commercial/chilled-water-plant/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Chilled-water plant maintenance",
+      "sourceWords": 928,
+      "sourceInternalLinks": 8
+    },
+    "/commercial/circulation-pump-maintenance/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Circulation pump & valve maintenance",
+      "sourceWords": 925,
+      "sourceInternalLinks": 9
+    },
+    "/commercial/cladding-panel-cleaning/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Close overlap with building-wash; separate material-specific independent intent and safe access capability require verification.",
+      "title": "Cladding & panel cleaning",
+      "sourceWords": 910,
+      "sourceInternalLinks": 2
+    },
+    "/commercial/cladding-repairs/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Exterior envelope/structural repairs may require specialist qualifications and consent; specific scope unverified.",
+      "title": "Cladding panel repairs",
+      "sourceWords": 927,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/common-area-maintenance/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Published inherited commercial category for shared facilities upkeep and pedestrian access; different umbrella intent from room-specific lobby or corridor repairs.",
+      "title": "Common-area & site maintenance",
+      "sourceWords": 905,
+      "sourceInternalLinks": 10
+    },
+    "/commercial/cooling-tower-coordination/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Cooling tower maintenance coordination",
+      "sourceWords": 940,
+      "sourceInternalLinks": 1
+    },
+    "/commercial/corridor-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Common corridor repairs",
+      "sourceWords": 919,
+      "sourceInternalLinks": 2
+    },
+    "/commercial/curtain-wall-sealing/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist curtain wall envelope and access capability unverified.",
+      "title": "Curtain wall & facade joint repairs",
+      "sourceWords": 939,
+      "sourceInternalLinks": 6
+    },
+    "/commercial/door-hardware/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial door hardware",
+      "sourceWords": 924,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/doors-windows/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial doors & glazing repairs",
+      "sourceWords": 937,
+      "sourceInternalLinks": 6
+    },
+    "/commercial/downpipe-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Downpipe & rainwater outlet repairs",
+      "sourceWords": 938,
+      "sourceInternalLinks": 6
+    },
+    "/commercial/drain-clearing/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specific regulated electrical/plumbing/connected-system capability and appropriately authorised trade provider are unconfirmed; keep noindex.",
+      "title": "Commercial drainage clearing",
+      "sourceWords": 904,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/ducted-ac/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Commercial ducted AC maintenance",
+      "sourceWords": 901,
+      "sourceInternalLinks": 6
+    },
+    "/commercial/electrical-faults/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specific regulated electrical/plumbing/connected-system capability and appropriately authorised trade provider are unconfirmed; keep noindex.",
+      "title": "Switch, outlet & electrical fault repairs",
+      "sourceWords": 930,
+      "sourceInternalLinks": 6
+    },
+    "/commercial/electrical/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specific regulated electrical/plumbing/connected-system capability and appropriately authorised trade provider are unconfirmed; keep noindex.",
+      "title": "Commercial lighting & electrical repairs",
+      "sourceWords": 920,
+      "sourceInternalLinks": 6
+    },
+    "/commercial/emergency-lighting-coordination/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specific regulated electrical/plumbing/connected-system capability and appropriately authorised trade provider are unconfirmed; keep noindex.",
+      "title": "Emergency lighting fault coordination",
+      "sourceWords": 914,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/entrance-exterior-cleaning/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Entrance & exterior paving cleaning",
+      "sourceWords": 904,
+      "sourceInternalLinks": 8
+    },
+    "/commercial/equipment-maintenance/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Commercial equipment maintenance",
+      "sourceWords": 927,
+      "sourceInternalLinks": 18
+    },
+    "/commercial/exterior-finishes/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Exterior coatings & finishes",
+      "sourceWords": 920,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/exterior-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Facade & external building repairs",
+      "sourceWords": 917,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/facade-glazing-cleaning/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "High-access glazing equipment and crew qualifications unverified.",
+      "title": "Exterior glazing & facade cleaning",
+      "sourceWords": 869,
+      "sourceInternalLinks": 1
+    },
+    "/commercial/facade-masonry-repairs/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Structural and masonry repair boundaries unverified.",
+      "title": "Masonry & concrete surface repairs",
+      "sourceWords": 903,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/facilities-maintenance/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Broad facilities services overlap the commercial hub and include regulated connected services; confirm scope and Owner.",
+      "title": "Building facilities maintenance",
+      "sourceWords": 890,
+      "sourceInternalLinks": 9
+    },
+    "/commercial/fcu-maintenance/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Fan coil unit (FCU) maintenance",
+      "sourceWords": 922,
+      "sourceInternalLinks": 1
+    },
+    "/commercial/fence-gates/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial fences & gates",
+      "sourceWords": 875,
+      "sourceInternalLinks": 2
+    },
+    "/commercial/flat-roof-membrane/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist membrane system and applicable trade/consent scope not confirmed.",
+      "title": "Flat roof & membrane repairs",
+      "sourceWords": 876,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/floor-transitions/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Floor trims & threshold repairs",
+      "sourceWords": 893,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/flooring-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial flooring repairs",
+      "sourceWords": 896,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/furniture-assembly/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial furniture & kitset assembly",
+      "sourceWords": 896,
+      "sourceInternalLinks": 3
+    },
+    "/commercial/garden-maintenance/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial grounds & garden care",
+      "sourceWords": 870,
+      "sourceInternalLinks": 3
+    },
+    "/commercial/gutter-cleaning/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Gutter & roof drainage cleaning",
+      "sourceWords": 906,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/gutter-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Gutter & spouting repairs",
+      "sourceWords": 896,
+      "sourceInternalLinks": 6
+    },
+    "/commercial/heating-hot-water-plant/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Heating water plant maintenance",
+      "sourceWords": 907,
+      "sourceInternalLinks": 8
+    },
+    "/commercial/high-level-cleaning/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Height/access equipment and safety competence not confirmed.",
+      "title": "High-level exterior cleaning",
+      "sourceWords": 897,
+      "sourceInternalLinks": 7
+    },
+    "/commercial/high-level-ledge-cleaning/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Height/access equipment and safety competence not confirmed.",
+      "title": "High-level ledge & soffit cleaning",
+      "sourceWords": 891,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/hot-water/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specific regulated electrical/plumbing/connected-system capability and appropriately authorised trade provider are unconfirmed; keep noindex.",
+      "title": "Commercial domestic hot water",
+      "sourceWords": 927,
+      "sourceInternalLinks": 2
+    },
+    "/commercial/hvac-ventilation/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "HVAC & ventilation equipment",
+      "sourceWords": 937,
+      "sourceInternalLinks": 7
+    },
+    "/commercial/lighting-maintenance/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specific regulated electrical/plumbing/connected-system capability and appropriately authorised trade provider are unconfirmed; keep noindex.",
+      "title": "Commercial lighting maintenance",
+      "sourceWords": 894,
+      "sourceInternalLinks": 6
+    },
+    "/commercial/lobby-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Lobby & entrance repairs",
+      "sourceWords": 881,
+      "sourceInternalLinks": 6
+    },
+    "/commercial/make-good-fitout/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial make-good & fit-out repairs",
+      "sourceWords": 923,
+      "sourceInternalLinks": 8
+    },
+    "/commercial/mechanical-pipework/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Hydronic pipework & insulation",
+      "sourceWords": 909,
+      "sourceInternalLinks": 6
+    },
+    "/commercial/mechanical-planned-servicing/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Planned mechanical servicing",
+      "sourceWords": 885,
+      "sourceInternalLinks": 2
+    },
+    "/commercial/metal-roof/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial metal roof repairs",
+      "sourceWords": 910,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/office-fitout-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Office interior refurbishment",
+      "sourceWords": 909,
+      "sourceInternalLinks": 9
+    },
+    "/commercial/outdoor-maintenance/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Grounds & external shared spaces",
+      "sourceWords": 873,
+      "sourceInternalLinks": 3
+    },
+    "/commercial/packaged-ac/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Rooftop packaged unit maintenance",
+      "sourceWords": 911,
+      "sourceInternalLinks": 6
+    },
+    "/commercial/painting/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial painting & finishes",
+      "sourceWords": 905,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/partition-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Office partition repairs",
+      "sourceWords": 913,
+      "sourceInternalLinks": 7
+    },
+    "/commercial/plumbing/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specific regulated electrical/plumbing/connected-system capability and appropriately authorised trade provider are unconfirmed; keep noindex.",
+      "title": "Commercial plumbing & drainage",
+      "sourceWords": 892,
+      "sourceInternalLinks": 8
+    },
+    "/commercial/retail-fitout-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Shop & retail fit-out repairs",
+      "sourceWords": 883,
+      "sourceInternalLinks": 9
+    },
+    "/commercial/roller-shutter-repairs/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Motorised loading door and commercial drive-system capability not confirmed.",
+      "title": "Roller shutter & loading door repairs",
+      "sourceWords": 906,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/roof-flashings/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Parapet & flashing repairs",
+      "sourceWords": 873,
+      "sourceInternalLinks": 3
+    },
+    "/commercial/roof-leaks/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial roof leak investigation",
+      "sourceWords": 907,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/roof-penetration-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Roof penetrations & skylight seals",
+      "sourceWords": 879,
+      "sourceInternalLinks": 3
+    },
+    "/commercial/roof-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial roof maintenance",
+      "sourceWords": 911,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/shopfront-glazing/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Commercial safety glazing and applicable trade capability not confirmed.",
+      "title": "Shopfront & aluminium glazing repairs",
+      "sourceWords": 893,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/site-fixture-repairs/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Bollard/wheel-stop anchoring and civil/site fixture competence not confirmed.",
+      "title": "Bollard & wheel-stop repair enquiries",
+      "sourceWords": 897,
+      "sourceInternalLinks": 1
+    },
+    "/commercial/split-ac/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Commercial split AC servicing",
+      "sourceWords": 895,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/staff-kitchen-facilities/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Connected water/plumbing work scope not confirmed; joinery-only work remains covered.",
+      "title": "Staff kitchen & breakroom facilities",
+      "sourceWords": 906,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/stairs-handrails/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Safety-critical stairs/balustrades and structural work qualifications not confirmed.",
+      "title": "Stairs, handrails & balustrades",
+      "sourceWords": 863,
+      "sourceInternalLinks": 3
+    },
+    "/commercial/suspended-ceiling-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Suspended ceiling repairs",
+      "sourceWords": 874,
+      "sourceInternalLinks": 2
+    },
+    "/commercial/tenancy-reinstatement/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Overlaps make-good-fitout; retain until Owner distinction is evidenced.",
+      "title": "End-of-lease reinstatement",
+      "sourceWords": 902,
+      "sourceInternalLinks": 7
+    },
+    "/commercial/tiling-repairs/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial tiled surface repairs",
+      "sourceWords": 898,
+      "sourceInternalLinks": 4
+    },
+    "/commercial/ventilation/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "Supply & exhaust ventilation",
+      "sourceWords": 891,
+      "sourceInternalLinks": 3
+    },
+    "/commercial/vinyl-flooring/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial vinyl flooring repairs",
+      "sourceWords": 888,
+      "sourceInternalLinks": 5
+    },
+    "/commercial/vrf-vrv-maintenance/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specialist mechanical/HVAC/plant commissioning or maintenance capability and applicable qualifications are not confirmed; keep noindex.",
+      "title": "VRF / VRV system maintenance",
+      "sourceWords": 904,
+      "sourceInternalLinks": 3
+    },
+    "/commercial/washroom-fittings/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specific regulated electrical/plumbing/connected-system capability and appropriately authorised trade provider are unconfirmed; keep noindex.",
+      "title": "Commercial washroom fittings",
+      "sourceWords": 875,
+      "sourceInternalLinks": 1
+    },
+    "/commercial/water-leaks/": {
+      "index": false,
+      "kind": "commercial-service",
+      "reason": "Specific regulated electrical/plumbing/connected-system capability and appropriately authorised trade provider are unconfirmed; keep noindex.",
+      "title": "Commercial water leak repairs",
+      "sourceWords": 910,
+      "sourceInternalLinks": 8
+    },
+    "/commercial/wet-area-seals/": {
+      "index": true,
+      "kind": "commercial-service",
+      "reason": "Distinct commercial maintenance intent in the published commercial service directory; substantive inspection/scope/FAQ content and existing internal links. Preserve existing scope only.",
+      "title": "Commercial wet-area seal repairs",
+      "sourceWords": 882,
+      "sourceInternalLinks": 4
+    },
+    "/contact/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/faq/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/insights/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/insights/between-tenancy-repair-planning/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/insights/commercial-maintenance-priorities/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/insights/deck-board-and-joist-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/insights/kitchen-repair-or-renovation/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/insights/leaking-shower-waterproofing/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/insights/leaning-fence-and-gate-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/insights/planning-several-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/insights/roof-leak-diagnosis/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/insights/window-condensation-or-leak/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/residential/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/service-areas/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/service-areas/auckland/": {
+      "index": true,
+      "kind": "area-case",
+      "reason": "Auckland is the confirmed registered-office region and this existing page has a distinct local project record. Index as a case page, not an expanded service-area claim.",
+      "title": "Auckland Metal roof repairs",
+      "sourceWords": 254,
+      "sourceInternalLinks": 9
+    },
+    "/service-areas/bay-of-plenty/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Bay of Plenty Exterior painting",
+      "sourceWords": 269,
+      "sourceInternalLinks": 13
+    },
+    "/service-areas/canterbury/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Canterbury Ceiling repairs",
+      "sourceWords": 247,
+      "sourceInternalLinks": 7
+    },
+    "/service-areas/chatham/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Remote Chatham Islands; a historical project record does not establish present service capability. Preserve noindex.",
+      "title": "Chatham Islands Downlight repair",
+      "sourceWords": 240,
+      "sourceInternalLinks": 8
+    },
+    "/service-areas/christchurch/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Christchurch Water tank and pump inspection",
+      "sourceWords": 229,
+      "sourceInternalLinks": 9
+    },
+    "/service-areas/dunedin/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Dunedin Timber stair repairs",
+      "sourceWords": 230,
+      "sourceInternalLinks": 3
+    },
+    "/service-areas/gisborne/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Gisborne Gutter cleaning",
+      "sourceWords": 248,
+      "sourceInternalLinks": 8
+    },
+    "/service-areas/hamilton/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Hamilton Rangehood replacement",
+      "sourceWords": 227,
+      "sourceInternalLinks": 5
+    },
+    "/service-areas/hawkes-bay/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Hawke's Bay Fence repairs",
+      "sourceWords": 190,
+      "sourceInternalLinks": 4
+    },
+    "/service-areas/manawatu-whanganui/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Manawatū-Whanganui Garden clearance",
+      "sourceWords": 231,
+      "sourceInternalLinks": 6
+    },
+    "/service-areas/marlborough/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Marlborough Kitchen fit-out",
+      "sourceWords": 224,
+      "sourceInternalLinks": 11
+    },
+    "/service-areas/napier/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Napier Partition finishing",
+      "sourceWords": 254,
+      "sourceInternalLinks": 8
+    },
+    "/service-areas/nelson/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Nelson Bathroom renovation",
+      "sourceWords": 263,
+      "sourceInternalLinks": 12
+    },
+    "/service-areas/northland/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Northland Deck repairs",
+      "sourceWords": 249,
+      "sourceInternalLinks": 5
+    },
+    "/service-areas/otago/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Otago Driveway repair",
+      "sourceWords": 218,
+      "sourceInternalLinks": 7
+    },
+    "/service-areas/queenstown/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Queenstown Rangehood fitting",
+      "sourceWords": 237,
+      "sourceInternalLinks": 2
+    },
+    "/service-areas/southland/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Southland Heat pump servicing",
+      "sourceWords": 260,
+      "sourceInternalLinks": 13
+    },
+    "/service-areas/taranaki/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Taranaki Roof recoating",
+      "sourceWords": 212,
+      "sourceInternalLinks": 5
+    },
+    "/service-areas/tasman/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Tasman Balcony repairs",
+      "sourceWords": 221,
+      "sourceInternalLinks": 3
+    },
+    "/service-areas/tauranga/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Tauranga Lightbox maintenance",
+      "sourceWords": 252,
+      "sourceInternalLinks": 6
+    },
+    "/service-areas/waikato/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Waikato New flooring",
+      "sourceWords": 218,
+      "sourceInternalLinks": 10
+    },
+    "/service-areas/wellington/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "Wellington Sill repainting",
+      "sourceWords": 213,
+      "sourceInternalLinks": 11
+    },
+    "/service-areas/west-coast/": {
+      "index": false,
+      "kind": "area-case",
+      "reason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
+      "title": "West Coast Drain repairs",
+      "sourceWords": 268,
+      "sourceInternalLinks": 11
+    },
+    "/services/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/air-conditioning-installation/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Heat-pump/AC scope, electrical/refrigerant trade qualification and Auckland delivery capability are not confirmed for KiwiFix; keep noindex.",
+      "title": "Air conditioning & heat pump installation",
+      "sourceWords": 844,
+      "sourceInternalLinks": 5
+    },
+    "/services/air-conditioning-maintenance/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Heat-pump/AC scope, electrical/refrigerant trade qualification and Auckland delivery capability are not confirmed for KiwiFix; keep noindex.",
+      "title": "Air conditioning servicing",
+      "sourceWords": 827,
+      "sourceInternalLinks": 5
+    },
+    "/services/air-conditioning-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Heat-pump/AC scope, electrical/refrigerant trade qualification and Auckland delivery capability are not confirmed for KiwiFix; keep noindex.",
+      "title": "Air conditioning & heat pump repairs",
+      "sourceWords": 834,
+      "sourceInternalLinks": 6
+    },
+    "/services/air-conditioning-replacement/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Heat-pump/AC scope, electrical/refrigerant trade qualification and Auckland delivery capability are not confirmed for KiwiFix; keep noindex.",
+      "title": "Air conditioning replacement",
+      "sourceWords": 835,
+      "sourceInternalLinks": 5
+    },
+    "/services/appliance-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/bathroom-renovations/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/bathroom-waterproofing/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Specific waterproofing competency/consent and membrane scope not confirmed; existing renovation and guide retained.",
+      "title": "Bathroom waterproofing",
+      "sourceWords": 888,
+      "sourceInternalLinks": 7
+    },
+    "/services/benchtop-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Benchtop repairs",
+      "sourceWords": 838,
+      "sourceInternalLinks": 6
+    },
+    "/services/cabinet-hardware-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Cabinet & drawer hardware",
+      "sourceWords": 849,
+      "sourceInternalLinks": 3
+    },
+    "/services/carpentry-cabinet-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/carpet-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Carpet & carpet tile repairs",
+      "sourceWords": 831,
+      "sourceInternalLinks": 5
+    },
+    "/services/cooking-appliance-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Specific appliance/electrical/plumbing trade capability and applicable authorisation not confirmed; keep noindex.",
+      "title": "Oven & cooktop repairs",
+      "sourceWords": 845,
+      "sourceInternalLinks": 6
+    },
+    "/services/deck-renewal/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Deck renewal",
+      "sourceWords": 832,
+      "sourceInternalLinks": 7
+    },
+    "/services/deck-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Deck repairs",
+      "sourceWords": 879,
+      "sourceInternalLinks": 17
+    },
+    "/services/dishwasher-laundry-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Specific appliance/electrical/plumbing trade capability and applicable authorisation not confirmed; keep noindex.",
+      "title": "Dishwasher & laundry appliances",
+      "sourceWords": 831,
+      "sourceInternalLinks": 4
+    },
+    "/services/door-lock-hardware/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Lock & hinge repairs",
+      "sourceWords": 852,
+      "sourceInternalLinks": 6
+    },
+    "/services/doors-windows/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/downpipe-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/drainage-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Specific appliance/electrical/plumbing trade capability and applicable authorisation not confirmed; keep noindex.",
+      "title": "Drainage repairs & clearing",
+      "sourceWords": 826,
+      "sourceInternalLinks": 5
+    },
+    "/services/electrical/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/exterior-painting/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Exterior painting",
+      "sourceWords": 825,
+      "sourceInternalLinks": 8
+    },
+    "/services/exterior-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/exterior-timber-rot/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Exterior timber rot repairs",
+      "sourceWords": 825,
+      "sourceInternalLinks": 5
+    },
+    "/services/fence-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Fence repairs",
+      "sourceWords": 827,
+      "sourceInternalLinks": 6
+    },
+    "/services/floor-transitions/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Floor trims & transitions",
+      "sourceWords": 833,
+      "sourceInternalLinks": 6
+    },
+    "/services/flooring-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/fridge-freezer-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Specific appliance/electrical/plumbing trade capability and applicable authorisation not confirmed; keep noindex.",
+      "title": "Fridge & freezer repairs",
+      "sourceWords": 836,
+      "sourceInternalLinks": 4
+    },
+    "/services/furniture-assembly/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Furniture & kitset assembly",
+      "sourceWords": 823,
+      "sourceInternalLinks": 9
+    },
+    "/services/garden-maintenance/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Garden maintenance",
+      "sourceWords": 823,
+      "sourceInternalLinks": 5
+    },
+    "/services/gate-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Gate repairs",
+      "sourceWords": 826,
+      "sourceInternalLinks": 5
+    },
+    "/services/glazing-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Safety glass/weatherproofing qualification and scope not confirmed.",
+      "title": "Glazing repairs",
+      "sourceWords": 845,
+      "sourceInternalLinks": 4
+    },
+    "/services/gutter-cleaning/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/gutter-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/hot-water-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Specific appliance/electrical/plumbing trade capability and applicable authorisation not confirmed; keep noindex.",
+      "title": "Hot water system repairs",
+      "sourceWords": 856,
+      "sourceInternalLinks": 4
+    },
+    "/services/interior-storage/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Built-in storage repairs",
+      "sourceWords": 841,
+      "sourceInternalLinks": 2
+    },
+    "/services/kitchen-cabinetry/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Kitchen cabinetry repairs",
+      "sourceWords": 840,
+      "sourceInternalLinks": 10
+    },
+    "/services/kitchen-renovations/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/laminate-flooring/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Laminate flooring repairs",
+      "sourceWords": 850,
+      "sourceInternalLinks": 6
+    },
+    "/services/lawn-hedge-care/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Lawn & hedge care",
+      "sourceWords": 834,
+      "sourceInternalLinks": 5
+    },
+    "/services/lighting-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Specific appliance/electrical/plumbing trade capability and applicable authorisation not confirmed; keep noindex.",
+      "title": "Lighting repairs",
+      "sourceWords": 855,
+      "sourceInternalLinks": 4
+    },
+    "/services/metal-roof-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/outdoor-maintenance/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/outdoor-stairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Safety-critical stair/handrail structural scope not confirmed.",
+      "title": "Outdoor stairs & handrails",
+      "sourceWords": 838,
+      "sourceInternalLinks": 7
+    },
+    "/services/painting/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/pergola-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Structural post and beam repair scope/consent not confirmed.",
+      "title": "Pergola & shelter repairs",
+      "sourceWords": 854,
+      "sourceInternalLinks": 6
+    },
+    "/services/plasterboard-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Plasterboard patching",
+      "sourceWords": 820,
+      "sourceInternalLinks": 6
+    },
+    "/services/plumbing/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/roof-cleaning/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/roof-flashing-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/roof-leak-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/roof-painting/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/roof-purlin-batten-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/roof-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/roof-waterproofing/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/shower-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Page covers waste, tray and lining; licensed plumbing/waterproofing scope not confirmed.",
+      "title": "Shower repairs",
+      "sourceWords": 876,
+      "sourceInternalLinks": 11
+    },
+    "/services/skirting-trim-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Skirting & architrave repairs",
+      "sourceWords": 816,
+      "sourceInternalLinks": 7
+    },
+    "/services/sliding-door-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Sliding door repairs",
+      "sourceWords": 841,
+      "sourceInternalLinks": 6
+    },
+    "/services/soffit-fascia-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Soffit & fascia repairs",
+      "sourceWords": 817,
+      "sourceInternalLinks": 5
+    },
+    "/services/splashback-tiling/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Splashback tiling",
+      "sourceWords": 874,
+      "sourceInternalLinks": 9
+    },
+    "/services/switch-powerpoint-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Specific appliance/electrical/plumbing trade capability and applicable authorisation not confirmed; keep noindex.",
+      "title": "Switch & power point repairs",
+      "sourceWords": 838,
+      "sourceInternalLinks": 5
+    },
+    "/services/tap-toilet-repairs/": {
+      "index": false,
+      "kind": "residential-service",
+      "reason": "Specific appliance/electrical/plumbing trade capability and applicable authorisation not confirmed; keep noindex.",
+      "title": "Tap & toilet repairs",
+      "sourceWords": 883,
+      "sourceInternalLinks": 4
+    },
+    "/services/tile-grouting/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Tile regrouting",
+      "sourceWords": 828,
+      "sourceInternalLinks": 2
+    },
+    "/services/tile-roof-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/tiling-repairs/": {
+      "index": true,
+      "kind": "existing",
+      "reason": "Preserve the existing publication/indexing owner; outside this GSC noindex cohort."
+    },
+    "/services/vanity-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Cabinet and bathroom hardware scope described in residential hub; no additional plumbing qualification claim made.",
+      "title": "Vanity & bathroom fittings",
+      "sourceWords": 864,
+      "sourceInternalLinks": 7
+    },
+    "/services/vinyl-flooring/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Vinyl flooring repairs",
+      "sourceWords": 828,
+      "sourceInternalLinks": 6
+    },
+    "/services/wall-ceiling-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Wall & ceiling repairs",
+      "sourceWords": 837,
+      "sourceInternalLinks": 9
+    },
+    "/services/wet-area-sealant/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Sealant replacement",
+      "sourceWords": 854,
+      "sourceInternalLinks": 2
+    },
+    "/services/window-repairs/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Window repairs",
+      "sourceWords": 839,
+      "sourceInternalLinks": 9
+    },
+    "/services/window-seals/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Window seal repairs",
+      "sourceWords": 843,
+      "sourceInternalLinks": 6
+    },
+    "/services/yard-clean-up/": {
+      "index": true,
+      "kind": "residential-service",
+      "reason": "Distinct repair intent in the published residential service scope and detailed inspection/scope/FAQ content with internal links. Preserve existing scope only.",
+      "title": "Yard clean-up",
+      "sourceWords": 837,
+      "sourceInternalLinks": 6
+    }
+  }
+}
