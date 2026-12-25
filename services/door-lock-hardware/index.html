@@ -26,7 +26,7 @@
 
 
 
-<script type="application/ld+json" data-seo-policy="route-index-v1">
+<script type="application/ld+json" data-seo-policy="route-index-v3">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -60,6 +60,14 @@
       ],
       "sameAs": [
         "https://app.companiesoffice.govt.nz/co/9407564"
+      ],
+      "hasOfferCatalog": [
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/#offer-catalog"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#offer-catalog"
+        }
       ]
     },
     {
@@ -99,19 +107,6 @@
       }
     },
     {
-      "@type": "Service",
-      "@id": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/#service",
-      "url": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/",
-      "name": "Lock & hinge repairs",
-      "description": "We check hinge movement and latch alignment before replacing a lock that only works when the door is lifted.",
-      "provider": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
-      },
-      "mainEntityOfPage": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/#webpage"
-      }
-    },
-    {
       "@type": "BreadcrumbList",
       "@id": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/#breadcrumb",
       "itemListElement": [
@@ -134,6 +129,56 @@
           "item": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/"
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/#service",
+      "url": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/",
+      "name": "Lock & hinge repairs",
+      "description": "We check hinge movement and latch alignment before replacing a lock that only works when the door is lifted.",
+      "provider": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/#webpage"
+      },
+      "serviceType": "Lock & hinge repairs",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Homeowners, landlords and residential property managers"
+      },
+      "areaServed": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location"
+      },
+      "offers": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/#offer"
+      },
+      "isRelatedTo": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/doors-windows/#service"
+      }
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location",
+      "name": "Auckland",
+      "containedInPlace": {
+        "@type": "Country",
+        "name": "New Zealand"
+      },
+      "subjectOf": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#webpage"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/#offer",
+      "itemOffered": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/#service"
+      },
+      "offeredBy": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      },
+      "url": "https://www.kiwifixmaintenance.co.nz/services/door-lock-hardware/"
     }
   ]
 }

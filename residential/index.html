@@ -21,7 +21,7 @@
 <meta property="og:image" content="https://www.kiwifixmaintenance.co.nz/assets/kiwifix-logo-v12.webp">
 <meta property="og:site_name" content="KiwiFix">
 <meta property="og:locale" content="en_NZ">
-<script type="application/ld+json">
+<script type="application/ld+json" data-seo-policy="route-index-v3">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -55,6 +55,14 @@
       ],
       "sameAs": [
         "https://app.companiesoffice.govt.nz/co/9407564"
+      ],
+      "hasOfferCatalog": [
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/#offer-catalog"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#offer-catalog"
+        }
       ]
     },
     {
@@ -94,19 +102,6 @@
       }
     },
     {
-      "@type": "Service",
-      "@id": "https://www.kiwifixmaintenance.co.nz/residential/#service",
-      "url": "https://www.kiwifixmaintenance.co.nz/residential/",
-      "name": "Home repairs & property maintenance",
-      "description": "KiwiFix home repairs, kitchen and bathroom renovations, painting, appliances, plumbing, lighting, roof and outdoor maintenance.",
-      "provider": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
-      },
-      "mainEntityOfPage": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/residential/#webpage"
-      }
-    },
-    {
       "@type": "BreadcrumbList",
       "@id": "https://www.kiwifixmaintenance.co.nz/residential/#breadcrumb",
       "itemListElement": [
@@ -123,6 +118,42 @@
           "item": "https://www.kiwifixmaintenance.co.nz/residential/"
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.kiwifixmaintenance.co.nz/residential/#service",
+      "url": "https://www.kiwifixmaintenance.co.nz/residential/",
+      "name": "Home repairs & property maintenance",
+      "description": "KiwiFix home repairs, kitchen and bathroom renovations, painting, appliances, plumbing, lighting, roof and outdoor maintenance.",
+      "provider": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/residential/#webpage"
+      },
+      "serviceType": "Home repairs & property maintenance",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Commercial property owners and facility managers"
+      },
+      "areaServed": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/#offer-catalog"
+      }
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location",
+      "name": "Auckland",
+      "containedInPlace": {
+        "@type": "Country",
+        "name": "New Zealand"
+      },
+      "subjectOf": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#webpage"
+      }
     }
   ]
 }

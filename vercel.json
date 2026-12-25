@@ -2020,5 +2020,6 @@
       "destination": "/services/yard-clean-up/",
       "permanent": true
     }
-  ]
+  ],
+  "buildCommand": "python3 scripts/seo_build.py --check"
 }

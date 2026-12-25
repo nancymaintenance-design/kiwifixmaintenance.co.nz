@@ -30,7 +30,7 @@
 
 
 <script defer src="/assets/region-cases/case-cascade.js"></script>
-<script type="application/ld+json" data-seo-policy="route-index-v1">
+<script type="application/ld+json" data-seo-policy="route-index-v3">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -64,6 +64,14 @@
       ],
       "sameAs": [
         "https://app.companiesoffice.govt.nz/co/9407564"
+      ],
+      "hasOfferCatalog": [
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/#offer-catalog"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#offer-catalog"
+        }
       ]
     },
     {
@@ -98,8 +106,25 @@
       "breadcrumb": {
         "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#breadcrumb"
       },
-      "about": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      "about": [
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/metal-roof-repairs/#service"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-flashing-repairs/#service"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-leak-repairs/#service"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#case"
+      },
+      "spatialCoverage": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location"
       }
     },
     {
@@ -125,6 +150,49 @@
           "item": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/"
         }
       ]
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location",
+      "name": "Auckland",
+      "containedInPlace": {
+        "@type": "Country",
+        "name": "New Zealand"
+      },
+      "subjectOf": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#webpage"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#case",
+      "url": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/",
+      "name": "Auckland – Metal roof repairs",
+      "description": "We replaced a rusty section of roofing and kept the tiles beside it.",
+      "inLanguage": [
+        "en-NZ",
+        "zh-Hans"
+      ],
+      "contentLocation": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location"
+      },
+      "about": [
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/metal-roof-repairs/#service"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-flashing-repairs/#service"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-leak-repairs/#service"
+        }
+      ],
+      "publisher": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#webpage"
+      }
     }
   ]
 }

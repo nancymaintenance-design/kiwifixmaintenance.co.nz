@@ -28,7 +28,7 @@
 <meta property="og:image" content="https://www.kiwifixmaintenance.co.nz/assets/kiwifix-logo-v12.webp">
 <meta property="og:site_name" content="KiwiFix">
 <meta property="og:locale" content="en_NZ">
-<script type="application/ld+json">
+<script type="application/ld+json" data-seo-policy="route-index-v3">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -62,6 +62,14 @@
       ],
       "sameAs": [
         "https://app.companiesoffice.govt.nz/co/9407564"
+      ],
+      "hasOfferCatalog": [
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/services/#offer-catalog"
+        },
+        {
+          "@id": "https://www.kiwifixmaintenance.co.nz/commercial/#offer-catalog"
+        }
       ]
     },
     {
@@ -101,19 +109,6 @@
       }
     },
     {
-      "@type": "Service",
-      "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/#service",
-      "url": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/",
-      "name": "Roof repairs & maintenance",
-      "description": "We trace roof leaks, replace damaged metal sheets and tiles, and repair flashings, spouting and downpipes.",
-      "provider": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
-      },
-      "mainEntityOfPage": {
-        "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/#webpage"
-      }
-    },
-    {
       "@type": "BreadcrumbList",
       "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/#breadcrumb",
       "itemListElement": [
@@ -136,6 +131,53 @@
           "item": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/"
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/#service",
+      "url": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/",
+      "name": "Roof repairs & maintenance",
+      "description": "We trace roof leaks, replace damaged metal sheets and tiles, and repair flashings, spouting and downpipes.",
+      "provider": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/#webpage"
+      },
+      "serviceType": "Roof repairs & maintenance",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Homeowners, landlords and residential property managers"
+      },
+      "areaServed": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location"
+      },
+      "offers": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/#offer"
+      }
+    },
+    {
+      "@type": "Place",
+      "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#location",
+      "name": "Auckland",
+      "containedInPlace": {
+        "@type": "Country",
+        "name": "New Zealand"
+      },
+      "subjectOf": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/service-areas/auckland/#webpage"
+      }
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/#offer",
+      "itemOffered": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/#service"
+      },
+      "offeredBy": {
+        "@id": "https://www.kiwifixmaintenance.co.nz/#organization"
+      },
+      "url": "https://www.kiwifixmaintenance.co.nz/services/roof-repairs/"
     }
   ]
 }
@@ -164,7 +206,7 @@
 <div class="p-guide-stop p-guide-stop--intro" data-guide-en="Request a repair quote" data-guide-href="#service-enquiry" data-guide-section="page-intro" data-guide-zh="申请维修报价"><div aria-hidden="true" data-guide-dock=""></div></div>
 <!-- KiwiFix reserved guide intro: end -->
 </div>
-<figure class="kf-topic-hero-image"><img alt="" decoding="async" fetchpriority="high" height="811" loading="eager" src="../../assets/gallery/large/kf-0949.webp" width="1080"/></figure>
+<figure class="kf-topic-hero-image"><img alt="Tiled roof ridge, roof junctions and solar panels" decoding="async" fetchpriority="high" height="811" loading="eager" src="../../assets/gallery/large/kf-0949.webp" width="1080" data-static-alt-en="Tiled roof ridge, roof junctions and solar panels" data-static-alt-zh="瓦片屋面的屋脊、交接处和太阳能板"/></figure>
 </div>
 <nav aria-label="Repair categories" class="kf-topic-hero-rail" data-label-en="Repair categories" data-label-zh="维修分类">
 <a href="#roof-coverings"><span data-en="Roof &amp; leaks" data-zh="屋面与漏水">Roof &amp; leaks</span><span aria-hidden="true">↘</span></a>

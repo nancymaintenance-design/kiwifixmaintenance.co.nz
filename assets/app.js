@@ -124,7 +124,7 @@
   }
   function setLanguage(next,save=true){
     language=next==='zh'?'zh':'en';const words=copy[language];
-    document.documentElement.lang=language==='zh'?'zh-CN':'en';document.title=words.title;
+    document.documentElement.lang=language==='zh'?'zh-CN':'en-NZ';document.title=words.title;
     attr(document.querySelector('meta[name="description"]'),'content',words.description);
     document.querySelectorAll('[data-i18n]').forEach(node=>{const value=words[node.dataset.i18n];if(value!==undefined)text(node,value);});
     document.querySelectorAll('[data-i18n-label]').forEach(node=>{const value=words[node.dataset.i18nLabel];if(value!==undefined)attr(node,'aria-label',value);});

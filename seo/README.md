@@ -1,24 +1,33 @@
-# KiwiFix publication policy
+# KiwiFix V3 publication and machine-readable policy
 
-This is the source-level publication control for the static site. The public
-GitHub repository contains the page source HTML directly; there was no checked
-in framework generator, build script or global SEO layout as of a1a1230.
-The initial commit 19d7dcb already excluded all 153 affected detail routes
-with literal robots meta and a 42-URL sitemap. Preserve existing page bodies.
+The repository is the static production source. Do not edit generated SEO
+metadata separately or add a second generator. The policy on 25 December 2026
+supersedes the previous 85 noindex hold: all 195 existing formal pages must
+remain indexable. New routes require explicit review before changing the count.
 
-* Review each new route in `index-policy.json` before making it indexable.
-* Keep specialist scopes and geographical coverage gated until confirmed;
-  a project photo alone does not prove current delivery capability.
-* Run `python3 scripts/seo_build.py` to derive SEO metadata, sitemap, exact
-  redirects and canonical machine-readable identifiers.
-* Run `python3 scripts/seo_build.py --check` before pushing to Vercel. This
-  fails if any route is unclassified, output has drifted, an indexable page
-  lacks an indexable inbound link, or canonical/feed/sitemap routing is invalid.
-* The existing Vercel Git integration serves the committed static sources.
-  No additional cloud build product, dependencies, or runtime functions are
-  needed. Generated head metadata and Vercel configuration are committed along
-  with the policy for a reproducible checkout and offline build.
-
-The policy deliberately retains noindex for unverified scope. It does not
-promise indexing by Google, nor add business capabilities, booking promises,
-licences, locations, or changes to service-page Owner mapping.
+- `index-policy.json` records the approved routes, source Owner ID, entity
+  type, genuine offering versus technical/enquiry scope, and historical
+  location-case relationships. Indexing is never an assurance of current
+  dispatch, professional registration, licence, time or price.
+- Business identity is taken from the existing canonical Organization node.
+  OfferCatalog and Offer nodes describe confirmed published service scope
+  only; unconfirmed specialty pages remain indexed and have Service topics
+  without a falsely declared provider/areaServed/offer. Only Auckland is
+  used as the established base/local case area. The other location pages are
+  public historical project records with contentLocation, not new service
+  branches or dispatch promises.
+- Article publication/modification times are fixed at the verified 21 Dec
+  initial production publication and 22 Dec editorial production release.
+  All nine articles were present in the first production source and changed
+  actual English/Chinese editorial text in the second. Do not update the dates
+  merely because this machine-readable build runs. If editorial content changes
+  later, review the date evidence after publication.
+- Run `python3 scripts/seo_build.py` to refresh the canonical graph, sitemap,
+  four bilingual feeds and llms.txt using the HTML and reviewed policy.
+- Run `python3 scripts/seo_build.py --check` and `python3 scripts/verify_seo.py`
+  locally before release. The existing Vercel build now invokes the check
+  and fails if the committed outputs drift, routes lack review, noindex returns,
+  links or entity references fail, or the four feeds cease agreeing.
+- The 389 exact redirects, existing static output, UI, form code, API, DNS,
+  HTTPS and host handling stay unchanged. No added dependencies, subscriptions,
+  paid tools or new runtime services.
