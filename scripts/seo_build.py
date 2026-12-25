@@ -161,10 +161,12 @@ def graph_for(route,raw,page,identity,pages):
         if route in ('/services/','/commercial/'):graph.append(catalog_for(route,pages));service['hasOfferCatalog']=ref(catalog_id(route))
         elif route=='/residential/':service['hasOfferCatalog']=ref(catalog_id('/services/'))
     elif p['documentType']=='area-case':
+        wp['name']=page.title;wp['description']=page.description
         place=location_node(route);graph.append(place)
         about=[ref(iid(r,'service')) for r in p['relatedServiceRoutes']]
-        case={'@type':'CreativeWork','@id':iid(route,'case'),'url':BASE+route,'name':p['locationName']+' – '+p['caseTitle'],'description':page.description,'inLanguage':LANGS,'contentLocation':ref(place['@id']),'about':about,'publisher':ref(ORG),'mainEntityOfPage':ref(wp['@id'])}
+        case={'@type':'CreativeWork','@id':iid(route,'case'),'url':BASE+route,'name':p['locationName']+' – '+p['caseTitle'],'description':p.get('caseDescription',page.description),'inLanguage':LANGS,'contentLocation':ref(place['@id']),'about':about,'publisher':ref(ORG),'mainEntityOfPage':ref(wp['@id'])}
         graph.append(case);wp['mainEntity']=ref(case['@id']);wp['about']=[ref(place['@id']),*about];wp['spatialCoverage']=ref(place['@id'])
+        if p.get('dateModified'):wp['dateModified']=p['dateModified']
         if bc:bc['itemListElement'][-1]['name']=p['locationName']
     elif p['documentType']=='article':
         article=node_type(graph,'Article')
@@ -330,7 +332,8 @@ def llms_output(pages,identity):
                 lines.append(f'- [{pages[route].headline}]({BASE+route})')
     lines+=['','## Locations and project records','','We are based in Auckland. Other pages are records of previously shown work, not promises of nationwide dispatch or local offices. Contact KiwiFix to check the actual location, availability and applicable work requirements.','',f'- [Location and service-area overview]({BASE}/service-areas/)']
     for route,p in sorted(ROUTES.items()):
-        if p['documentType']=='area-case':lines.append(f'- [{p["locationName"]} – {p["caseTitle"]}]({BASE+route})')
+        if p['documentType']=='area-case':
+            lines.append(f'- [{p["title"]}]({BASE+route}): Project record — {p["caseTitle"]}. {p.get("caseDescription",pages[route].description)}')
     lines+=['','## Technical articles and guidance','',f'- [Insights]({BASE}/insights/)']
     for route,p in sorted(ROUTES.items()):
         if p['documentType']=='article':lines.append(f'- [{pages[route].headline}]({BASE+route})')
@@ -357,7 +360,7 @@ def main():
     ns='{http://www.sitemaps.org/schemas/sitemap/0.9}';urlset=ET.Element(ns+'urlset')
     for route,p in sorted(ROUTES.items()):
         node=ET.SubElement(urlset,ns+'url');ET.SubElement(node,ns+'loc').text=BASE+route
-        if p['documentType']=='article':ET.SubElement(node,ns+'lastmod').text=p['dateModified']
+        if p['documentType']=='article' or (p['documentType']=='area-case' and p.get('dateModified')):ET.SubElement(node,ns+'lastmod').text=p['dateModified']
     ET.indent(urlset,space='  ')
     output[ROOT/'sitemap.xml']=ET.tostring(urlset,encoding='utf-8',xml_declaration=True).decode()+'\n'
     output.update(feed_output(pages,graphs));output[ROOT/'llms.txt']=llms_output(pages,identity)

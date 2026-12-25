@@ -1352,7 +1352,7 @@
       "index": true,
       "kind": "area-case",
       "reason": "Auckland is the confirmed registered-office region and this existing page has a distinct local project record. Index as a case page, not an expanded service-area claim.",
-      "title": "Auckland Metal roof repairs",
+      "title": "Auckland Property repairs & maintenance",
       "sourceWords": 254,
       "sourceInternalLinks": 9,
       "documentType": "area-case",
@@ -1363,13 +1363,15 @@
         "/services/metal-roof-repairs/",
         "/services/roof-flashing-repairs/",
         "/services/roof-leak-repairs/"
-      ]
+      ],
+      "caseDescription": "We replaced a rusty section of roofing and kept the tiles beside it.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/bay-of-plenty/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Bay of Plenty Exterior painting",
+      "title": "Bay of Plenty Exterior property maintenance",
       "sourceWords": 269,
       "sourceInternalLinks": 13,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1381,13 +1383,15 @@
         "/services/exterior-painting/",
         "/services/exterior-repairs/",
         "/services/soffit-fascia-repairs/"
-      ]
+      ],
+      "caseDescription": "We repainted the dark cladding and white timberwork around the covered deck.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/canterbury/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Canterbury Ceiling repairs",
+      "title": "Canterbury Home repairs & upkeep",
       "sourceWords": 247,
       "sourceInternalLinks": 7,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1399,13 +1403,15 @@
         "/services/wall-ceiling-repairs/",
         "/services/painting/",
         "/services/plasterboard-repairs/"
-      ]
+      ],
+      "caseDescription": "We patched the flaking paint near the fan and blinds, then repainted the ceiling.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/chatham/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Chatham Islands Downlight repair",
+      "title": "Chatham Islands Property upkeep enquiries",
       "sourceWords": 240,
       "sourceInternalLinks": 8,
       "previousEligibilityReason": "Remote Chatham Islands; a historical project record does not establish present service capability. Preserve noindex.",
@@ -1417,13 +1423,15 @@
         "/services/lighting-repairs/",
         "/services/electrical/",
         "/services/switch-powerpoint-repairs/"
-      ]
+      ],
+      "caseDescription": "We refitted the downlight flush with the ceiling. It lit up again.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/christchurch/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Christchurch Water tank and pump inspection",
+      "title": "Christchurch Property & building maintenance",
       "sourceWords": 229,
       "sourceInternalLinks": 9,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1435,13 +1443,15 @@
         "/commercial/circulation-pump-maintenance/",
         "/commercial/mechanical-pipework/",
         "/services/plumbing/"
-      ]
+      ],
+      "caseDescription": "A metal cover protected the pump beside the water tank. We traced the visible pipework from the tank outlet and checked how much room there was to reach the connections.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/dunedin/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Dunedin Timber stair repairs",
+      "title": "Dunedin Property & timber repairs",
       "sourceWords": 230,
       "sourceInternalLinks": 3,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1453,13 +1463,15 @@
         "/services/outdoor-stairs/",
         "/commercial/stairs-handrails/",
         "/services/deck-repairs/"
-      ]
+      ],
+      "caseDescription": "We repaired the weathered steps and the handrail joint at a damaged post.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/gisborne/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Gisborne Gutter cleaning",
+      "title": "Gisborne Roof & property maintenance",
       "sourceWords": 248,
       "sourceInternalLinks": 8,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1471,13 +1483,15 @@
         "/services/gutter-cleaning/",
         "/services/gutter-repairs/",
         "/services/downpipe-repairs/"
-      ]
+      ],
+      "caseDescription": "We cleared debris from the narrow gutter beneath the last row of roof tiles.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/hamilton/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Hamilton Rangehood replacement",
+      "title": "Hamilton Home repairs & maintenance",
       "sourceWords": 227,
       "sourceInternalLinks": 5,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1489,13 +1503,15 @@
         "/services/appliance-repairs/",
         "/services/kitchen-cabinetry/",
         "/services/cooking-appliance-repairs/"
-      ]
+      ],
+      "caseDescription": "We replaced the old rangehood without moving the cupboards above the cooktop.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/hawkes-bay/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Hawke's Bay Fence repairs",
+      "title": "Hawke's Bay Outdoor property repairs",
       "sourceWords": 190,
       "sourceInternalLinks": 4,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1507,13 +1523,15 @@
         "/services/fence-repairs/",
         "/services/gate-repairs/",
         "/commercial/fence-gates/"
-      ]
+      ],
+      "caseDescription": "We braced a leaning timber fence from the garden side, beside the flower bed.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/manawatu-whanganui/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Manawatū-Whanganui Garden clearance",
+      "title": "Manawatū-Whanganui Grounds & property upkeep",
       "sourceWords": 231,
       "sourceInternalLinks": 6,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1525,13 +1543,15 @@
         "/services/yard-clean-up/",
         "/services/garden-maintenance/",
         "/services/lawn-hedge-care/"
-      ]
+      ],
+      "caseDescription": "We trimmed branches and cleared weeds beside the parking bays.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/marlborough/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Marlborough Kitchen fit-out",
+      "title": "Marlborough Property repairs & renovations",
       "sourceWords": 224,
       "sourceInternalLinks": 11,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1543,13 +1563,15 @@
         "/services/kitchen-cabinetry/",
         "/services/kitchen-renovations/",
         "/services/benchtop-repairs/"
-      ]
+      ],
+      "caseDescription": "We fitted cupboards around the window and left a clear aisle beside the island.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/napier/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Napier Partition finishing",
+      "title": "Napier Interior property repairs",
       "sourceWords": 254,
       "sourceInternalLinks": 8,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1561,13 +1583,15 @@
         "/commercial/partition-repairs/",
         "/commercial/corridor-repairs/",
         "/services/plasterboard-repairs/"
-      ]
+      ],
+      "caseDescription": "We finished the plasterboard partition and fitted the trim around the doorway.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/nelson/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Nelson Bathroom renovation",
+      "title": "Nelson Property repairs & renovations",
       "sourceWords": 263,
       "sourceInternalLinks": 12,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1579,13 +1603,15 @@
         "/services/bathroom-renovations/",
         "/services/shower-repairs/",
         "/services/vanity-repairs/"
-      ]
+      ],
+      "caseDescription": "We tiled around the shower window and waste, then fitted the screen and vanity.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/northland/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Northland Deck repairs",
+      "title": "Northland Carpentry & property repairs",
       "sourceWords": 249,
       "sourceInternalLinks": 5,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1597,13 +1623,15 @@
         "/services/deck-repairs/",
         "/services/deck-renewal/",
         "/services/outdoor-stairs/"
-      ]
+      ],
+      "caseDescription": "We replaced worn deck boards, cutting each one to fit the doorway and posts.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/otago/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Otago Driveway repair",
+      "title": "Otago Outdoor property maintenance",
       "sourceWords": 218,
       "sourceInternalLinks": 7,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1615,13 +1643,15 @@
         "/commercial/carpark-surface-repairs/",
         "/commercial/access-ramp-repairs/",
         "/commercial/common-area-maintenance/"
-      ]
+      ],
+      "caseDescription": "We rebuilt the broken concrete edge to follow the curve of the lawn.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/queenstown/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Queenstown Rangehood fitting",
+      "title": "Queenstown Home repairs & upkeep",
       "sourceWords": 237,
       "sourceInternalLinks": 2,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1632,14 +1662,17 @@
       "relatedServiceRoutes": [
         "/services/appliance-repairs/",
         "/services/kitchen-cabinetry/",
-        "/services/kitchen-renovations/"
-      ]
+        "/services/kitchen-renovations/",
+        "/commercial/ventilation/"
+      ],
+      "caseDescription": "We fitted the rangehood flush with the cupboard doors above the cooktop.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/southland/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Southland Heat pump servicing",
+      "title": "Southland Home & equipment upkeep",
       "sourceWords": 260,
       "sourceInternalLinks": 13,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1651,13 +1684,15 @@
         "/services/air-conditioning-maintenance/",
         "/services/air-conditioning-repairs/",
         "/services/air-conditioning-replacement/"
-      ]
+      ],
+      "caseDescription": "We cleaned the dusty vanes and air outlet on a wall-mounted heat pump.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/taranaki/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Taranaki Roof recoating",
+      "title": "Taranaki Roof & exterior upkeep",
       "sourceWords": 212,
       "sourceInternalLinks": 5,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1669,13 +1704,15 @@
         "/services/roof-painting/",
         "/services/tile-roof-repairs/",
         "/services/roof-cleaning/"
-      ]
+      ],
+      "caseDescription": "We recoated the tiles in charcoal, working around the existing solar panels.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/tasman/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Tasman Balcony repairs",
+      "title": "Tasman Property & exterior repairs",
       "sourceWords": 221,
       "sourceInternalLinks": 3,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1685,15 +1722,16 @@
       "areaRelation": "historical-case-only",
       "relatedServiceRoutes": [
         "/services/roof-waterproofing/",
-        "/services/bathroom-waterproofing/",
-        "/services/shower-repairs/"
-      ]
+        "/commercial/flat-roof-membrane/"
+      ],
+      "caseDescription": "We lifted the loose coating to inspect the balcony edge and wall junction.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/tauranga/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Tauranga Lightbox maintenance",
+      "title": "Tauranga Commercial property maintenance",
       "sourceWords": 252,
       "sourceInternalLinks": 6,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1705,13 +1743,15 @@
         "/commercial/retail-fitout-repairs/",
         "/commercial/lighting-maintenance/",
         "/commercial/building-maintenance/"
-      ]
+      ],
+      "caseDescription": "We serviced the sign beneath the shop canopy and refitted its cover in place.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/waikato/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Waikato New flooring",
+      "title": "Waikato Home & interior repairs",
       "sourceWords": 218,
       "sourceInternalLinks": 10,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1723,13 +1763,15 @@
         "/services/flooring-repairs/",
         "/services/floor-transitions/",
         "/services/skirting-trim-repairs/"
-      ]
+      ],
+      "caseDescription": "We cut the timber-look boards to fit the corner under the living room window.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/wellington/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "Wellington Sill repainting",
+      "title": "Wellington Property & building repairs",
       "sourceWords": 213,
       "sourceInternalLinks": 11,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1741,13 +1783,15 @@
         "/services/exterior-painting/",
         "/services/window-repairs/",
         "/services/painting/"
-      ]
+      ],
+      "caseDescription": "We renewed the cracked paint along the front and side of a bay window sill.",
+      "dateModified": "2026-12-25"
     },
     "/service-areas/west-coast/": {
       "index": true,
       "kind": "area-case",
       "reason": "V3.0: the site owner has authorized indexing of every existing public page. Index eligibility is independent of commercial fulfilment or professional registration.",
-      "title": "West Coast Drain repairs",
+      "title": "West Coast Property & drainage repairs",
       "sourceWords": 268,
       "sourceInternalLinks": 11,
       "previousEligibilityReason": "Existing project record; current crew coverage and willingness to travel to this region are not confirmed. Keep accessible, not indexed.",
@@ -1759,7 +1803,9 @@
         "/services/drainage-repairs/",
         "/services/plumbing/",
         "/commercial/drain-clearing/"
-      ]
+      ],
+      "caseDescription": "We repaired a buried drain joint beside the steps and put the gravel back.",
+      "dateModified": "2026-12-25"
     },
     "/services/": {
       "index": true,
