@@ -6,7 +6,7 @@ The source HTML is authoritative for titles, visible bilingual article text,
 links and images. The reviewed route policy supplies publication dates and
 semantic relations, not fabricated licences or service locations.
 """
-import argparse, collections, copy, datetime, email.utils, html, json, re, sys
+import argparse, collections, copy, datetime, email.utils, html, json, re, shutil, sys
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -341,9 +341,38 @@ def llms_output(pages,identity):
     for f,typ,title,lang in FEEDS:lines.append(f'- [{title}]({BASE}/{f})')
     return '\n'.join(lines)+'\n'
 
+# Explicit public deployment boundary. The repository and root api/ remain source.
+PUBLIC_DIR='public'
+PUBLIC_ROOT_FILES=('apple-touch-icon.png','favicon.ico','sitemap.xml','robots.txt','llms.txt',*(f for f,*_ in FEEDS))
+PUBLIC_ASSET_EXTENSIONS={'.webp','.png','.svg','.css','.js','.glb','.ttf'}
+PUBLIC_ASSET_DATA={'assets/kf-service-explorer/poses.json','assets/kf-service-explorer/commercial-poses.json'}
+def stage_public():
+    public=ROOT/PUBLIC_DIR
+    # Only replace the generated child directory, never follow symlinks.
+    assert public.parent.resolve()==ROOT.resolve() and public.resolve()==ROOT.resolve()/PUBLIC_DIR and not public.is_symlink(), 'Unsafe public output path'
+    files={file_for(route) for route in ROUTES}|{ROOT/name for name in PUBLIC_ROOT_FILES}
+    for f in (ROOT/'assets').rglob('*'):
+        if not f.is_file():continue
+        rel=f.relative_to(ROOT);name=rel.as_posix()
+        if any(part.startswith('.') for part in rel.parts):continue
+        if f.suffix.lower() in PUBLIC_ASSET_EXTENSIONS or name in PUBLIC_ASSET_DATA or (f.suffix.lower()=='.txt' and ('OFL' in f.name or f.name.endswith('.LEGAL.txt'))):
+            files.add(f)
+        else:
+            raise ValueError('Unexpected asset type in public source: '+name)
+    assert all(f.is_file() and not f.is_symlink() and f.resolve().is_relative_to(ROOT.resolve()) for f in files), 'Invalid public asset'
+    if public.exists():shutil.rmtree(public)
+    public.mkdir()
+    for f in sorted(files):
+        target=public/f.relative_to(ROOT)
+        target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(f,target)
+    assert {f.relative_to(public).as_posix() for f in public.rglob('*') if f.is_file()}=={f.relative_to(ROOT).as_posix() for f in files}
+    assert all((public/f.relative_to(ROOT)).read_bytes()==f.read_bytes() for f in files), 'Public bytes differ from source'
+    print(f'Staged {len(files)} public files; repository scripts, SEO policy, API source and private root files excluded')
+
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');args=parser.parse_args()
-    actual={route_path(p) for p in ROOT.rglob('index.html') if not any(x.startswith('.') or x in ('assets','node_modules') for x in p.relative_to(ROOT).parts)}
+    parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');parser.add_argument('--stage-public',action='store_true');args=parser.parse_args()
+    if args.stage_public and not args.check:parser.error('--stage-public requires --check')
+    actual={route_path(p) for p in ROOT.rglob('index.html') if p.relative_to(ROOT).parts[0]!=PUBLIC_DIR and not any(x.startswith('.') or x in ('assets','node_modules') for x in p.relative_to(ROOT).parts)}
     if actual!=set(ROUTES) or len(actual)!=POLICY['expectedRouteCount']:raise SystemExit('Unreviewed/missing route: '+str(sorted(actual^set(ROUTES))))
     assert all(p['index'] for p in ROUTES.values()),'All formal pages must be indexable'
     raws={r:read(file_for(r)) for r in ROUTES};pages={r:Page(s) for r,s in raws.items()}
@@ -371,13 +400,15 @@ def main():
         if route!='/':redirects.append({'source':route.rstrip('/'),'destination':route,'permanent':True})
     # Preserve exact V2 routing rather than introducing a second routing module.
     assert config['redirects']==redirects,'Unexpected redirect drift'
-    config['buildCommand']='python3 scripts/seo_build.py --check'
+    config['buildCommand']='python3 scripts/seo_build.py --check --stage-public'
+    config['outputDirectory']=PUBLIC_DIR
     output[config_path]=json.dumps(config,ensure_ascii=False,indent=2)+'\n'
     check_all(output,graphs,config)
     dirty=[f for f,s in output.items() if read(f)!=s]
     if args.check and dirty:print('Build required:',len(dirty),'files',file=sys.stderr);return 1
     for f in dirty:f.write_bytes(output[f].encode('utf-8'))
     print(f'Validated {len(ROUTES)} formal indexable routes; {len(redirects)} single-hop variants; 23 cases; 4 feeds; changed={len(dirty)}')
+    if args.stage_public:stage_public()
     return 0
 
 def check_all(output,graphs,config):

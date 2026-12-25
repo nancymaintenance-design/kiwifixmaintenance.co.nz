@@ -7,6 +7,16 @@ var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var state={city:0,region:'auckland',town:'Auckland',playing:!reduce,tourAt:performance.now(),motionAt:performance.now(),tourToken:0,visible:!document.hidden,mode:'stationary-photo-transitions',filter:'all'};
 var quoteBase=DATA.contactUrl;var locationInput=$('#property-location');locationInput.value='';
 var active=null,frameId=0,sceneToken=0,transitionCounter=0,lastEffect='none',transitioning=false,shownCity=-1;
+// Geometry is unchanged by the mascot's transforms. Refresh actual layout sizes
+// when the stage or sprite is resized, instead of forcing three layout reads per frame.
+var motionGeometry=null,motionObserver=null;
+function measureMotionGeometry(){motionGeometry={bw:mascot.offsetWidth||100,w:stage.clientWidth,h:stage.clientHeight};}
+if('ResizeObserver' in window){
+ motionObserver=new ResizeObserver(measureMotionGeometry);
+ motionObserver.observe(stage);motionObserver.observe(mascot);
+}
+window.addEventListener('resize',measureMotionGeometry,{passive:true});
+
 var TOUR_MS=9000,warmIndex=-1,loaded={},effects=['four-way','center-unroll','staggered-panels','diagonal-reveal'];
 var tr=function(en,zh){return document.documentElement.lang.indexOf('zh')===0?zh:en;};
 var now=function(){return performance.now();};
@@ -252,7 +262,8 @@ function loop(t){
   var approach=reduce?1:ease((elapsed-.60)/2.75);
   var exit=reduce?0:ease((elapsed-5.95)/1.72);
   var target=cities[state.city].target||[.64,.67];
-  var bw=mascot.offsetWidth||100,w=stage.clientWidth,h=stage.clientHeight;
+  if(!motionObserver||!motionGeometry)measureMotionGeometry();
+  var bw=motionGeometry.bw,w=motionGeometry.w,h=motionGeometry.h;
   var x=(1.13+(target[0]-1.13)*approach+(-.15-target[0])*exit)*w;
   var arrivalArc=reduce?0:.22*Math.sin(Math.PI*approach);
   var departureArc=reduce?0:.13*Math.sin(Math.PI*exit);
